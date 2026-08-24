@@ -50,6 +50,14 @@ function stopClock() {
   ticker = null;
 }
 
+// The clock measures the round, not the wall, so a tab left in the background
+// stops counting: the elapsed time is printed on a shareable card.
+function onVisibilityChange() {
+  if (state.view !== "question") return;
+  if (document.hidden) stopClock();
+  else startClock();
+}
+
 function persist() {
   if (inProgress()) save(slug, state);
   else clear(slug);
@@ -292,6 +300,7 @@ async function boot() {
   document.title = state.data.title;
 
   document.addEventListener("keydown", onKeyDown);
+  document.addEventListener("visibilitychange", onVisibilityChange);
   window.addEventListener("beforeunload", guardUnload);
 
   const stored = load(slug, questionCount());
