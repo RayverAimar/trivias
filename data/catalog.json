@@ -36,7 +36,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/piedra-filosofal.jpg",
       "accent": "#8E6B1E",
       "coverBg": "#2A2009",
       "coverInk": "#ECD5A2"
@@ -54,7 +54,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/camara-secreta.jpg",
       "accent": "#57792B",
       "coverBg": "#1B260D",
       "coverInk": "#CAE1AC"
@@ -72,7 +72,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/prisionero-de-azkaban.jpg",
       "accent": "#8B6B26",
       "coverBg": "#281F0B",
       "coverInk": "#E7D3A7"
@@ -90,7 +90,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/caliz-de-fuego.jpg",
       "accent": "#1C7A96",
       "coverBg": "#08232B",
       "coverInk": "#A1DCED"
@@ -108,7 +108,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/orden-del-fenix.jpg",
       "accent": "#C6357B",
       "coverBg": "#280B19",
       "coverInk": "#E7A6C6"
@@ -126,7 +126,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/misterio-del-principe.jpg",
       "accent": "#2F7B71",
       "coverBg": "#0E2522",
       "coverInk": "#AEE0DA"
@@ -144,7 +144,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/reliquias-de-la-muerte.jpg",
       "accent": "#7E6F51",
       "coverBg": "#1F1B14",
       "coverInk": "#D3CBBB"
@@ -162,7 +162,7 @@
       },
       "count": 10,
       "minutes": 4,
-      "cover": null,
+      "cover": "assets/img/covers/el-principito.jpg",
       "accent": "#3E749A",
       "coverBg": "#0F1B24",
       "coverInk": "#AFCBDF"
@@ -180,7 +180,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/coraline.jpg",
       "accent": "#906917",
       "coverBg": "#2C2007",
       "coverInk": "#F0D69E"
@@ -198,7 +198,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/bts-armys-antiguas.jpg",
       "accent": "#7753E9",
       "coverBg": "#0F062D",
       "coverInk": "#B19BF2"
@@ -216,7 +216,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/bts-volumen-2.jpg",
       "accent": "#7257E2",
       "coverBg": "#0E082B",
       "coverInk": "#AE9FEE"
@@ -234,7 +234,7 @@
       },
       "count": 20,
       "minutes": 9,
-      "cover": null,
+      "cover": "assets/img/covers/5sos.jpg",
       "accent": "#D42F22",
       "coverBg": "#2C0A07",
       "coverInk": "#EFA49E"

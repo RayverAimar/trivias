@@ -62,6 +62,14 @@ ENTRIES = [
 ]
 
 SECONDS_PER_QUESTION = 26
+COVERS = "assets/img/covers"
+
+
+def read_cover(slug):
+    for suffix in (".jpg", ".png", ".webp", ".avif"):
+        if (ROOT / COVERS / f"{slug}{suffix}").exists():
+            return f"{COVERS}/{slug}{suffix}"
+    return None
 
 
 def read_brand(slug):
@@ -83,7 +91,7 @@ for slug, collection, name, blurb in ENTRIES:
         "blurb": blurb,
         "count": len(questions),
         "minutes": max(3, round(len(questions) * SECONDS_PER_QUESTION / 60)),
-        "cover": None,
+        "cover": read_cover(slug),
         **read_brand(slug),
     })
 
@@ -92,6 +100,11 @@ translated = {
     lang: sorted(p.stem for p in (ROOT / "data" / lang).glob("*.json"))
     for lang in languages
 }
+
+credits = json.loads((ROOT / "data" / "credits.json").read_text(encoding="utf-8"))
+for item in items:
+    if item["cover"] and item["slug"] not in credits:
+        raise SystemExit(f"{item['slug']}: la portada no tiene atribución en data/credits.json")
 
 payload = {"collections": COLLECTIONS, "items": items, "translated": translated}
 (ROOT / "data" / "catalog.json").write_text(
