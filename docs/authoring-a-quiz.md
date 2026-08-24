@@ -147,18 +147,25 @@ ship.
 ## 6. Check before shipping
 
 ```bash
+python3 tools/check_quizzes.py <slug>  # exits non-zero if anything is wrong
 python3 tools/weak_notes.py <slug>     # notes too short to teach anything
 python3 -m http.server 4173            # then play the whole thing once
 ```
 
-Play it end to end and look for:
+`check_quizzes.py` catches what a machine can see: an answer index out of range,
+a score tier that cannot be reached, an empty `perfectNote`, a chapter label that
+gives the answer away, a note that only negates, a note that refers to an
+option's position (the engine shuffles them), a quiz missing from the catalogue
+or without a theme, and any drift between the Spanish and English versions.
+Run it with no arguments to check every quiz.
 
-- **An answer key that is wrong.** The one unrecoverable error.
+It cannot read meaning, so play it end to end and look for:
+
+- **An answer key that is wrong.** The one unrecoverable error, and the one no
+  script can catch.
 - **Two defensible answers.** If you hesitate, a player will too.
-- **An `era` chip that gives the answer away.**
-- **A note that only negates.**
-- **A tier that cannot be reached**, or an empty `perfectNote`.
 - **A question that reads as three throwaways plus the answer.**
+- **A distractor nobody would ever pick.**
 
 ## Reference: the file shape
 

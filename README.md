@@ -139,9 +139,13 @@ and every note says what that option actually is and why it does not answer this
 question. A note that only negates ("it does not appear") tells the reader
 nothing.
 
-`tools/weak_notes.py <slug>` lists the notes too short to carry an explanation.
-`tools/patch_data.py` applies reviewed edits addressed by field path, so a
-rewrite can be reviewed as a diff.
+`tools/check_quizzes.py` gates a quiz before it ships and exits non-zero on any
+problem it can see: an answer index out of range, an unreachable score tier, a
+chapter label that gives the answer away, a note that only negates, a note that
+refers to an option's position, or drift between the two languages.
+`tools/weak_notes.py <slug>` lists the notes too short to carry an explanation,
+and `tools/patch_data.py` applies reviewed edits by field path so a content
+rewrite stays reviewable as a diff.
 
 ## Covers and images
 
