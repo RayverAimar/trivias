@@ -7,6 +7,7 @@ import { allHistory } from "./lib/history.js";
 const topbar = document.getElementById("topbar");
 const main = document.getElementById("main");
 
+const REPO = "https://github.com/RayverAimar/trivias";
 const filters = { collection: "all", query: "" };
 let catalog = null;
 let history = {};
@@ -82,18 +83,17 @@ function doneBadge(item) {
 
 function card(item, position) {
   const cover = h("div", { class: "card-cover" },
+    item.cover && h("img", { class: "card-blur", src: item.cover, alt: "", "aria-hidden": "true", loading: "lazy" }),
+    item.cover && h("img", { class: "card-art", src: item.cover, alt: "", loading: "lazy" }),
     h("span", { class: "card-tag", text: collectionName(item.collection) }),
-    doneBadge(item),
-    item.cover
-      ? h("img", { src: item.cover, alt: "", loading: "lazy" })
-      : h("p", { class: "card-title", text: nameOf(item) }));
+    doneBadge(item));
 
   const link = h("a", {
     class: "card",
     href: `play/?t=${encodeURIComponent(item.slug)}`,
     style: `--accent:${item.accent};--cover-bg:${item.coverBg};--cover-ink:${item.coverInk}`,
   }, cover, h("div", { class: "card-body" },
-    item.cover && h("p", { class: "card-title", style: "color:var(--fg)", text: nameOf(item) }),
+    h("p", { class: "card-title", text: nameOf(item) }),
     h("p", { class: "card-note", text: blurbOf(item) }),
     h("div", { class: "card-meta" },
       h("span", { class: "dot" }),
@@ -145,7 +145,13 @@ function paint() {
     h("section", { class: "how" },
       h("p", { class: "label", text: t("hub.how") }),
       [1, 2, 3].map(n => h("p", { class: "how-item" },
-        h("b", { text: t(`hub.how.${n}.title`) }), " ", t(`hub.how.${n}.note`)))));
+        h("b", { text: t(`hub.how.${n}.title`) }), " ", t(`hub.how.${n}.note`)))),
+
+    h("footer", { class: "sitefoot" },
+      h("p", { class: "card-note", text: t("foot.note") }),
+      h("nav", { class: "footlinks" },
+        h("a", { href: "credits/", text: t("foot.credits") }),
+        h("a", { href: REPO, target: "_blank", rel: "noopener", text: t("foot.source") }))));
 
   paintGrid();
 }
