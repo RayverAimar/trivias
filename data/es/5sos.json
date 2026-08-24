@@ -1,0 +1,276 @@
+{
+  "slug": "5sos",
+  "name": "Examen 5SOS",
+  "title": "5 Seconds of Summer · Examen",
+  "intro": "20 preguntas desde el garaje de Sídney hasta los discos en solitario. Una sola oportunidad en cada una.",
+  "perfectNote": "Veinte de veinte. Estuviste en el Annandale Hotel.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Doce personas en el Annandale",
+      "note": "Casi nadie estaba ahí al principio, y se nota. Empieza por los covers de YouTube."
+    },
+    {
+      "min": 7,
+      "label": "Llegaste con «Youngblood»",
+      "note": "Conoces la etapa grande, pero el ruido de los primeros años te falta entero."
+    },
+    {
+      "min": 11,
+      "label": "Fan de la primera gira",
+      "note": "Tienes los discos y los sencillos; los créditos y las fechas flojean."
+    },
+    {
+      "min": 15,
+      "label": "Lectora de booklets",
+      "note": "Te leíste los agradecimientos. Se te escapan un par de datos de gestión, nada más."
+    },
+    {
+      "min": 18,
+      "label": "Miembro honorario del fandom",
+      "note": "Sabes hasta cómo eligieron el nombre del sello. No hay mucho que enseñarte."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Diciembre de 2011",
+      "q": "¿En qué ciudad se formó 5 Seconds of Summer?",
+      "a": 2,
+      "why": "La banda se formó en Sídney a finales de 2011, y la formación definitiva quedó cerrada en diciembre de ese año cuando llegó Ashton Irwin. Melbourne y Brisbane son las otras dos grandes ciudades australianas, lo que las vuelve la confusión natural, pero toda la historia temprana del grupo pasa en los suburbios del noroeste de Sídney. Auckland está en Nueva Zelanda, otro país.",
+      "opts": [
+        ["Melbourne", "Es la otra gran capital musical australiana, pero la banda no se formó ahí."],
+        ["Auckland", "Auckland está en Nueva Zelanda: la banda es australiana."],
+        ["Sídney", "A finales de 2011, en los suburbios del noroeste. La formación quedó completa en diciembre con la llegada de Ashton."],
+        ["Brisbane", "Ciudad australiana real, pero sin relación con el origen del grupo."]
+      ]
+    },
+    {
+      "era": "La formación",
+      "q": "¿Quién toca la batería?",
+      "a": 3,
+      "why": "El baterista es Ashton Irwin, y también es el único que no venía del grupo original de YouTube: llegó en diciembre de 2011, cuando los otros tres ya subían covers. Los demás nombres son los otros tres integrantes, lo que hace la pregunta fácil de errar si solo suenan los nombres: Luke Hemmings es la voz principal y guitarra rítmica, Michael Clifford la guitarra líder y Calum Hood el bajo.",
+      "opts": [
+        ["Luke Hemmings", "Es la voz principal y la guitarra rítmica."],
+        ["Michael Clifford", "Es la guitarra líder."],
+        ["Calum Hood", "Es el bajista."],
+        ["Ashton Irwin", "Batería, y el último en sumarse: llegó en diciembre de 2011, cuando los otros tres ya subían covers."]
+      ]
+    },
+    {
+      "era": "Antes de la banda",
+      "q": "¿Cómo empezaron a hacerse conocidos los tres miembros originales?",
+      "a": 1,
+      "why": "Los tres originales empezaron subiendo covers a YouTube, en el canal de Luke, con temas como «Please Don't Go» de Mike Posner y «Next 2 You» de Chris Brown y Justin Bieber. Ese detalle importa porque explica el orden de todo lo que vino después: primero el canal, después el primer show y solo entonces el contrato. Un programa de talentos es la vía habitual de otras bandas de la época, y por eso es la trampa.",
+      "opts": [
+        ["Ganando un programa de talentos", "Es la vía habitual de otras bandas de esos años, pero no la suya: nunca pasaron por un concurso de televisión."],
+        ["Subiendo covers a YouTube", "En el canal de Luke, con temas como «Please Don't Go» de Mike Posner y «Next 2 You» de Chris Brown y Justin Bieber."],
+        ["Tocando en la radio escolar", "El colegio los une, pero lo que los expone es internet, no una radio."],
+        ["Con un demo enviado a un sello", "El sello llega bastante después, y llega por lo que ya existía en internet."]
+      ]
+    },
+    {
+      "era": "3 de diciembre de 2011",
+      "q": "¿Cómo fue su primer concierto?",
+      "a": 0,
+      "why": "El primer concierto fue el 3 de diciembre de 2011 en el Annandale Hotel de Sídney, y se recuerda porque según la propia banda había alrededor de doce personas en el público. La cifra es parte del mito de origen y por eso vale saberla: sirve como contraste con los estadios de años después. Las otras opciones describen escenarios que sí ocuparon, pero mucho más adelante.",
+      "opts": [
+        ["En un pub de Sídney, ante unas doce personas", "El Annandale Hotel, el 3 de diciembre de 2011. La cifra del público es parte del mito de origen."],
+        ["En un festival, como número de apertura", "Los festivales llegan después, ya con disco publicado."],
+        ["En el patio de su colegio", "El colegio es donde se conocen, no donde debutan en vivo."],
+        ["En un estadio, invitados por otra banda", "Eso pasa en 2013, cuando One Direction los lleva de gira."]
+      ]
+    },
+    {
+      "era": "El colegio",
+      "q": "¿En qué colegio se conocieron los tres miembros originales?",
+      "a": 2,
+      "why": "Los tres originales se conocieron en el Norwest Christian College, en el noroeste de Sídney. Ashton no entra en esa parte de la historia: él venía del Richmond High School y se sumó después, lo que hace de esa opción la más tentadora. Los otros dos nombres no existen en la historia del grupo.",
+      "opts": [
+        ["Richmond High School", "De ahí venía Ashton, que se sumó después y no formaba parte del trío original."],
+        ["Hillsong College", "Institución australiana real, pero sin relación con la banda."],
+        ["Norwest Christian College", "En el noroeste de Sídney. Luke, Michael y Calum se conocieron ahí antes de que existiera la banda."],
+        ["Annandale High", "El nombre confunde con el pub de su primer show, pero ese colegio no aparece en la historia."]
+      ]
+    },
+    {
+      "era": "2013",
+      "q": "¿Qué banda los llevó de gira y les abrió el mercado internacional?",
+      "a": 1,
+      "why": "One Direction los anunció como banda invitada de la Take Me Home Tour en febrero de 2013, y al año siguiente repitieron en la Where We Are Tour. Ese salto es el que convierte un canal de YouTube en un fenómeno global, y por eso es el dato central de la etapa. Los otros tres nombres son bandas reales del mismo circuito de esos años, que es lo que las vuelve creíbles.",
+      "opts": [
+        ["The Vamps", "Banda británica de la misma época y circuito, pero no la que los llevó de gira."],
+        ["One Direction", "Los anunciaron como invitados de la Take Me Home Tour en febrero de 2013, y repitieron en la Where We Are Tour."],
+        ["Big Time Rush", "Otra banda del mismo mercado adolescente, sin relación con esa gira."],
+        ["All Time Low", "Es una influencia declarada del grupo, pero la gira que los internacionalizó fue otra."]
+      ]
+    },
+    {
+      "era": "2014",
+      "q": "¿Cuál fue su primer sencillo importante?",
+      "a": 3,
+      "why": "El primer sencillo grande fue «She Looks So Perfect», que llegó al número uno en Australia y fue el primer número uno británico de una banda australiana en catorce años. Las otras tres opciones son sencillos reales del mismo disco y salieron en ese orden después: «Don't Stop», «Amnesia» y «Good Girls». La pregunta se resuelve por el orden, no por el título.",
+      "opts": [
+        ["«Amnesia»", "Sencillo real del mismo disco, pero el tercero. Fue el que mejor rindió en Estados Unidos de esa tanda."],
+        ["«Don't Stop»", "Salió después, como segundo sencillo del álbum debut."],
+        ["«Good Girls»", "El cuarto de la tanda, ya con el disco publicado."],
+        ["«She Looks So Perfect»", "Número uno en Australia y el primer número uno británico de una banda australiana en catorce años."]
+      ]
+    },
+    {
+      "era": "27 de junio de 2014",
+      "q": "¿Cómo se llama su álbum debut?",
+      "a": 0,
+      "why": "El álbum debut es homónimo, 5 Seconds of Summer, publicado el 27 de junio de 2014, y llegó al número uno en más de una docena de países. Las otras opciones son discos posteriores reales, así que la pregunta mide el orden de la discografía: Sounds Good Feels Good es de 2015, Youngblood de 2018 y Calm de 2020.",
+      "opts": [
+        ["5 Seconds of Summer", "Álbum homónimo del 27 de junio de 2014. Número uno en más de una docena de países."],
+        ["Sounds Good Feels Good", "Es el segundo, de octubre de 2015."],
+        ["Youngblood", "Es el tercero, de 2018."],
+        ["Calm", "Es el cuarto, de 2020."]
+      ]
+    },
+    {
+      "era": "2018",
+      "q": "¿Qué récord consiguieron en Estados Unidos con su tercer álbum?",
+      "a": 2,
+      "why": "Con Youngblood se convirtieron en el primer artista australiano en poner tres álbumes en el número uno del Billboard 200, porque los tres discos anteriores también habían encabezado esa lista. El dato importa porque es un récord de constancia, no de un solo éxito. Las otras opciones describen logros que suenan parecidos pero corresponden a otros artistas o no existen.",
+      "opts": [
+        ["El primer álbum australiano en vender un millón de copias en una semana", "Ninguna banda australiana ha hecho eso; la cifra pertenece a otra escala de mercado."],
+        ["El primer disco en español de una banda australiana", "El grupo nunca grabó un álbum en español."],
+        ["El primer artista australiano con tres álbumes número uno en el Billboard 200", "Los tres discos anteriores también habían encabezado la lista, y ese es el récord: constancia, no un solo éxito."],
+        ["El álbum más vendido del año en Estados Unidos", "Fue número uno en su semana de estreno, que es distinto de liderar el año completo."]
+      ]
+    },
+    {
+      "era": "2018",
+      "q": "¿Qué hizo tan grande al sencillo «Youngblood» en Australia?",
+      "a": 1,
+      "why": "«Youngblood» estuvo ocho semanas consecutivas en el número uno de la lista ARIA y terminó certificado once veces platino en Australia, además de entrar al top diez de Estados Unidos. Esa permanencia es lo que la convirtió en uno de los sencillos australianos más vendidos de la década. Las otras opciones inventan récords que suenan verosímiles pero no ocurrieron.",
+      "opts": [
+        ["Fue el primer sencillo australiano en llegar al número uno mundial", "No existe una lista mundial única de sencillos que se pueda encabezar así."],
+        ["Estuvo ocho semanas seguidas en el número uno de la lista ARIA", "Y terminó once veces platino en Australia, además de entrar al top diez estadounidense."],
+        ["Fue el primer tema de la banda en tener videoclip", "Tenían videoclips desde 2014, empezando por «She Looks So Perfect»."],
+        ["Ganó el Grammy a canción del año", "La banda nunca ganó un Grammy con ese tema."]
+      ]
+    },
+    {
+      "era": "2020",
+      "q": "¿Qué significa el título del álbum Calm?",
+      "a": 3,
+      "why": "Calm es un acrónimo con las iniciales de los cuatro: Calum, Ashton, Luke y Michael. El grupo explicó que era un guiño al fandom, que venía usando esas cuatro letras desde los primeros años. Por eso la respuesta no es una interpretación sobre el sonido del disco: es un dato concreto y confirmado por la banda.",
+      "opts": [
+        ["Que el disco es más tranquilo que los anteriores", "Es la lectura intuitiva por el significado de la palabra, pero el título no describe el sonido."],
+        ["Es el nombre del estudio donde lo grabaron", "El título no viene de un estudio."],
+        ["Viene de una canción del disco", "No hay ninguna canción llamada así en el álbum."],
+        ["Son las iniciales de Calum, Ashton, Luke y Michael", "Un guiño al fandom, que venía usando esas cuatro letras desde los primeros años."]
+      ]
+    },
+    {
+      "era": "El sello propio",
+      "q": "¿Cómo se eligió el nombre de su sello, Hi or Hey Records?",
+      "a": 0,
+      "why": "El nombre del sello se eligió en 2014 con una votación entre fans por Twitter, lo que encaja con toda la historia del grupo: su público existía antes que su contrato. Las otras opciones describen procedimientos habituales de la industria, y por eso son creíbles, pero en este caso la decisión fue del fandom.",
+      "opts": [
+        ["Con una votación entre fans por Twitter", "En 2014. Encaja con la historia del grupo: el público existía antes que el contrato."],
+        ["Lo eligió la discográfica", "El sello madre les dio el imprint, pero el nombre no salió de una oficina."],
+        ["Es una frase de su primera canción", "No aparece en ninguna letra del grupo."],
+        ["Lo propuso su mánager", "La decisión no fue de gestión: salió de una votación pública."]
+      ]
+    },
+    {
+      "era": "Edades",
+      "q": "¿Quién es el mayor de la banda?",
+      "a": 1,
+      "why": "El mayor es Ashton Irwin, nacido el 7 de julio de 1994, y el menor es Luke Hemmings, del 16 de julio de 1996. Los cuatro nacieron entre 1994 y 1996, así que la diferencia total es de dos años, lo que hace la pregunta más difícil de lo que parece: no hay un mayor obvio por aspecto ni por rol.",
+      "opts": [
+        ["Luke Hemmings", "Es el menor, del 16 de julio de 1996."],
+        ["Ashton Irwin", "Nacido el 7 de julio de 1994. También es el último en sumarse a la banda."],
+        ["Michael Clifford", "Es del 20 de noviembre de 1995: queda en el medio."],
+        ["Calum Hood", "Es del 25 de enero de 1996, también en el medio."]
+      ]
+    },
+    {
+      "era": "2016",
+      "q": "¿Qué pasó con la banda después de la gira Sounds Live Feels Live?",
+      "a": 2,
+      "why": "Después de terminar esa gira en 2016 el grupo entró en una pausa de casi dos años en la que llegaron a plantearse si seguir juntos, y de ahí salió el cambio de sonido que trajo Youngblood. La pausa es el dato que explica por qué entre el segundo y el tercer disco hay tres años. Separarse es lo que no pasó, aunque estuvo sobre la mesa.",
+      "opts": [
+        ["Se separaron y volvieron con otro nombre", "Nunca cambiaron de nombre ni anunciaron una separación."],
+        ["Sacaron un disco al año siguiente", "Entre el segundo y el tercer álbum pasan tres años, y esa distancia tiene una razón."],
+        ["Entraron en una pausa de casi dos años", "Llegaron a plantearse si seguir juntos. De esa pausa sale el cambio de sonido de Youngblood."],
+        ["Se mudaron a Londres para grabar", "El grupo se movió a Los Ángeles en su etapa de grabación, no a Londres, y eso es otra historia."]
+      ]
+    },
+    {
+      "era": "2022",
+      "q": "¿Qué cambió con el álbum 5SOS5?",
+      "a": 3,
+      "why": "5SOS5, publicado en septiembre de 2022, fue el primer álbum que sacaron fuera del circuito de las grandes discográficas, con BMG y con mucho más control propio; incluso el título es un guiño numérico a su propio nombre. Las otras opciones describen cambios que sí existieron en la banda, pero en otros momentos: el cambio de sello anterior fue a Interscope en 2019.",
+      "opts": [
+        ["Fue el primero sin Ashton", "La formación nunca cambió: siguen siendo los cuatro."],
+        ["Fue su primer disco en vivo", "Tienen discos en vivo, pero 5SOS5 no es uno de ellos."],
+        ["Fue el primero grabado en Australia", "El lugar de grabación no es lo que distingue a este disco."],
+        ["Fue el primero fuera de una gran discográfica", "Salió con BMG en septiembre de 2022, con mucho más control propio. El título es un guiño numérico a su propio nombre."]
+      ]
+    },
+    {
+      "era": "En solitario",
+      "q": "¿Quién publicó el disco solista Superbloom?",
+      "a": 0,
+      "why": "Superbloom, de octubre de 2020, es de Ashton Irwin, y fue el primer disco solista de un integrante de la banda. Los otros tres también tienen trabajos propios, y ahí está la dificultad: Luke publicó When Facing the Things We Turn Away From en 2021, Calum Order Chaos Order y Michael Sidequest. La pregunta se juega en quién hizo qué, no en si lo hicieron.",
+      "opts": [
+        ["Ashton Irwin", "De octubre de 2020, y el primer disco solista de un integrante del grupo."],
+        ["Luke Hemmings", "Su disco solista es When Facing the Things We Turn Away From, de 2021."],
+        ["Calum Hood", "El suyo es Order Chaos Order."],
+        ["Michael Clifford", "El suyo es Sidequest."]
+      ]
+    },
+    {
+      "era": "En solitario",
+      "q": "¿Cuál de los discos solistas llegó al número uno en Australia?",
+      "a": 2,
+      "why": "When Facing the Things We Turn Away From, de Luke Hemmings, llegó al número uno de la lista ARIA en 2021, algo poco común para un debut solista salido de una banda de pop. Los otros trabajos existen y tuvieron su recorrido, pero la pregunta apunta al que encabezó la lista de su propio país.",
+      "opts": [
+        ["Superbloom, de Ashton", "Fue el primero en salir, pero no el que encabezó la lista australiana."],
+        ["Sidequest, de Michael", "Es el más reciente de los cuatro y no llegó a ese puesto."],
+        ["When Facing the Things We Turn Away From, de Luke", "Número uno de la lista ARIA en 2021, algo poco común para un debut solista salido de una banda de pop."],
+        ["Blood on the Drums, de Ashton", "Es su segundo trabajo, posterior, y tampoco encabezó la lista."]
+      ]
+    },
+    {
+      "era": "El nombre",
+      "q": "¿De dónde viene el nombre 5 Seconds of Summer?",
+      "a": 1,
+      "why": "El nombre no tiene un significado profundo: lo propuso Michael Clifford y la propia banda ha dicho que fue bastante arbitrario. La respuesta es interesante precisamente porque desmiente las explicaciones elaboradas que circulan: no hay canción, ni película, ni anécdota fundacional detrás. Las otras opciones son el tipo de historia que se inventa después para que un nombre suene inevitable.",
+      "opts": [
+        ["De una película que vieron juntos", "No hay película detrás: es una de las explicaciones que circulan sin fundamento."],
+        ["No tiene un significado profundo: fue bastante arbitrario", "Lo propuso Michael Clifford, y la banda misma ha dicho que no hubo mayor intención."],
+        ["De una canción de otra banda", "Ninguna canción da origen al nombre."],
+        ["Del tiempo que duró su primer ensayo", "Suena a anécdota de banda, pero es invención."]
+      ]
+    },
+    {
+      "era": "Primeros lanzamientos",
+      "q": "¿Cómo se llamó su primer EP, de 2012?",
+      "a": 2,
+      "why": "El primer EP fue Unplugged, de 2012, y llegó al tercer puesto de iTunes Australia antes de que tuvieran contrato con una gran discográfica. Somewhere New salió también en 2012 pero después, y los otros dos títulos son EP reales de 2014, ya en plena promoción del álbum debut. La pregunta mide el orden de los primeros pasos.",
+      "opts": [
+        ["Somewhere New", "También de 2012, pero posterior a su primer EP."],
+        ["She Looks So Perfect", "Es un EP de 2014, ya con la maquinaria del álbum debut en marcha."],
+        ["Unplugged", "De 2012. Llegó al tercer puesto de iTunes Australia antes de que tuvieran contrato con una gran discográfica."],
+        ["Don't Stop", "Otro EP de 2014, del mismo ciclo de promoción."]
+      ]
+    },
+    {
+      "era": "Discografía",
+      "q": "¿Cuántos álbumes de estudio publicó la banda hasta 2025?",
+      "a": 3,
+      "why": "Hasta 2025 la banda tiene seis álbumes de estudio: el homónimo de 2014, Sounds Good Feels Good, Youngblood, Calm, 5SOS5 y Everyone's a Star!, publicado en noviembre de 2025. Los seis debutaron en el número uno en Australia, que es el dato que hace la cifra fácil de recordar y difícil de adivinar a la baja.",
+      "opts": [
+        ["Tres", "Se queda corto: solo entre 2014 y 2020 ya hay cuatro."],
+        ["Cuatro", "Esa era la cuenta hasta Calm, en 2020."],
+        ["Cinco", "Esa era la cuenta hasta 5SOS5, en 2022."],
+        ["Seis", "El homónimo, Sounds Good Feels Good, Youngblood, Calm, 5SOS5 y Everyone's a Star!, de noviembre de 2025. Los seis debutaron número uno en Australia."]
+      ]
+    }
+  ]
+}

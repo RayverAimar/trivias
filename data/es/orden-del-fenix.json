@@ -1,0 +1,516 @@
+{
+  "slug": "orden-del-fenix",
+  "name": "La Orden del Fénix",
+  "title": "La Orden del Fénix · Examen",
+  "intro": "20 preguntas. El libro más largo de la saga, y el que más recortó el cine.",
+  "perfectNote": "Veinte de veinte. Ni Umbridge te saca un punto.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Trol",
+      "note": "No debo responder al azar. No debo responder al azar."
+    },
+    {
+      "min": 7,
+      "label": "Insatisfactorio",
+      "note": "Este es el libro que más pierde en la adaptación, y se nota."
+    },
+    {
+      "min": 11,
+      "label": "Aceptable",
+      "note": "Tienes lo central: Umbridge, el ED y el final."
+    },
+    {
+      "min": 15,
+      "label": "Supera las expectativas",
+      "note": "Buen curso, con algún hueco en el Departamento de Misterios."
+    },
+    {
+      "min": 18,
+      "label": "Extraordinario",
+      "note": "Nivel Ejército de Dumbledore. Te leíste las novecientas páginas."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Little Whinging",
+      "q": "¿Qué obliga a Harry a usar magia frente a un muggle en verano?",
+      "a": 2,
+      "why": "Dos dementores atacan a Harry y Dudley en el callejón, y Harry conjura un patronus para salvar a su primo: eso es magia frente a un muggle, y el Ministerio lo usa como excusa para intentar expulsarlo. El detalle importante es que los dementores no llegaron solos: los mandó Umbridge desde el Ministerio, algo que se sabe recién al final. Los inferi son criaturas del libro siguiente.",
+      "opts": [
+        [
+          "Un mortífago",
+          "No aparece ninguno en el callejón."
+        ],
+        [
+          "Un boggart",
+          "No hay boggarts ese verano, y un boggart no habría dejado a Dudley en ese estado."
+        ],
+        [
+          "Dos dementores que atacan a Dudley",
+          "Conjura un patronus para salvarlo, y el Ministerio lo usa como excusa para expulsarlo."
+        ],
+        [
+          "Un inferi",
+          "Esas criaturas llegan un libro más tarde."
+        ]
+      ]
+    },
+    {
+      "era": "Little Whinging",
+      "q": "¿Qué resulta ser la señora Figg, la vecina de los gatos?",
+      "a": 0,
+      "why": "La señora Figg es una squib, es decir alguien nacido en familia mágica pero sin poderes, y Dumbledore la puso en el barrio desde el principio para vigilar a Harry; su declaración es clave en el juicio. La respuesta de que era una muggle común es lo que Harry creyó toda su infancia, y ahí está la sorpresa. No trabaja para el Ministerio: responde a Dumbledore.",
+      "opts": [
+        [
+          "Una squib que vigilaba a Harry",
+          "Nació en familia mágica pero sin poderes. Dumbledore la puso ahí desde el principio, y declara en el juicio."
+        ],
+        [
+          "Una bruja del Ministerio",
+          "No trabaja para el Ministerio: quien la puso en el barrio fue Dumbledore, y le responde a él."
+        ],
+        [
+          "Una animaga",
+          "No es animaga: no tiene poderes de ningún tipo, y eso es justamente lo que la vuelve invisible como vigilante."
+        ],
+        [
+          "Una muggle común",
+          "Eso creía Harry desde chico, y ahí está la sorpresa."
+        ]
+      ]
+    },
+    {
+      "era": "La sede",
+      "q": "¿Dónde está el cuartel general de la Orden?",
+      "a": 1,
+      "why": "La sede es Grimmauld Place número 12, la casa familiar de los Black que Sirius hereda y detesta, oculta con el encantamiento fidelio. La Madriguera es la respuesta intuitiva porque es donde se reúne siempre la familia, pero justamente por conocida no sirve de escondite. Un sótano del Ministerio sería el peor lugar posible, con Fudge negando todo desde arriba.",
+      "opts": [
+        [
+          "En La Madriguera",
+          "Es la casa de los Weasley, no la sede."
+        ],
+        [
+          "En Grimmauld Place número 12",
+          "La casa familiar de los Black, que Sirius odia y hereda. Está oculta por el encantamiento fidelio."
+        ],
+        [
+          "En Hogsmeade",
+          "En Hogsmeade no hay sede. El pueblo aparece, pero como lugar de reunión ocasional."
+        ],
+        [
+          "Bajo el Ministerio",
+          "Sería el peor escondite posible."
+        ]
+      ]
+    },
+    {
+      "era": "Hogwarts",
+      "q": "¿Qué castigo le impone Umbridge a Harry?",
+      "a": 3,
+      "why": "El castigo es escribir con una pluma que graba las palabras en su propia piel: «no debo decir mentiras», con su sangre como tinta, y la cicatriz le queda en el dorso de la mano. Copiar líneas en pergamino es la respuesta casi correcta y por eso está: la forma del castigo es la misma, lo que cambia es el instrumento, y ese cambio es todo el sentido del personaje.",
+      "opts": [
+        [
+          "Limpiar calderos",
+          "Ese es el estilo de Snape."
+        ],
+        [
+          "Ir al bosque prohibido",
+          "Al bosque no lo manda: el castigo de Umbridge pasa entero dentro de su despacho."
+        ],
+        [
+          "Copiar líneas en un pergamino común",
+          "Casi. Copiar líneas es la forma, pero la pluma que le da no usa tinta."
+        ],
+        [
+          "Escribir con una pluma que graba en su piel",
+          "«No debo decir mentiras», escrito con su propia sangre. La cicatriz le queda en el dorso de la mano."
+        ]
+      ]
+    },
+    {
+      "era": "La resistencia",
+      "q": "¿Quién propone el nombre «Ejército de Dumbledore»?",
+      "a": 2,
+      "why": "El nombre lo propone Ginny: dice que Ejército de Dumbledore es exactamente lo que más teme el Ministerio, así que mejor usarlo. Hermione es la que organiza el grupo y hechiza la lista de miembros, lo que la vuelve la opción esperable, pero el bautismo no es suyo. Harry en realidad se resiste a un nombre tan grandilocuente.",
+      "opts": [
+        [
+          "Hermione",
+          "Ella organiza todo y hechiza la lista, pero el nombre no es suyo."
+        ],
+        [
+          "Harry",
+          "Se resiste bastante a que lleve ese aire."
+        ],
+        [
+          "Ginny",
+          "Dice que es justo lo que más teme el Ministerio, así que mejor usarlo."
+        ],
+        [
+          "Neville",
+          "Se suma con entusiasmo, pero no lo bautiza."
+        ]
+      ]
+    },
+    {
+      "era": "La resistencia",
+      "q": "¿Cómo se enteran de las reuniones los miembros del ED?",
+      "a": 1,
+      "why": "Se enteran con galeones falsos encantados: Hermione les aplica un encantamiento protaico, de modo que al cambiar la fecha en el suyo cambia en todos. La solución es deliberadamente discreta porque el año entero se juega en no dejar rastro: las lechuzas están interceptadas y el patronus como mensajero se usa después, entre miembros de la Orden.",
+      "opts": [
+        [
+          "Por lechuza",
+          "Demasiado fácil de interceptar."
+        ],
+        [
+          "Con galeones falsos encantados",
+          "Hermione les aplica un encantamiento protaico: al cambiar el suyo, cambian todos con la fecha."
+        ],
+        [
+          "Por el mapa del merodeador",
+          "El mapa muestra dónde está cada uno, no convoca a nadie, y para entonces lo tiene Umbridge en el punto de mira."
+        ],
+        [
+          "Con patronus",
+          "Esa técnica se usa después, entre miembros de la Orden."
+        ]
+      ]
+    },
+    {
+      "era": "La resistencia",
+      "q": "¿Quién delata al Ejército de Dumbledore?",
+      "a": 0,
+      "why": "Los delata Marietta Edgecombe, amiga de Cho, y el maleficio que Hermione había puesto en la lista le deja la palabra escrita en la cara durante meses. Cho aparece como opción porque Harry sospecha de ella y esa sospecha destruye lo que había entre los dos, pero no fue ella. Zacharias Smith desconfía todo el año sin llegar nunca a delatar.",
+      "opts": [
+        [
+          "Marietta Edgecombe",
+          "La amiga de Cho. El maleficio de Hermione le deja escrita la palabra en la cara durante meses."
+        ],
+        [
+          "Cho Chang",
+          "Harry sospecha de ella y eso destroza lo que había entre los dos, pero no fue ella."
+        ],
+        [
+          "Zacharias Smith",
+          "Desconfía todo el tiempo, sin llegar a delatar."
+        ],
+        [
+          "Nadie: los descubren por casualidad",
+          "Hubo delación, y con nombre propio."
+        ]
+      ]
+    },
+    {
+      "era": "Criaturas",
+      "q": "¿Quiénes pueden ver a los thestrals?",
+      "a": 3,
+      "why": "Solo ven a los thestrals quienes presenciaron una muerte y la asimilaron. Harry empieza a verlos por Cedric, y Luna los ve desde chica por la muerte de su madre, lo que explica por qué unos alumnos ven caballos y otros carruajes vacíos. Ni el linaje ni la edad ni la magia oscura tienen nada que ver: es una regla sobre la experiencia, no sobre el poder.",
+      "opts": [
+        [
+          "Solo los magos oscuros",
+          "No tiene nada que ver con la magia oscura: la condición para verlos es haber presenciado una muerte."
+        ],
+        [
+          "Los que tienen sangre mágica pura",
+          "El linaje no interviene."
+        ],
+        [
+          "Solo los adultos",
+          "La edad tampoco."
+        ],
+        [
+          "Quienes vieron morir a alguien y lo asimilaron",
+          "Harry empieza a verlos por Cedric. Luna los ve desde chica, por su madre."
+        ]
+      ]
+    },
+    {
+      "era": "La prensa",
+      "q": "¿Dónde se publica la entrevista donde Harry cuenta lo que pasó de verdad?",
+      "a": 1,
+      "why": "La entrevista sale en El Quisquilloso, la revista del padre de Luna, y la escribe Rita Skeeter gratis porque Hermione la tiene chantajeada con su secreto de animaga. El Profeta queda descartado por lo contrario: se pasa el año desacreditándolo, y por eso la única vía posible es una publicación marginal de la que nadie esperaba nada.",
+      "opts": [
+        [
+          "En El Profeta",
+          "El Profeta se dedica todo el año a desacreditarlo."
+        ],
+        [
+          "En El Quisquilloso",
+          "La revista del padre de Luna. La escribe Rita Skeeter gratis, presionada por Hermione."
+        ],
+        [
+          "En Corazón de Bruja",
+          "Publica chismes sobre él, no la entrevista."
+        ],
+        [
+          "En un panfleto del ED",
+          "El ED no imprime nada: es un grupo clandestino, y publicar lo delataría."
+        ]
+      ]
+    },
+    {
+      "era": "El pasado",
+      "q": "¿Qué ve Harry en el peor recuerdo de Snape?",
+      "a": 2,
+      "why": "Ve a su padre humillando a Snape junto al lago: James lo cuelga cabeza abajo delante de todos, y Snape, defendido por Lily, la llama sangre sucia. El recuerdo destruye la imagen que Harry tenía de su padre, y es el momento en que entiende de dónde viene el odio de Snape. La opción de Snape torturando a alguien invierte los papeles: ahí él es el humillado.",
+      "opts": [
+        [
+          "A Snape torturando a un compañero",
+          "Es el humillado, no el que humilla."
+        ],
+        [
+          "A Lily besando a James",
+          "Lily aparece, pero defendiendo a Snape."
+        ],
+        [
+          "A su padre humillando a Snape junto al lago",
+          "James lo cuelga cabeza abajo delante de todos, y Snape llama sangre sucia a Lily. Harry queda destrozado."
+        ],
+        [
+          "A Voldemort reclutándolo",
+          "Eso no está en ese recuerdo."
+        ]
+      ]
+    },
+    {
+      "era": "Ocluir la mente",
+      "q": "¿Qué le enseña Snape a Harry en clases privadas?",
+      "a": 0,
+      "why": "Le enseña oclumancia, el arte de cerrar la mente a las intrusiones, y las clases terminan pésimo cuando Harry espía el pensadero. La legeremancia es su opuesto exacto y es lo que Snape practica sobre él, lo que hace de esa opción la confusión más fácil de cometer. El patronus lo aprendió con Lupin en tercer año y la aparición se enseña en sexto.",
+      "opts": [
+        [
+          "Oclumancia",
+          "El arte de cerrar la mente a las intrusiones. Las clases terminan pésimo cuando Harry espía el pensadero."
+        ],
+        [
+          "Legeremancia",
+          "Es lo contrario, y es lo que Snape practica sobre él."
+        ],
+        [
+          "A conjurar un patronus",
+          "Eso se lo enseñó Lupin en tercer año."
+        ],
+        [
+          "Aparición",
+          "Las clases de aparición son en sexto año."
+        ]
+      ]
+    },
+    {
+      "era": "Los gemelos",
+      "q": "¿Cómo se van Fred y George del colegio?",
+      "a": 1,
+      "why": "Se van volando en escoba después de dejar un pantano portátil en un pasillo, y salen por el vestíbulo delante de todo el colegio invitando a visitar su nueva tienda del callejón Diagon. Que Umbridge los expulse es lo contrario de lo que pasa, y ahí está lo humillante para ella: se van ellos, en sus términos y con público. El Ford Anglia vive salvaje en el bosque desde segundo año.",
+      "opts": [
+        [
+          "Con el Ford Anglia",
+          "El coche vive en el bosque desde segundo año."
+        ],
+        [
+          "Volando en escoba tras dejar un pantano portátil",
+          "Salen por el vestíbulo delante de todos, invitando a la escuela a visitar su nueva tienda del callejón Diagon."
+        ],
+        [
+          "Los expulsa Umbridge",
+          "Se van ellos, y eso es justamente lo humillante para ella."
+        ],
+        [
+          "En el expreso, sin más",
+          "Irse en el expreso como todos sería lo contrario de lo que buscan: querían que el colegio entero lo viera."
+        ]
+      ]
+    },
+    {
+      "era": "Hagrid",
+      "q": "¿Qué esconde Hagrid en el bosque prohibido?",
+      "a": 3,
+      "why": "Esconde a Grawp, su hermano gigante, al que trajo de las montañas y al que intenta enseñar a hablar; se lo confía a Harry y Hermione antes de irse del colegio. Las acromántulas son un buen distractor porque también viven en ese bosque y Hagrid las crió, pero no son un secreto nuevo. El dragón pertenece al primer libro.",
+      "opts": [
+        [
+          "Un dragón",
+          "Norberto es cosa del primer libro."
+        ],
+        [
+          "Un centauro herido",
+          "No hay centauro herido. Los centauros del bosque son parte del problema de Hagrid, no su secreto."
+        ],
+        [
+          "Una acromántula joven",
+          "Aragog y su familia viven ahí, pero no es lo que oculta."
+        ],
+        [
+          "A Grawp, su hermano gigante",
+          "Lo trajo de las montañas y trata de enseñarle a hablar. Se lo confía a Harry y Hermione antes de irse."
+        ]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "¿Qué canción inventan los de Slytherin para desestabilizar a Ron?",
+      "a": 2,
+      "why": "La canción es «Weasley es nuestro rey», que los de Slytherin corean para hundir a Ron en su primer año como guardián. El detalle que la vuelve memorable es el final: cuando Gryffindor gana la copa, son sus propios compañeros los que la cantan en serio. Los otros títulos no existen en el libro.",
+      "opts": [
+        [
+          "«Weasley no vale nada»",
+          "No es el título, aunque el insulto va en esa dirección: la canción usa la palabra rey en tono burlón."
+        ],
+        [
+          "«El guardián del agujero»",
+          "Tampoco. Ron es guardián y el estribillo se burla justo de eso, pero no con ese nombre."
+        ],
+        [
+          "«Weasley es nuestro rey»",
+          "La corean en las gradas para hundirlo, y al final del curso los de Gryffindor la cantan en serio, cuando gana."
+        ],
+        [
+          "«El pobre Ronald»",
+          "No existe. La canción usa el apellido, no el nombre de pila."
+        ]
+      ]
+    },
+    {
+      "era": "Adivinación",
+      "q": "¿Quién ocupa el puesto cuando Umbridge despide a Trelawney?",
+      "a": 0,
+      "why": "El puesto lo ocupa el centauro Firenze, contratado por Dumbledore, y eso le cuesta el exilio de su propia manada por servir a los humanos; da clases en un aula transformada en claro de bosque. Umbridge no puede ocuparlo porque dicta Defensa y su plan es controlar, no enseñar. La materia no se cancela y Slughorn llega un año después, para Pociones.",
+      "opts": [
+        [
+          "El centauro Firenze",
+          "Dumbledore lo contrata, lo que le cuesta el exilio de su manada. Da clases en un aula convertida en claro de bosque."
+        ],
+        [
+          "La propia Umbridge",
+          "Ella dicta Defensa."
+        ],
+        [
+          "Nadie: se cancela la materia",
+          "Sigue dictándose."
+        ],
+        [
+          "Slughorn",
+          "Aparece un año después, y para Pociones."
+        ]
+      ]
+    },
+    {
+      "era": "La profecía",
+      "q": "¿Qué dice la parte clave de la profecía sobre Harry y Voldemort?",
+      "a": 1,
+      "why": "La parte clave dice que ninguno de los dos puede vivir mientras el otro siga con vida, y que el señor tenebroso marcaría a su igual. Lo decisivo es que Snape escuchó solo la primera mitad y se la llevó a Voldemort, que es lo que provocó el ataque a los Potter. Neville aparece como opción porque encajaba igual de bien en la descripción, y eso es lo perturbador, pero la profecía no nombra a nadie.",
+      "opts": [
+        [
+          "Que Harry morirá joven",
+          "La profecía no habla de edades ni fechas: habla de una dependencia mutua entre los dos."
+        ],
+        [
+          "Que ninguno de los dos puede vivir mientras el otro siga con vida",
+          "Y que el señor tenebroso marcaría a su igual. Snape escuchó solo la primera mitad y se la llevó a Voldemort."
+        ],
+        [
+          "Que Neville es el elegido",
+          "Podría haberlo sido, y eso es lo perturbador, pero la profecía no lo nombra."
+        ],
+        [
+          "Que Dumbledore lo derrotará",
+          "Dumbledore no figura en la profecía, y esa ausencia es parte de lo que la vuelve inevitable para Harry."
+        ]
+      ]
+    },
+    {
+      "era": "El Departamento de Misterios",
+      "q": "¿Cómo muere Sirius?",
+      "a": 3,
+      "why": "Bellatrix lo alcanza con un hechizo y Sirius cae hacia atrás, atravesando el velo del arco. La muerte no es un avada kedavra ni una caída común: el velo funciona como una frontera de la que nadie vuelve, y esa ambigüedad es lo que hace que Harry se niegue a aceptarla. Voldemort llega al Ministerio después, y Colagusano no está presente.",
+      "opts": [
+        [
+          "Con un avada kedavra de Voldemort",
+          "Voldemort llega después."
+        ],
+        [
+          "Lo mata Colagusano",
+          "Colagusano no está en el Departamento de Misterios esa noche."
+        ],
+        [
+          "Cae de una escalera",
+          "No es una caída común: cae hacia atrás y atraviesa el velo del arco."
+        ],
+        [
+          "Bellatrix lo alcanza y cae detrás del velo",
+          "El arco del velo funciona como una frontera. Nadie vuelve de ahí, por más que Harry lo intente."
+        ]
+      ]
+    },
+    {
+      "era": "El Ministerio",
+      "q": "¿Por qué el Ministerio deja por fin de negar el regreso de Voldemort?",
+      "a": 2,
+      "why": "El Ministerio cambia porque Fudge ve a Voldemort con sus propios ojos en el atrio, donde aparece un instante tras el duelo con Dumbledore y delante de una docena de funcionarios. El testimonio de Harry llevaba un año sin ser creído, lo que descarta esa opción por insuficiente, y la fuga de Azkaban ya la habían explicado culpando a Sirius. El Profeta cambia de tono después, no antes.",
+      "opts": [
+        [
+          "Por el testimonio de Harry",
+          "Llevaba un año declarando sin que nadie le creyera."
+        ],
+        [
+          "Por un artículo de El Profeta",
+          "El diario cambia después, no antes."
+        ],
+        [
+          "Porque Fudge lo ve con sus propios ojos en el atrio",
+          "Aparece un instante tras el duelo con Dumbledore, delante de una docena de funcionarios."
+        ],
+        [
+          "Por la fuga de Azkaban",
+          "La fuga la explicaron culpando a Sirius."
+        ]
+      ]
+    },
+    {
+      "era": "Fin de curso",
+      "q": "¿Qué le pasa a Umbridge al final del curso?",
+      "a": 1,
+      "why": "Se la llevan los centauros al bosque después de que ella los insulte llamándolos híbridos, y vuelve muda y aterrada por cualquier ruido de cascos. Que la despidiera el Ministerio no encaja porque el Ministerio la habría sostenido: era su enviada. Dumbledore estaba prófugo hasta ese mismo momento, así que no podía expulsarla.",
+      "opts": [
+        [
+          "La despide el Ministerio",
+          "El Ministerio la habría sostenido."
+        ],
+        [
+          "Se la llevan los centauros al bosque",
+          "Los insulta llamándolos híbridos y se la cargan entre los árboles. Vuelve muda y aterrada por los ruidos de cascos."
+        ],
+        [
+          "La expulsa Dumbledore",
+          "Dumbledore estaba prófugo hasta ese momento."
+        ],
+        [
+          "Renuncia",
+          "Jamás renunciaría por su cuenta: se va del castillo en la enfermería, no por decisión propia."
+        ]
+      ]
+    },
+    {
+      "era": "El regalo",
+      "q": "¿Qué le regala Sirius a Harry para poder comunicarse, y que él no abre a tiempo?",
+      "a": 0,
+      "why": "Le regala un espejo de dos caras, el par del que usaba con James cuando los castigaban por separado, para poder hablar cuando quisiera. Harry lo guarda sin abrir el paquete y descubre lo que era cuando ya no sirve de nada, lo que convierte el regalo en el objeto más amargo del libro. El cuchillo mágico también existe, pero se lo dio en Navidad y se derrite en una puerta del Ministerio.",
+      "opts": [
+        [
+          "Un espejo de dos caras",
+          "El par del que usaba con James en los castigos. Harry lo guarda sin mirar y lo descubre cuando ya no sirve de nada."
+        ],
+        [
+          "Una lechuza",
+          "Ya tiene a Hedwig."
+        ],
+        [
+          "Un cuchillo mágico",
+          "Ese se lo dio en Navidad y se derrite en una puerta del Ministerio."
+        ],
+        [
+          "Un traslador",
+          "Nunca le da un traslador. El objeto que le regala sirve para hablar, no para viajar."
+        ]
+      ]
+    }
+  ]
+}

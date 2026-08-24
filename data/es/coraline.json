@@ -1,0 +1,516 @@
+{
+  "slug": "coraline",
+  "name": "Coraline",
+  "title": "Coraline · Examen de la puerta pequeña",
+  "intro": "Basado sobre todo en la película de 2009, con algunas trampas sacadas del libro de Neil Gaiman.",
+  "perfectNote": "Veinte de veinte. Ni un botón de más.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Botones para ti",
+      "note": "La Otra Madre ya está enhebrando la aguja. Vuelve a verla."
+    },
+    {
+      "min": 7,
+      "label": "Te falta un ojo",
+      "note": "Recuerdas las escenas grandes y casi nada más."
+    },
+    {
+      "min": 11,
+      "label": "Pasas la puerta",
+      "note": "Conoces la trama, se te escapan las esquinas."
+    },
+    {
+      "min": 15,
+      "label": "Buena vista",
+      "note": "Te fijaste en los detalles del fondo, que es donde vive esta historia."
+    },
+    {
+      "min": 18,
+      "label": "Tienes la piedra",
+      "note": "Ves lo que los demás no. Nivel relectura anual."
+    }
+  ],
+  "questions": [
+    {
+      "era": "La mudanza",
+      "q": "¿Cuál es el apellido de Coraline?",
+      "a": 1,
+      "why": "Es Coraline Jones, y el chiste que la persigue toda la historia es que casi todos le dicen Caroline, lo que la saca de quicio y de paso explica por qué se siente invisible en su propia casa. Los otros apellidos pertenecen a los vecinos del edificio: Spink es una de las dos ancianas de abajo, Bobinsky el de arriba, y Lovat es el de Wybie y su abuela, que son los dueños.",
+      "opts": [
+        [
+          "Lovat",
+          "Ese es el apellido de Wybie y su abuela, los dueños del edificio."
+        ],
+        [
+          "Jones",
+          "Coraline Jones. Y todo el mundo le dice Caroline, cosa que la saca de quicio."
+        ],
+        [
+          "Spink",
+          "Es una de las vecinas del piso de abajo."
+        ],
+        [
+          "Bobinsky",
+          "Ese es el vecino de arriba."
+        ]
+      ]
+    },
+    {
+      "era": "La mudanza",
+      "q": "¿Cómo se llama el edificio al que se mudan?",
+      "a": 2,
+      "why": "El edificio se llama el Palacio Rosa: una casona vieja pintada de rosa desvaído y dividida en departamentos, con el jardín descuidado donde Coraline se aburre. El nombre importa porque el lugar es un personaje más: es la casa la que tiene la puerta, no la familia. Los otros nombres suenan verosímiles pero no aparecen en la historia.",
+      "opts": [
+        [
+          "La Casa Torcida",
+          "Nombre inventado. El edificio se llama por su color, no por su forma."
+        ],
+        [
+          "Villa Botón",
+          "Suena a la historia por los botones, pero no es el nombre del lugar."
+        ],
+        [
+          "El Palacio Rosa",
+          "Una casona vieja dividida en departamentos, pintada de rosa desvaído."
+        ],
+        [
+          "Los Jardines Sombríos",
+          "No existe en la historia. El jardín está descuidado, pero el edificio se llama de otro modo."
+        ]
+      ]
+    },
+    {
+      "era": "Los padres",
+      "q": "¿De qué trabajan los padres de Coraline?",
+      "a": 3,
+      "why": "Los padres escriben un catálogo de jardinería y están contra reloj con la entrega, que es la razón concreta por la que ninguno de los dos le presta atención. La ironía que el libro subraya es que a ninguno le gusta la tierra: escriben sobre plantas sin tocarlas, mientras la hija busca algo que hacer. Botánicos en un invernadero es la respuesta cercana y por eso está ahí, pero cambia por completo el retrato.",
+      "opts": [
+        [
+          "Son botánicos en un invernadero",
+          "Trabajan con plantas, pero no así."
+        ],
+        [
+          "Tienen una tienda de antigüedades",
+          "No hay tienda de antigüedades. Los dos trabajan desde casa, frente a la computadora."
+        ],
+        [
+          "Son profesores universitarios",
+          "No dan clases: son escritores de un catálogo, con una fecha de entrega encima."
+        ],
+        [
+          "Escriben un catálogo de jardinería",
+          "Están contra reloj con la entrega, y por eso ninguno de los dos le presta atención. Lo irónico es que ni siquiera les gusta la tierra."
+        ]
+      ]
+    },
+    {
+      "era": "El vecino",
+      "q": "¿Cuál es el nombre completo de Wybie?",
+      "a": 0,
+      "why": "Se llama Wyborne Lovat, y él mismo reconoce que es un nombre horrible, razón por la que lo acorta a Wybie. Las opciones falsas mezclan su nombre con apellidos de otros vecinos, que es el error más fácil de cometer porque todos viven en el mismo edificio. El apellido Lovat es el que lo conecta con la dueña de la casa.",
+      "opts": [
+        [
+          "Wyborne Lovat",
+          "Él mismo admite que es un nombre horrible y por eso lo acorta."
+        ],
+        [
+          "Wyatt Bobinsky",
+          "Mezcla de dos personajes distintos."
+        ],
+        [
+          "William Byrne",
+          "Ese nombre no aparece. El apellido correcto lo comparte con la dueña del edificio."
+        ],
+        [
+          "Wybourne Spink",
+          "El apellido pertenece a otra vecina."
+        ]
+      ]
+    },
+    {
+      "era": "El vecino",
+      "q": "¿Por qué la abuela de Wybie no alquila a familias con niños?",
+      "a": 2,
+      "why": "No alquila a familias con niños porque su hermana gemela desapareció en esa casa: fue una de las víctimas de la Otra Madre. El detalle vuelve al final, cuando Coraline le devuelve el recuerdo con la fotografía, y ahí se cierra el círculo. Que los niños rompen todo es lo que Wybie repite al principio, y por eso figura primero: es la explicación de tapadera, no la razón real.",
+      "opts": [
+        [
+          "Porque los niños rompen todo",
+          "Es lo que Wybie le dice al principio, pero no es la razón real."
+        ],
+        [
+          "Por una cláusula del seguro",
+          "Nada burocrático: el motivo es personal y tiene que ver con alguien de su familia."
+        ],
+        [
+          "Porque su hermana gemela desapareció en esa casa",
+          "Fue una de las víctimas de la Otra Madre. Coraline le devuelve el recuerdo al final, con la fotografía."
+        ],
+        [
+          "Porque el pozo es peligroso",
+          "El pozo importa, pero no es el motivo."
+        ]
+      ]
+    },
+    {
+      "era": "Piso de arriba",
+      "q": "¿Qué asegura tener el señor Bobinsky en su departamento?",
+      "a": 1,
+      "why": "Asegura tener un circo de ratones saltarines que nunca actúan porque, según él, todavía no están listos. La gracia es que en el otro mundo el número sí ocurre, con música y todo, y eso es parte del señuelo: allí cada promesa incumplida del mundo real se cumple. El acordeón lo toca de verdad, lo que hace de esa opción un distractor razonable.",
+      "opts": [
+        [
+          "Una colección de relojes",
+          "No hay relojes. Lo que asegura tener son animales adiestrados."
+        ],
+        [
+          "Un circo de ratones saltarines",
+          "Nunca actúan porque, según él, todavía no están listos. En el otro mundo el número sí sucede."
+        ],
+        [
+          "Un observatorio",
+          "Vive en el ático, pero lo que dice tener ahí no es un telescopio."
+        ],
+        [
+          "Un taller de acordeones",
+          "Toca uno, pero no es lo que guarda."
+        ]
+      ]
+    },
+    {
+      "era": "Piso de abajo",
+      "q": "¿A qué se dedicaban Miss Spink y Miss Forcible?",
+      "a": 3,
+      "why": "Eran actrices de teatro y viven rodeadas de afiches de sus años de gloria, entre perros y té. En el otro mundo vuelven a ser jóvenes y actúan sobre un escenario, que es de nuevo la misma lógica del señuelo. La costura es la trampa fina: sí hay alguien que cose en la historia, pero es la Otra Madre y no con buenas intenciones.",
+      "opts": [
+        [
+          "Eran maestras",
+          "No fueron maestras. Los recuerdos que exhiben son de escenario, no de aula."
+        ],
+        [
+          "Eran costureras",
+          "La costura la maneja otro personaje, y no con buenas intenciones."
+        ],
+        [
+          "Eran veterinarias",
+          "Tienen muchos perros, pero no es su oficio."
+        ],
+        [
+          "Eran actrices de teatro",
+          "Viven rodeadas de afiches de sus años de gloria, y en el otro mundo vuelven a actuar jóvenes."
+        ]
+      ]
+    },
+    {
+      "era": "Un regalo",
+      "q": "¿Qué le dan Spink y Forcible que después resulta clave?",
+      "a": 0,
+      "why": "Le dan una piedra con un agujero en el medio, que sirve para ver lo que está perdido u oculto, y con ella Coraline encuentra los tres ojos escondidos. Es el único objeto que se le entrega y funciona, lo que la vuelve la respuesta clave del argumento. La llave negra existe pero la encuentra su madre en un cajón de la casa, no se la regalan.",
+      "opts": [
+        [
+          "Una piedra con un agujero en el medio",
+          "Sirve para ver cosas perdidas. Con ella encuentra los tres ojos escondidos."
+        ],
+        [
+          "Un dedal de plata",
+          "No hay ningún dedal en la historia. Lo que le dan sirve para mirar, no para coser."
+        ],
+        [
+          "Una llave negra",
+          "La llave la encuentra su madre en un cajón de la casa."
+        ],
+        [
+          "Un espejo de mano",
+          "El espejo aparece, pero no como regalo suyo."
+        ]
+      ]
+    },
+    {
+      "era": "El gato",
+      "q": "¿Cómo se llama el gato negro?",
+      "a": 2,
+      "why": "El gato no tiene nombre, y lo explica él mismo: los gatos no lo necesitan porque ya saben quiénes son, y los que andan poniéndose nombres son los perros y la gente. La respuesta no es un dato memorístico sino una idea del personaje, y por eso los nombres inventados que circulan como si fueran suyos resultan tan creíbles.",
+      "opts": [
+        [
+          "Sombra",
+          "No usa ningún nombre, y esa es justamente su respuesta cuando se lo preguntan."
+        ],
+        [
+          "Bigotes",
+          "Tampoco. El gato rechaza la idea misma de tener nombre."
+        ],
+        [
+          "No tiene nombre",
+          "Explica que los gatos no necesitan nombre porque ya saben quiénes son. Los que necesitan nombres son los perros y la gente."
+        ],
+        [
+          "Malachai",
+          "Nombre inventado que circula, pero no aparece en la historia."
+        ]
+      ]
+    },
+    {
+      "era": "La Otra Madre",
+      "q": "¿Qué le pide la Otra Madre a Coraline para que se quede para siempre?",
+      "a": 1,
+      "why": "Le pide que le deje coserle botones en los ojos, y saca la caja con la aguja, el hilo negro y los dos botones: ese es el precio de quedarse para siempre. La escena es literal y física a propósito, y de ahí viene toda la imaginería de la historia. Cortar el lazo con sus padres es lo que la Otra Madre quiere en el fondo, pero nunca lo plantea así: pide algo mucho más concreto.",
+      "opts": [
+        [
+          "Que le entregue su nombre",
+          "No hay trato con nombres. Lo que pide es algo físico, y trae la caja de costura para hacerlo."
+        ],
+        [
+          "Que le deje coserle botones en los ojos",
+          "Saca la caja con la aguja, el hilo negro y dos botones. Es el precio de quedarse."
+        ],
+        [
+          "Que corte el lazo con sus padres",
+          "Nunca lo plantea así: prefiere reemplazar a los padres antes que pedirle que renuncie a ellos."
+        ],
+        [
+          "Que le dé la piedra",
+          "La piedra le molesta, pero jamás la pone como condición para quedarse."
+        ]
+      ]
+    },
+    {
+      "era": "Detrás del espejo",
+      "q": "¿Cuántos niños fantasma encuentra Coraline?",
+      "a": 2,
+      "why": "Son tres niños fantasma, todos víctimas anteriores de la Otra Madre, atrapados detrás del espejo sin sus ojos y sin sus recuerdos. El número no es un detalle: define la estructura del desafío, porque hay que encontrar exactamente tres ojos escondidos, uno por cada uno.",
+      "opts": [
+        [
+          "Dos",
+          "Falta uno. Son los suficientes para que la búsqueda de los ojos tenga tres paradas."
+        ],
+        [
+          "Cuatro",
+          "Uno de más."
+        ],
+        [
+          "Tres",
+          "Todos víctimas anteriores de la Otra Madre, atrapados tras el espejo sin sus ojos ni sus recuerdos."
+        ],
+        [
+          "Cinco",
+          "Son menos. La cantidad coincide con el número de ojos que tiene que encontrar."
+        ]
+      ]
+    },
+    {
+      "era": "El desafío",
+      "q": "¿Qué tiene que encontrar Coraline para liberar a los fantasmas?",
+      "a": 3,
+      "why": "Tiene que encontrar sus tres ojos, disimulados en el otro mundo: uno en el jardín, uno en el teatro y uno en el ático. Los nombres son un distractor bueno porque los fantasmas efectivamente los olvidaron, pero recordarlos no es la tarea. Y la llave es una sola en toda la historia: la de la puerta pequeña.",
+      "opts": [
+        [
+          "Sus tres nombres",
+          "Los nombres los han olvidado, y no son el objeto de la búsqueda."
+        ],
+        [
+          "Tres llaves escondidas",
+          "Solo existe una llave, y es la de la puerta."
+        ],
+        [
+          "Sus tres retratos",
+          "No hay retratos que buscar. Lo que la Otra Madre les quitó fueron los ojos."
+        ],
+        [
+          "Sus tres ojos, escondidos en el otro mundo",
+          "Uno por cada fantasma, disimulados en el jardín, en el teatro y en el ático."
+        ]
+      ]
+    },
+    {
+      "era": "El desafío",
+      "q": "¿Dónde tiene la Otra Madre encerrados a los padres de Coraline?",
+      "a": 0,
+      "why": "Los tiene encerrados dentro de la bola de nieve que estaba sobre la chimenea, y se los ve diminutos golpeando el vidrio. El objeto es un detalle de decoración plantado desde el principio, que es la razón por la que pasa desapercibido. Detrás del espejo es la opción más difícil de descartar, porque ahí encierra a Coraline un rato junto a los fantasmas, pero no a sus padres.",
+      "opts": [
+        [
+          "Dentro de la bola de nieve",
+          "La que estaba sobre la chimenea. Se los ve diminutos, golpeando el vidrio."
+        ],
+        [
+          "En el pozo del jardín",
+          "El pozo importa, pero recién al final y para otra cosa: es donde termina la llave."
+        ],
+        [
+          "Detrás del espejo del pasillo",
+          "Ahí encierra a Coraline un rato, junto a los fantasmas, pero no a ellos."
+        ],
+        [
+          "En el sótano",
+          "El sótano existe en el otro mundo, pero ahí acaba el Otro Padre, no los padres reales."
+        ]
+      ]
+    },
+    {
+      "era": "El otro jardín",
+      "q": "Visto desde arriba, ¿qué forma tiene el jardín del otro mundo?",
+      "a": 1,
+      "why": "Visto desde arriba, el jardín tiene la forma de la cara de Coraline, y ella lo descubre desde la mantis mecánica del Otro Padre. La imagen resume la trampa entera: ese mundo no es un lugar, es un cebo hecho a su medida y para nadie más. La telaraña llega después, cuando el encanto se descompone y aparece la verdadera arquitectura.",
+      "opts": [
+        [
+          "Una telaraña",
+          "La telaraña llega después, cuando el mundo se descompone."
+        ],
+        [
+          "La cara de Coraline",
+          "Se ve desde la mantis mecánica del Otro Padre. Todo ese mundo está hecho para ella y solo para ella."
+        ],
+        [
+          "Un botón gigante",
+          "Los botones están en otros lugares, no en el trazado."
+        ],
+        [
+          "Un laberinto",
+          "No es un laberinto: el trazado dibuja algo reconocible desde el aire."
+        ]
+      ]
+    },
+    {
+      "era": "El otro mundo",
+      "q": "¿Qué le pasa al Otro Wybie?",
+      "a": 2,
+      "why": "El Otro Wybie tiene la boca cosida en una sonrisa permanente, porque la Otra Madre lo hizo callar cuando notó que a Coraline le molestaba lo mucho que hablaba el Wybie real. La lógica del castigo es la misma que la de los botones: todo se arregla cosiendo. La opción de que no exista es cierta pero para el libro, no para la película.",
+      "opts": [
+        [
+          "Habla sin parar",
+          "Al revés: es su versión silenciosa."
+        ],
+        [
+          "Es idéntico al original",
+          "Cambia justo en lo más visible: la Otra Madre le hizo algo a la boca."
+        ],
+        [
+          "Tiene la boca cosida en una sonrisa permanente",
+          "La Otra Madre lo hizo callar porque a Coraline le molestaba que hablara tanto."
+        ],
+        [
+          "No existe",
+          "Sí existe en la película. En el libro, en cambio, Wybie no aparece en absoluto."
+        ]
+      ]
+    },
+    {
+      "era": "El circo",
+      "q": "¿Qué son en realidad los ratones del otro señor Bobinsky?",
+      "a": 3,
+      "why": "Son ratas: cuando el encanto se cae, el circo de ratones se revela como una plaga al servicio de la Otra Madre, y una de ellas es la que se lleva un ojo. Que fueran muñecos de cuerda sería más benigno, y por eso está como opción: el punto es que están vivas y obedecen a alguien.",
+      "opts": [
+        [
+          "Muñecos de cuerda",
+          "Están vivos, y eso los hace peores."
+        ],
+        [
+          "Fantasmas",
+          "Los fantasmas son los tres niños."
+        ],
+        [
+          "Ilusiones",
+          "Son de carne y hueso: una de ellas se escapa llevándose un ojo entre los dientes."
+        ],
+        [
+          "Ratas",
+          "Cuando el encanto se cae, el circo se revela como una plaga de ratas al servicio de la Otra Madre."
+        ]
+      ]
+    },
+    {
+      "era": "El desenlace",
+      "q": "¿Qué aspecto toma la Otra Madre cuando cae la fachada?",
+      "a": 0,
+      "why": "Cuando cae la fachada, la Otra Madre se revela como una araña alargada hecha de agujas y metal, con el cuerpo de alfileres y los dedos como agujas de tejer. La forma no es casual: es la costurera que se convierte en su propio taller. La muñeca de trapo aparece en la historia pero como espía que la observa, no como su cuerpo.",
+      "opts": [
+        [
+          "Una araña alargada hecha de agujas y metal",
+          "Cuerpo de alfileres, dedos como agujas de tejer. El disfraz de madre se desarma por completo."
+        ],
+        [
+          "Una serpiente",
+          "No hay nada reptil en ella. Su forma verdadera está hecha de utensilios de costura."
+        ],
+        [
+          "Un espejo roto",
+          "El espejo es un escenario, no su forma."
+        ],
+        [
+          "Una muñeca de trapo gigante",
+          "La muñeca es su espía, no su cuerpo."
+        ]
+      ]
+    },
+    {
+      "era": "El desenlace",
+      "q": "¿Qué hace Coraline con la llave al final?",
+      "a": 1,
+      "why": "Tira la llave al fondo del pozo, con la mano de la Otra Madre todavía aferrada a ella, y con la ayuda de Wybie; después tapan el pozo. El gesto cierra la historia porque el pozo venía anunciado desde la primera escena como el lugar peligroso del jardín. Esconderla bajo la almohada sería el peor final posible, y es la opción que está ahí para medir si se recuerda el final o solo el clima.",
+      "opts": [
+        [
+          "La funde",
+          "No tiene con qué fundirla, y la mano de la Otra Madre sigue aferrada a la llave."
+        ],
+        [
+          "La tira al fondo del pozo",
+          "Con la mano de la Otra Madre todavía aferrada a ella, y con la ayuda de Wybie. Después tapan el pozo."
+        ],
+        [
+          "Se la da a la abuela de Wybie",
+          "Nunca llega a sus manos."
+        ],
+        [
+          "La esconde bajo la almohada",
+          "Guardarla en la casa dejaría la puerta disponible, que es exactamente lo que el final evita."
+        ]
+      ]
+    },
+    {
+      "era": "Libro contra película",
+      "q": "¿Qué personaje de la película no existe en el libro de Neil Gaiman?",
+      "a": 2,
+      "why": "Wybie no existe en el libro: lo creó la película para darle a Coraline con quién hablar, porque una historia filmada necesita diálogo donde la novela puede quedarse en el pensamiento. En el libro está mucho más sola, y eso cambia el tono. El gato, Bobinsky y los tres fantasmas sí están en la novela, aunque con variantes: en el libro las almas de los niños son tres canicas que Coraline guarda.",
+      "opts": [
+        [
+          "El gato",
+          "Está en los dos, y en el libro habla igual."
+        ],
+        [
+          "El señor Bobinsky",
+          "En el libro es el viejo loco de arriba con su circo de ratones, sin nombre ruso pero presente."
+        ],
+        [
+          "Wybie",
+          "Lo creó la película para que Coraline tuviera con quién hablar; en el libro está mucho más sola."
+        ],
+        [
+          "Los tres niños fantasma",
+          "Aparecen en el libro, y sus almas son tres canicas que Coraline guarda."
+        ]
+      ]
+    },
+    {
+      "era": "Detrás de cámara",
+      "q": "¿Quién dirigió la película de 2009?",
+      "a": 3,
+      "why": "La dirigió Henry Selick, el mismo de El extraño mundo de Jack, y fue el primer largometraje del estudio Laika. Tim Burton es el error más común porque produjo aquella película y su nombre quedó asociado al estilo, pero no tuvo nada que ver con esta. Gaiman escribió la novela y del Toro solo la elogió públicamente.",
+      "opts": [
+        [
+          "Tim Burton",
+          "El error más común. No tuvo nada que ver con esta película."
+        ],
+        [
+          "Neil Gaiman",
+          "Escribió la novela, no la dirigió."
+        ],
+        [
+          "Guillermo del Toro",
+          "Elogió mucho el film, pero no lo dirigió."
+        ],
+        [
+          "Henry Selick",
+          "El mismo de El extraño mundo de Jack, y primer largometraje del estudio Laika."
+        ]
+      ]
+    }
+  ]
+}

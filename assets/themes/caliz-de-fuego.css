@@ -1,0 +1,24 @@
+:root{
+  --accent:#1C7A96;
+  --accent-strong:#14576B;
+  --accent-soft:#E1F4F9;
+  --on-accent:#FFFFFF;
+  --cover-bg:#08232B;
+  --cover-ink:#A1DCED;
+}
+
+:root[data-theme="dark"]{
+  --accent:#5CC2E0;
+  --accent-strong:#8FD5EA;
+  --accent-soft:#101F23;
+  --on-accent:#17130A;
+}
+
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --accent:#5CC2E0;
+    --accent-strong:#8FD5EA;
+    --accent-soft:#101F23;
+    --on-accent:#17130A;
+  }
+}

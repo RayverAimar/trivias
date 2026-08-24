@@ -1,0 +1,516 @@
+{
+  "slug": "bts-volumen-2",
+  "name": "Examen ARMY vol. 2",
+  "title": "Examen ARMY · Segunda ronda",
+  "intro": "Otras 20. Créditos, letras, apodos y detalles que solo quedan si estuviste mirando.",
+  "perfectNote": "Veinte de veinte. Nada que repasar.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "A repasar",
+      "note": "Buena noticia: te queda todo el archivo por descubrir."
+    },
+    {
+      "min": 7,
+      "label": "Fan de repertorio",
+      "note": "Te sabes los temas; falta lo que pasó alrededor de ellos."
+    },
+    {
+      "min": 11,
+      "label": "Oyente atenta",
+      "note": "Conoces las canciones por dentro, pero la parte de premios y fechas flojea."
+    },
+    {
+      "min": 15,
+      "label": "Lectora de créditos",
+      "note": "Te leíste los booklets. Se te escapan un par de fechas, nada grave."
+    },
+    {
+      "min": 18,
+      "label": "Archivo viviente",
+      "note": "Sabes cosas que ni salen en los recopilatorios. Nivel cuenta de archivo."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Nombres reales",
+      "q": "¿Cuál es el nombre real de V?",
+      "a": 2,
+      "why": "El nombre real de V es Kim Taehyung, nacido el 30 de diciembre de 1995 en Daegu; el nombre artístico se lo puso la agencia poco antes del debut. Las otras tres opciones son nombres reales de compañeros, que es lo que vuelve difícil la pregunta si solo se conocen los nombres de escenario: Kim Seokjin es Jin, Min Yoongi es Suga y Jung Hoseok es J-Hope.",
+      "opts": [
+        [
+          "Kim Seokjin",
+          "Ese es Jin, el mayor del grupo."
+        ],
+        [
+          "Min Yoongi",
+          "Ese es Suga."
+        ],
+        [
+          "Kim Taehyung",
+          "Nacido el 30 de diciembre de 1995 en Daegu. El nombre artístico se lo puso la agencia poco antes del debut."
+        ],
+        [
+          "Jung Hoseok",
+          "Ese es J-Hope."
+        ]
+      ]
+    },
+    {
+      "era": "Geografía Bangtan",
+      "q": "¿Qué dos miembros son de Daegu?",
+      "a": 1,
+      "why": "De Daegu son Suga y V, y el satoori de la ciudad aparece varias veces en sus canciones y entrevistas. Las otras combinaciones mezclan ciudades reales del grupo y por eso cuestan: Jimin y Jungkook son los dos de Busan, J-Hope es de Gwangju, y RM de Ilsan, en el área de Seúl.",
+      "opts": [
+        [
+          "Jimin y Jungkook",
+          "Los dos son de Busan, no de Daegu."
+        ],
+        [
+          "Suga y V",
+          "Ambos crecieron en Daegu, y el satoori aparece varias veces en sus canciones."
+        ],
+        [
+          "Suga y J-Hope",
+          "J-Hope es de Gwangju, en la otra punta del país."
+        ],
+        [
+          "V y RM",
+          "RM es de Ilsan, en la zona de Seúl."
+        ]
+      ]
+    },
+    {
+      "era": "Noviembre de 2017",
+      "q": "¿Qué cambió RM ese mes?",
+      "a": 0,
+      "why": "En noviembre de 2017 dejó de llamarse Rap Monster y pasó a ser RM: quiso soltar la etiqueta de monstruo del rap y quedarse con las iniciales, que asoció a Real Me. Las demás opciones son hechos reales pero de otras fechas, y ahí está la trampa: es líder desde antes del debut, su mixtape es de 2015 y venía escribiendo y produciendo desde la etapa escolar.",
+      "opts": [
+        [
+          "Dejó de llamarse Rap Monster y pasó a ser RM",
+          "Quiso soltar la etiqueta de «monstruo del rap» y quedarse con las iniciales, que asoció a «Real Me»."
+        ],
+        [
+          "Se volvió líder del grupo",
+          "Es líder desde antes del debut."
+        ],
+        [
+          "Publicó su primer mixtape",
+          "Ese fue en 2015."
+        ],
+        [
+          "Empezó a producir para el grupo",
+          "Ya venía escribiendo y produciendo desde la etapa escolar."
+        ]
+      ]
+    },
+    {
+      "era": "Conciertos",
+      "q": "¿Cuál fue el primer concierto en solitario de BTS?",
+      "a": 3,
+      "why": "El primer concierto en solitario fue Episode II: The Red Bullet, en octubre de 2014. La numeración es la trampa deliberada de la pregunta: Episode I: BTS Begins se hizo en marzo de 2015, es decir después, porque la trilogía se numeró según el relato y no según el orden en que ocurrió.",
+      "opts": [
+        [
+          "Episode I: BTS Begins",
+          "Trampa: pese al «Episodio I», se hizo en marzo de 2015, después del otro."
+        ],
+        [
+          "The Wings Tour",
+          "Es de 2017, ya con estadios en varios países."
+        ],
+        [
+          "Love Yourself World Tour",
+          "Muy posterior, de 2018."
+        ],
+        [
+          "Episode II: The Red Bullet",
+          "Octubre de 2014. La trilogía se numeró al revés del orden en que ocurrió."
+        ]
+      ]
+    },
+    {
+      "era": "Wings, 2016",
+      "q": "¿Cuál es el solo de V en el álbum Wings?",
+      "a": 1,
+      "why": "El solo de V en Wings es «Stigma», con su voz grave y una culpa que arrastra desde los cortos del álbum. Las otras tres son los solos de sus compañeros en el mismo disco, lo que obliga a recordar la tanda completa: «Begin» es de Jungkook, «Lie» de Jimin y «Awake» de Jin, que cierra la serie.",
+      "opts": [
+        [
+          "«Begin»",
+          "Es el de Jungkook, sobre llegar a Seúl a los quince y encontrar hermanos."
+        ],
+        [
+          "«Stigma»",
+          "Su solo, con esa voz grave y una culpa que arrastra desde los cortos de Wings."
+        ],
+        [
+          "«Lie»",
+          "Ese es el de Jimin."
+        ],
+        [
+          "«Awake»",
+          "Ese es el de Jin, el que cierra la tanda de solos."
+        ]
+      ]
+    },
+    {
+      "era": "HYYH Pt.2",
+      "q": "¿A qué hace referencia «Whalien 52»?",
+      "a": 2,
+      "why": "«Whalien 52» alude a la ballena de 52 hercios, que canta en una frecuencia que ninguna otra ballena escucha, y esa imagen es la metáfora de soledad que sostiene el disco. Las otras lecturas convierten el 52 en un dato de calendario o de historia, que es el error natural cuando se ve un número en el título.",
+      "opts": [
+        [
+          "A un barco pesquero de Busan",
+          "No hay ninguna referencia náutica de ese tipo."
+        ],
+        [
+          "A 52 días de gira",
+          "El 52 no es un número de fechas: es una frecuencia, y de ahí sale la metáfora."
+        ],
+        [
+          "A la ballena de 52 hercios",
+          "Canta en una frecuencia que ninguna otra ballena escucha. Es la metáfora de la soledad del disco."
+        ],
+        [
+          "Al año 1952",
+          "La canción no tiene marco histórico."
+        ]
+      ]
+    },
+    {
+      "era": "Letras con doble fondo",
+      "q": "En «Ma City», J-Hope canta «062-518». ¿Qué significa?",
+      "a": 0,
+      "why": "062-518 combina el código telefónico de Gwangju, la ciudad natal de J-Hope, con el 18 de mayo, fecha del Levantamiento de Gwangju de 1980. Es un verso político escondido dentro de un tema de fiesta, y eso es lo que lo hace memorable. Su fecha de nacimiento no encaja: nació el 18 de febrero de 1994.",
+      "opts": [
+        [
+          "El código telefónico de Gwangju y el 18 de mayo",
+          "Su ciudad natal y la fecha del Levantamiento de Gwangju de 1980. Un verso político escondido en un tema de fiesta."
+        ],
+        [
+          "Su fecha de nacimiento",
+          "Nació el 18 de febrero de 1994."
+        ],
+        [
+          "Las coordenadas del edificio de Big Hit",
+          "No es una referencia a la agencia."
+        ],
+        [
+          "El número de su antiguo colegio",
+          "No es un número escolar. Las dos cifras señalan un lugar y una fecha de la historia de Corea."
+        ]
+      ]
+    },
+    {
+      "era": "Cyphers",
+      "q": "¿En qué álbum aparece «Cypher Pt.4»?",
+      "a": 3,
+      "why": "«Cypher Pt.4» cierra la saga en Wings, en 2016, con el estribillo de «I love, I love, I love myself». La pregunta se resuelve ubicando la serie completa, que es donde está la dificultad: la parte 1 debutó en O!RUL8,2?, la 2 en Skool Luv Affair y la 3 en Dark & Wild.",
+      "opts": [
+        [
+          "Dark & Wild",
+          "Ahí está «Cypher Pt.3: KILLER»."
+        ],
+        [
+          "Skool Luv Affair",
+          "Ahí va «Cypher Pt.2: Triptych»."
+        ],
+        [
+          "O!RUL8,2?",
+          "Ahí debutó la serie con «Cypher Pt.1»."
+        ],
+        [
+          "Wings",
+          "Cierra la saga en 2016, con el estribillo de «I love, I love, I love myself»."
+        ]
+      ]
+    },
+    {
+      "era": "Febrero de 2017",
+      "q": "¿En qué álbum salió «Spring Day»?",
+      "a": 1,
+      "why": "«Spring Day» salió en You Never Walk Alone, el repackage de Wings, en febrero de 2017, junto con «Not Today». Wings es la respuesta casi correcta y por eso cuesta: la canción pertenece a esa era pero no al disco original, y esa distinción entre álbum y reedición es justamente lo que la pregunta mide.",
+      "opts": [
+        [
+          "Wings",
+          "Está cerca, pero no: «Spring Day» llegó en la reedición."
+        ],
+        [
+          "You Never Walk Alone",
+          "Repackage de Wings. Salió junto con «Not Today»."
+        ],
+        [
+          "Love Yourself: Her",
+          "Es de septiembre de 2017, posterior."
+        ],
+        [
+          "The Most Beautiful Moment in Life: Young Forever",
+          "Ese es de 2016."
+        ]
+      ]
+    },
+    {
+      "era": "Japón",
+      "q": "¿Cuál fue su primer álbum en japonés?",
+      "a": 2,
+      "why": "El primer álbum en japonés fue Wake Up, de diciembre de 2014, con versiones japonesas de temas conocidos y canciones originales como «The Stars». Las demás son discos japoneses reales pero posteriores: Youth en 2016, Face Yourself en 2018 y Map of the Soul: 7 ~The Journey~ en 2020.",
+      "opts": [
+        [
+          "Youth",
+          "Es el segundo, de 2016."
+        ],
+        [
+          "Face Yourself",
+          "De 2018, bastante después."
+        ],
+        [
+          "Wake Up",
+          "Diciembre de 2014, con versiones japonesas y temas originales como «The Stars»."
+        ],
+        [
+          "Map of the Soul: 7 ~The Journey~",
+          "Es de 2020."
+        ]
+      ]
+    },
+    {
+      "era": "Mayo de 2016",
+      "q": "¿Cómo se llama la reedición que cerró la era HYYH?",
+      "a": 0,
+      "why": "La era HYYH cerró con Young Forever, en mayo de 2016: un doble disco con «Fire» y «Save Me» como promocionales y el corto que remata la trilogía. Las otras opciones son nombres reales del entorno del grupo pero de otro tipo de producto, que es lo que las hace tentadoras: Now 3 es un documental y Butterfly Dream fue una exposición.",
+      "opts": [
+        [
+          "Young Forever",
+          "Doble disco con «Fire» y «Save Me» como promocionales, y el corto del final de la trilogía."
+        ],
+        [
+          "Now 3",
+          "Es un documental, no un álbum."
+        ],
+        [
+          "Butterfly Dream",
+          "Nombre de una exposición, no del disco."
+        ],
+        [
+          "Epilogue",
+          "Aparece en el subtítulo del concierto, no como título del álbum."
+        ]
+      ]
+    },
+    {
+      "era": "Detrás de las canciones",
+      "q": "¿Quién fue el productor principal de casi todos los títulos de esa etapa?",
+      "a": 3,
+      "why": "El productor de cabecera de esa etapa es Pdogg, que está detrás de «No More Dream», «I Need U», «Fire», «Blood Sweat & Tears» y buena parte del catálogo. Los otros tres nombres aparecen de verdad en los créditos y por eso cuesta: Bang Si-hyuk firma mucho como compositor y letrista, Supreme Boi trabaja sobre todo con la línea de rap, y Slow Rabbit con las baladas.",
+      "opts": [
+        [
+          "Bang Si-hyuk",
+          "Participa mucho como compositor y letrista, pero no es el productor de cabecera."
+        ],
+        [
+          "Supreme Boi",
+          "Trabajó en varias, especialmente con la línea de rap, sin ser el principal."
+        ],
+        [
+          "Slow Rabbit",
+          "Firma varias baladas del grupo, pero tampoco lidera."
+        ],
+        [
+          "Pdogg",
+          "Está detrás de «No More Dream», «I Need U», «Fire», «Blood Sweat & Tears» y buena parte del catálogo."
+        ]
+      ]
+    },
+    {
+      "era": "Wings, 2016",
+      "q": "¿Qué canción del álbum está dedicada explícitamente a ARMY?",
+      "a": 2,
+      "why": "La canción dedicada explícitamente al fandom en Wings es «2!3!», cuyo subtítulo pide que haya más días buenos que malos, y que terminó siendo el tema que se canta a coro en los conciertos. Las demás también son canciones para ARMY, y ahí está la dificultad: «A Supplementary Story» salió en el repackage de 2017, «Magic Shop» en 2018 y «Mikrokosmos» en 2019.",
+      "opts": [
+        [
+          "«A Supplementary Story: You Never Walk Alone»",
+          "También va para el fandom, pero salió en el repackage de 2017."
+        ],
+        [
+          "«Magic Shop»",
+          "Es de Love Yourself: Tear, de 2018."
+        ],
+        [
+          "«2!3!»",
+          "Su subtítulo pide que haya más días buenos que malos. Se volvió el tema que se canta a coro en los conciertos."
+        ],
+        [
+          "«Mikrokosmos»",
+          "Es de Map of the Soul: Persona, de 2019."
+        ]
+      ]
+    },
+    {
+      "era": "Pre-debut",
+      "q": "¿A qué crew de hip hop underground perteneció RM antes de entrar a Big Hit?",
+      "a": 1,
+      "why": "Antes de Big Hit, RM rapeaba en Daenamhyup bajo el nombre Runch Randa, y fue desde esa escena underground que lo ficharon. Las otras opciones son sellos y grupos de rap coreano reales y muy conocidos, lo que las vuelve verosímiles, pero él nunca formó parte de ninguno.",
+      "opts": [
+        [
+          "Rhythm Power",
+          "Es un grupo de rap coreano real, sin vínculo con él."
+        ],
+        [
+          "Daenamhyup",
+          "Rapeaba ahí bajo el nombre Runch Randa. Big Hit lo fichó desde esa escena."
+        ],
+        [
+          "Illionaire Records",
+          "Sello de rap conocido, pero él nunca formó parte."
+        ],
+        [
+          "Amoeba Culture",
+          "Otro sello real, tampoco es el suyo."
+        ]
+      ]
+    },
+    {
+      "era": "Mayo de 2018",
+      "q": "¿Cuál fue el primer álbum de BTS en llegar al número uno del Billboard 200?",
+      "a": 0,
+      "why": "El primero en llegar al número uno del Billboard 200 fue Love Yourself: Tear, en mayo de 2018, y fue además el primer álbum mayoritariamente en coreano en encabezar esa lista. Las otras opciones son hitos reales de la misma escalada y por eso confunden: Her llegó al séptimo puesto, Wings al veintiséis, y Answer también fue número uno pero recién en agosto de ese año.",
+      "opts": [
+        [
+          "Love Yourself: Tear",
+          "Primer álbum mayoritariamente en coreano en encabezar la lista en la historia del ranking."
+        ],
+        [
+          "Love Yourself: Her",
+          "Llegó al puesto siete, muy alto, pero no al primero."
+        ],
+        [
+          "Wings",
+          "Entró en el veintiséis, récord para un grupo coreano en su momento."
+        ],
+        [
+          "Love Yourself: Answer",
+          "También fue número uno, pero recién en agosto de ese año."
+        ]
+      ]
+    },
+    {
+      "era": "Billboard Music Awards",
+      "q": "¿Cuál fue el primer premio que ganaron ahí, en 2017?",
+      "a": 2,
+      "why": "El primero fue Top Social Artist, en 2017, y el dato que quedó en la memoria es que cortaron una racha de seis años de Justin Bieber en esa categoría. Las otras categorías las ganaron o disputaron después, así que el error típico no es de nombre sino de fecha.",
+      "opts": [
+        [
+          "Top Duo/Group",
+          "Ese llegó años más tarde."
+        ],
+        [
+          "Top Song Sales Artist",
+          "Esa categoría también la ganaron, pero años después de la primera."
+        ],
+        [
+          "Top Social Artist",
+          "Cortaron una racha de seis años de Justin Bieber en esa categoría."
+        ],
+        [
+          "Top Selling Song",
+          "No corresponde a 2017. Ese año el premio que rompió la racha fue el de artista social."
+        ]
+      ]
+    },
+    {
+      "era": "Cumpleaños",
+      "q": "Jimin y V nacieron los dos en 1995. ¿Quién es mayor?",
+      "a": 1,
+      "why": "Jimin es mayor: nació el 13 de octubre de 1995 y V el 30 de diciembre del mismo año, así que hay poco más de dos meses de diferencia y los dos forman la llamada línea 95. Jungkook aparece como opción para descartar de una: es del 1 de septiembre de 1997 y es el menor del grupo.",
+      "opts": [
+        [
+          "V",
+          "Nació el 30 de diciembre, casi cerrando el año."
+        ],
+        [
+          "Jimin",
+          "Nació el 13 de octubre, unos meses antes. Son la «línea 95»."
+        ],
+        [
+          "Nacieron el mismo día",
+          "No, hay más de dos meses de diferencia."
+        ],
+        [
+          "Jungkook es mayor que los dos",
+          "Jungkook es del 1 de septiembre de 1997, el menor del grupo."
+        ]
+      ]
+    },
+    {
+      "era": "2017",
+      "q": "¿Qué clásico de Seo Taiji and Boys versionó BTS por el aniversario del grupo?",
+      "a": 3,
+      "why": "Versionaron «Come Back Home» en 2017, por los veinticinco años de Seo Taiji, y le hicieron video propio. Las otras tres son canciones emblemáticas del mismo artista, que es lo que hace la pregunta difícil: «Classroom Idea» es la que más encajaría con la etapa escolar de BTS, y precisamente por eso es la trampa más efectiva.",
+      "opts": [
+        [
+          "«Nan Arayo»",
+          "Es el debut de Seo Taiji, pero no el que rehicieron."
+        ],
+        [
+          "«Classroom Idea»",
+          "Encajaría con la etapa escolar de BTS, pero no fue esa."
+        ],
+        [
+          "«Regret of the Times»",
+          "Otro tema emblemático, tampoco."
+        ],
+        [
+          "«Come Back Home»",
+          "La rehicieron en 2017 por los veinticinco años de Seo Taiji, con video propio."
+        ]
+      ]
+    },
+    {
+      "era": "Septiembre de 2018",
+      "q": "¿Quién dio el discurso de BTS en la sede de la ONU?",
+      "a": 0,
+      "why": "El discurso de la ONU en septiembre de 2018 lo dio RM, en inglés, durante el lanzamiento de Generation Unlimited, y cerró con la idea de decir tu nombre y contar tu historia. Los siete estaban presentes, lo que hace razonable pensar que hablaron por turnos, pero eso ocurrió en la aparición de 2020.",
+      "opts": [
+        [
+          "RM",
+          "Habló en inglés en el lanzamiento de Generation Unlimited y cerró con la idea de decir tu nombre y tu historia."
+        ],
+        [
+          "Jin",
+          "Estuvo presente, pero no tomó la palabra."
+        ],
+        [
+          "Suga",
+          "Suga estuvo presente, pero el discurso lo dio el líder del grupo, en inglés."
+        ],
+        [
+          "Los siete por turnos",
+          "Se turnaron en la aparición de 2020, no en la de 2018."
+        ]
+      ]
+    },
+    {
+      "era": "Otoño de 2017",
+      "q": "¿Cuál fue la primera canción de BTS en entrar al Billboard Hot 100?",
+      "a": 1,
+      "why": "La primera entrada al Hot 100 fue «DNA», que debutó en el puesto 85 en 2017 y abrió la puerta a todo lo que vino después. «Mic Drop» es la confusión más razonable porque su remix llegó mucho más alto ese mismo año, pero fue después y no fue la primera. «Fake Love» es de 2018 y «Spring Day», pese a ser de las canciones más queridas, nunca entró en esa lista.",
+      "opts": [
+        [
+          "«Spring Day»",
+          "Es de las canciones más queridas del grupo, pero no entró en el Hot 100."
+        ],
+        [
+          "«DNA»",
+          "Debutó en el puesto 85 y fue la primera vez que el grupo apareció en esa lista."
+        ],
+        [
+          "«Mic Drop»",
+          "Su remix llegó bastante más alto, pero fue después de «DNA»."
+        ],
+        [
+          "«Fake Love»",
+          "Es de mayo de 2018, y para entonces ya habían entrado antes."
+        ]
+      ]
+    }
+  ]
+}

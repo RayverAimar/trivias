@@ -1,0 +1,516 @@
+{
+  "slug": "reliquias-de-la-muerte",
+  "name": "Las reliquias de la muerte",
+  "title": "Las reliquias de la muerte · Examen",
+  "intro": "20 preguntas. El único año sin colegio, y el que más cambia respecto de las películas.",
+  "perfectNote": "Veinte de veinte. Las tres reliquias son tuyas.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Trol",
+      "note": "Vuelve al cuento de los tres hermanos y empieza de nuevo."
+    },
+    {
+      "min": 7,
+      "label": "Insatisfactorio",
+      "note": "Las dos películas cambian bastante, y se nota en las respuestas."
+    },
+    {
+      "min": 11,
+      "label": "Aceptable",
+      "note": "Tienes la batalla; falta el camino hasta ella."
+    },
+    {
+      "min": 15,
+      "label": "Supera las expectativas",
+      "note": "Muy sólido, con algún hueco en la parte de las reliquias."
+    },
+    {
+      "min": 18,
+      "label": "Extraordinario",
+      "note": "Maestro de la muerte. Te sabes hasta las iniciales de la nota."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Los siete Potter",
+      "q": "¿Quién muere durante el traslado de Harry desde Privet Drive?",
+      "a": 2,
+      "why": "Muere Ojoloco Moody, alcanzado por Voldemort en pleno vuelo, y nunca recuperan el cuerpo. Mundungus, que viajaba con él, aparece como opción porque desaparece de la escena, pero se desaparece por pánico: huye, que es peor y bastante más propio del personaje. Kingsley sobrevive y termina siendo ministro, y Bill sale ileso de esa noche.",
+      "opts": [
+        [
+          "Kingsley Shacklebolt",
+          "Sobrevive y termina siendo ministro."
+        ],
+        [
+          "Bill Weasley",
+          "Sale ileso de esa noche."
+        ],
+        [
+          "Ojoloco Moody",
+          "Lo alcanza Voldemort en pleno vuelo. Nunca recuperan el cuerpo, y Mundungus, que iba con él, se desaparece por pánico."
+        ],
+        [
+          "Mundungus Fletcher",
+          "Huye, que es peor y también más propio de él."
+        ]
+      ]
+    },
+    {
+      "era": "Los siete Potter",
+      "q": "¿Qué lechuza no llega al final del viaje?",
+      "a": 0,
+      "why": "Muere Hedwig, en su jaula, mientras la moto de Sirius va bajo fuego. La pérdida abre el libro a propósito: es la primera muerte, no cambia la trama y sirve para marcar que la infancia de Harry terminó. Las otras lechuzas son reales dentro de la saga pero no participan del traslado: Errol se queda en La Madriguera y Pigwidgeon es de Ron.",
+      "opts": [
+        [
+          "Hedwig",
+          "Muere en la jaula, con la moto de Sirius bajo fuego. Es la primera pérdida del libro y marca el fin de la infancia."
+        ],
+        [
+          "Errol",
+          "Sigue en La Madriguera."
+        ],
+        [
+          "Pigwidgeon",
+          "Pigwidgeon no viaja esa noche: la lechuza de Ron se queda en La Madriguera."
+        ],
+        [
+          "Ninguna",
+          "Sí muere una, y el libro la coloca ahí a propósito: es la primera pérdida de las muchas que vienen."
+        ]
+      ]
+    },
+    {
+      "era": "El testamento",
+      "q": "¿Qué le deja Dumbledore a Ron?",
+      "a": 1,
+      "why": "A Ron le deja el desiluminador, que parece un simple apagavelas y termina siendo lo que lo guía de vuelta con sus amigos cuando escucha la voz de Hermione salir de él. Cada opción falsa es un legado real del mismo testamento y por eso la pregunta cuesta: los cuentos de Beedle el Bardo son para Hermione, y la snitch y la espada para Harry, aunque el Ministerio se niegue a entregar la segunda.",
+      "opts": [
+        [
+          "La espada de Gryffindor",
+          "Se la deja a Harry, y el Ministerio se niega a entregarla."
+        ],
+        [
+          "El desiluminador",
+          "Parece un simple apagavelas, pero termina guiándolo de vuelta con sus amigos cuando escucha la voz de Hermione."
+        ],
+        [
+          "Los cuentos de Beedle el Bardo",
+          "Ese libro es para Hermione."
+        ],
+        [
+          "La snitch de su primer partido",
+          "Esa es para Harry, con la inscripción sobre abrirse al cierre."
+        ]
+      ]
+    },
+    {
+      "era": "La boda",
+      "q": "¿Cómo se interrumpe la boda de Bill y Fleur?",
+      "a": 3,
+      "why": "La boda se interrumpe con el patronus de Kingsley, un lince plateado que atraviesa la carpa y anuncia que el ministro murió, que el Ministerio cayó y que vienen en camino. El aviso llega así porque es el método de la Orden para mensajes que no pueden interceptarse. La Marca Tenebrosa aparece en otros momentos de la saga, pero no esa noche.",
+      "opts": [
+        [
+          "Con un ataque de dementores",
+          "No hay dementores en la boda. Lo que llega es un aviso, y después los mortífagos."
+        ],
+        [
+          "Con un vociferador",
+          "No hay correo en la boda. El aviso llega por un medio que no se puede interceptar."
+        ],
+        [
+          "Con la Marca Tenebrosa en el cielo",
+          "La Marca no aparece esa noche: el aviso llega antes que los mortífagos."
+        ],
+        [
+          "Con el patronus de Kingsley anunciando que cayó el Ministerio",
+          "Un lince plateado atraviesa la carpa y avisa que el ministro murió y que vienen en camino."
+        ]
+      ]
+    },
+    {
+      "era": "El guardapelo",
+      "q": "¿Dónde encuentran el guardapelo de Slytherin?",
+      "a": 2,
+      "why": "Lo encuentran colgado del cuello de Umbridge, en el Ministerio, que lo usaba como prueba de un linaje puro inventado; se lo arrancan disfrazados con multijugos. Grimmauld Place es la respuesta a medias porque el guardapelo sí estuvo ahí, pero Mundungus lo había robado y vendido antes. En la cueva estaba el falso, y en Gringotts está la copa.",
+      "opts": [
+        [
+          "En Gringotts",
+          "Ahí está la copa de Hufflepuff."
+        ],
+        [
+          "En Grimmauld Place",
+          "Estuvo, pero Mundungus lo había robado antes."
+        ],
+        [
+          "Colgado del cuello de Umbridge, en el Ministerio",
+          "Lo usaba como prueba de un linaje puro inventado. Se lo arrancan disfrazados con multijugos."
+        ],
+        [
+          "En la cueva",
+          "El de la cueva era el falso de Regulus."
+        ]
+      ]
+    },
+    {
+      "era": "Las iniciales",
+      "q": "¿Quién era R.A.B., el de la nota del guardapelo falso?",
+      "a": 1,
+      "why": "R.A.B. es Regulus Arcturus Black, el hermano menor de Sirius: fue mortífago, se arrepintió al descubrir cómo Voldemort trataba a Kreacher, robó el horrocrux con su ayuda y murió en la cueva. La revelación reordena todo lo que el lector creía sobre la familia Black. Las otras iniciales no corresponden a nadie con relación con los horrocruxes.",
+      "opts": [
+        [
+          "Rita A. Skeeter",
+          "Rita Skeeter no tiene nada que ver con los horrocruxes, y sus iniciales tampoco encajan."
+        ],
+        [
+          "Regulus Arcturus Black",
+          "El hermano menor de Sirius. Fue mortífago, se arrepintió, robó el horrocrux con ayuda de Kreacher y murió en la cueva."
+        ],
+        [
+          "Rubeus Hagrid",
+          "Las iniciales no coinciden ni el personaje encaja."
+        ],
+        [
+          "Remus A. Black",
+          "Ese nombre no existe: mezcla el nombre de Lupin con el apellido de Sirius."
+        ]
+      ]
+    },
+    {
+      "era": "El bosque de Dean",
+      "q": "¿De quién era la cierva plateada que los guía hasta la espada?",
+      "a": 0,
+      "why": "La cierva era el patronus de Snape, que tenía la misma forma que el de Lily, y ese detalle es la pista definitiva que Harry solo entiende al ver sus recuerdos. La opción de que fuera Lily desde el más allá es la más seductora y la que el libro quiere que uno considere, pero los muertos no conjuran patronus. El de Dumbledore es un fénix.",
+      "opts": [
+        [
+          "De Snape",
+          "Su patronus tenía la misma forma que el de Lily. Es la pista definitiva que Harry entiende recién al ver sus recuerdos."
+        ],
+        [
+          "De Dumbledore",
+          "El patronus de Dumbledore es un fénix, y para entonces él ya está muerto."
+        ],
+        [
+          "De Lily, desde el más allá",
+          "Los muertos no conjuran patronus."
+        ],
+        [
+          "De Tonks",
+          "El de ella cambió de forma por Lupin, y no es una cierva."
+        ]
+      ]
+    },
+    {
+      "era": "El bosque de Dean",
+      "q": "¿Quién destruye el guardapelo, y con qué?",
+      "a": 3,
+      "why": "Lo destruye Ron con la espada de Gryffindor, justo después de volver, porque Harry insiste en que sea él quien lo haga. El horrocrux le muestra antes sus peores miedos, y esa escena es el cierre de su abandono. El colmillo de basilisco es la trampa: sirvió para el diario cinco años antes y volverá a servir para la copa, pero no para el guardapelo.",
+      "opts": [
+        [
+          "Harry, con un colmillo de basilisco",
+          "Así destruyó el diario, cinco años antes."
+        ],
+        [
+          "Hermione, con fuego maldito",
+          "El fuego maldito acaba con otro horrocrux, y no lo maneja ella."
+        ],
+        [
+          "Ron, con su varita",
+          "Necesita algo mucho más poderoso que un hechizo."
+        ],
+        [
+          "Ron, con la espada de Gryffindor",
+          "Harry insiste en que lo haga él, justo después de volver. El horrocrux le muestra sus peores miedos antes de romperse."
+        ]
+      ]
+    },
+    {
+      "era": "Las reliquias",
+      "q": "¿Cuáles son las tres reliquias de la muerte?",
+      "a": 2,
+      "why": "Las tres reliquias son la varita de Saúco, la piedra de la resurrección y la capa de invisibilidad, presentadas en el cuento de los tres hermanos como regalos de la Muerte a quien las reúna. La opción que mezcla la varita con el anillo y el guardapelo es la más difícil de descartar porque mezcla las dos búsquedas del libro, y ese cruce es exactamente el dilema que Harry tiene que resolver: reliquias o horrocruxes.",
+      "opts": [
+        [
+          "La espada, la copa y la diadema",
+          "Esos son horrocruxes o herencias de las casas."
+        ],
+        [
+          "El pensadero, el giratiempo y el espejo",
+          "Son objetos mágicos reales de la saga, pero ninguno viene del cuento de los tres hermanos."
+        ],
+        [
+          "La varita de Saúco, la piedra de la resurrección y la capa de invisibilidad",
+          "El cuento de los tres hermanos las presenta como regalos de la Muerte. Quien reúna las tres sería su amo."
+        ],
+        [
+          "La varita, el anillo y el guardapelo",
+          "Mezcla las dos búsquedas, que es justo el dilema del libro."
+        ]
+      ]
+    },
+    {
+      "era": "Godric's Hollow",
+      "q": "¿Quién resulta ser en realidad Bathilda Bagshot?",
+      "a": 1,
+      "why": "Bathilda Bagshot ya estaba muerta y lo que se movía era Nagini, escondida dentro del cadáver, esperando desde días atrás a que Harry apareciera en Godric's Hollow. En esa pelea se rompe la varita de Harry, consecuencia que arrastra toda la mitad siguiente del libro. No es una inferi ni un disfraz humano: es una serpiente usando un cuerpo.",
+      "opts": [
+        [
+          "Una mortífaga disfrazada",
+          "No hay disfraz humano: lo que se movía dentro de esa casa no era una persona."
+        ],
+        [
+          "Nagini, dentro del cadáver",
+          "La serpiente llevaba días esperando ahí. En esa pelea se rompe la varita de Harry."
+        ],
+        [
+          "Una inferi",
+          "No es un cadáver reanimado por magia: es un cadáver ocupado por algo vivo."
+        ],
+        [
+          "Rita Skeeter con multijugos",
+          "Rita la entrevistó, pero no la suplantó."
+        ]
+      ]
+    },
+    {
+      "era": "La mansión Malfoy",
+      "q": "¿Cómo escapan de los Malfoy?",
+      "a": 0,
+      "why": "Los rescata Dobby, que se desaparece con ellos hacia la casa de Bill y muere en la huida por el cuchillo que le lanza Bellatrix; Harry lo entierra a mano, sin magia. Draco es la opción tentadora porque duda al identificarlos, y esa duda ayuda, pero no los libera. Nadie de la Orden sabía dónde estaban.",
+      "opts": [
+        [
+          "Los rescata Dobby, que muere en la huida",
+          "Se desaparece con ellos hacia la casa de Bill. Bellatrix le lanza un cuchillo. Harry lo entierra a mano, sin magia."
+        ],
+        [
+          "Los libera Draco",
+          "Duda en identificarlos, pero no los libera."
+        ],
+        [
+          "Llega la Orden",
+          "Nadie de la Orden sabía dónde estaban: el rescate viene de alguien a quien no le hacía falta saberlo."
+        ],
+        [
+          "Kreacher los saca",
+          "Kreacher pelea después, en Hogwarts."
+        ]
+      ]
+    },
+    {
+      "era": "Gringotts",
+      "q": "¿Cómo salen del banco tras robar la copa?",
+      "a": 3,
+      "why": "Salen montados en el dragón ciego que custodiaba las cámaras: lo liberan, atraviesa el techo del vestíbulo y ellos se sueltan en un lago horas después. Las otras vías están descartadas por las protecciones del banco, que es lo que la pregunta premia saber: dentro de Gringotts no se puede desaparecer ni usar trasladores.",
+      "opts": [
+        [
+          "Con un traslador",
+          "Gringotts los bloquea."
+        ],
+        [
+          "Desapareciéndose",
+          "Es imposible dentro del banco."
+        ],
+        [
+          "Por un pasadizo",
+          "No hay pasadizo: las bóvedas están a cientos de metros bajo tierra y sin otra salida."
+        ],
+        [
+          "Montados en el dragón ciego que custodiaba las cámaras",
+          "Lo liberan y atraviesa el techo del vestíbulo. Se sueltan en un lago, horas después."
+        ]
+      ]
+    },
+    {
+      "era": "Hogwarts",
+      "q": "¿Qué horrocrux estaba escondido en la Sala de los Menesteres?",
+      "a": 2,
+      "why": "El horrocrux de la Sala de los Menesteres era la diadema de Ravenclaw, perdida durante siglos entre montañas de trastos, y la destruye el fuego maldito que Crabbe suelta sin poder controlarlo. Las otras tres opciones son horrocruxes reales, y ahí está la dificultad: hay que recordar el estado de cada uno en ese momento, porque el anillo y el guardapelo ya estaban destruidos y la copa seguía en Gringotts.",
+      "opts": [
+        [
+          "El guardapelo",
+          "Ya estaba destruido para entonces."
+        ],
+        [
+          "La copa",
+          "Estaba en Gringotts, en la cámara de los Lestrange."
+        ],
+        [
+          "La diadema de Ravenclaw",
+          "Perdida durante siglos entre montañas de trastos. La destruye el fuego maldito que suelta Crabbe sin poder controlarlo."
+        ],
+        [
+          "El anillo",
+          "Dumbledore lo destruyó un año antes."
+        ]
+      ]
+    },
+    {
+      "era": "La batalla",
+      "q": "¿Quién mata a Bellatrix Lestrange?",
+      "a": 1,
+      "why": "La mata Molly Weasley, que se abre paso a los gritos cuando ve un maleficio pasar cerca de Ginny. Neville aparece como opción porque tenía todos los motivos personales, con sus padres torturados por Bellatrix, pero su gran momento es otro esa misma noche. Ginny es la razón del duelo, no quien lo pelea.",
+      "opts": [
+        [
+          "Ginny",
+          "Bellatrix la ataca y por eso pasa lo que pasa."
+        ],
+        [
+          "Molly Weasley",
+          "Se abre paso a los gritos cuando ve el maleficio que casi alcanza a su hija. Es el duelo más comentado del libro."
+        ],
+        [
+          "Neville",
+          "Tenía todos los motivos, pero su papel es otro."
+        ],
+        [
+          "Harry",
+          "Harry no se enfrenta a Bellatrix al final: su duelo esa noche es con Voldemort."
+        ]
+      ]
+    },
+    {
+      "era": "La batalla",
+      "q": "¿Quién mata a Nagini, y con qué?",
+      "a": 0,
+      "why": "La mata Neville con la espada de Gryffindor, que saca del sombrero seleccionador en llamas que Voldemort acababa de ponerle en la cabeza para humillarlo. El eco con el segundo libro es deliberado: la espada vuelve a salir del sombrero para un Gryffindor verdadero. Los colmillos de basilisco sirvieron para la copa, y Harry tiene ocupado su duelo con Voldemort.",
+      "opts": [
+        [
+          "Neville, con la espada de Gryffindor",
+          "Saca la espada del sombrero en llamas que Voldemort acababa de ponerle en la cabeza."
+        ],
+        [
+          "Ron, con un colmillo",
+          "Los colmillos sirvieron para la copa."
+        ],
+        [
+          "Hermione, con fuego maldito",
+          "Hermione no maneja fuego maldito; el que se suelta en el castillo lo provoca Crabbe sin control."
+        ],
+        [
+          "Harry, con la varita de Saúco",
+          "Su duelo final es contra Voldemort, no contra la serpiente."
+        ]
+      ]
+    },
+    {
+      "era": "Snape",
+      "q": "¿Cómo muere Snape y qué le entrega a Harry?",
+      "a": 2,
+      "why": "Nagini lo muerde en la Casa de los Gritos por orden de Voldemort, y Snape le entrega sus recuerdos pidiéndole que lo mire a los ojos mientras se desangra. Esos recuerdos, vistos en el pensadero, reescriben el libro entero y explican la cierva, el voto y la torre. La confusión con el avada kedavra es entendible, pero Voldemort necesitaba su muerte por otra razón: creía que así ganaría la varita.",
+      "opts": [
+        [
+          "Lo mata Voldemort con un avada kedavra, y le da una carta",
+          "El hechizo no es ese, ni el objeto tampoco."
+        ],
+        [
+          "Cae de la torre y le deja su varita",
+          "No hay caída, y su varita no cambia de manos: lo que le entrega es inmaterial."
+        ],
+        [
+          "Nagini lo muerde en la Casa de los Gritos, y le da sus recuerdos",
+          "Le pide que los mire a los ojos mientras se desangra. Los recuerdos, en el pensadero, reescriben todo el libro."
+        ],
+        [
+          "Se suicida y deja un diario",
+          "No se suicida ni deja nada escrito: lo que transmite lo hace en el último momento y en persona."
+        ]
+      ]
+    },
+    {
+      "era": "El bosque prohibido",
+      "q": "¿Qué usa Harry para que sus muertos lo acompañen antes de entregarse?",
+      "a": 3,
+      "why": "Usa la piedra de la resurrección, escondida en la snitch que Dumbledore le dejó, y la snitch solo se abre cuando él acepta que va a morir. Aparecen sus padres, Sirius y Lupin, y lo acompañan hasta el claro del bosque. El espejo de dos caras está roto y solo le devuelve un ojo azul, que es un buen distractor porque también sirve para ver a alguien que no está.",
+      "opts": [
+        [
+          "El espejo de dos caras",
+          "Está roto, y solo le devuelve un ojo azul."
+        ],
+        [
+          "El pensadero",
+          "Quedó en el despacho del director."
+        ],
+        [
+          "Un patronus",
+          "El patronus ahuyenta dementores, no convoca a nadie."
+        ],
+        [
+          "La piedra de la resurrección, escondida en la snitch",
+          "La snitch se abre cuando él acepta que va a morir. Aparecen sus padres, Sirius y Lupin, y lo acompañan hasta el claro."
+        ]
+      ]
+    },
+    {
+      "era": "La varita",
+      "q": "¿Por qué la varita de Saúco obedecía a Harry y no a Voldemort?",
+      "a": 1,
+      "why": "La varita le obedecía porque la lealtad se gana desarmando: Draco desarmó a Dumbledore en la torre, sin saber lo que eso significaba, y después Harry desarmó a Draco en la mansión Malfoy. De ahí la ironía del final: Voldemort mató a Snape convencido de que así conseguía la varita, y Snape nunca la tuvo. El linaje Peverell explica la capa, no la varita.",
+      "opts": [
+        [
+          "Porque Dumbledore se la legó",
+          "Las varitas no se heredan por testamento."
+        ],
+        [
+          "Porque Draco desarmó a Dumbledore, y después Harry desarmó a Draco",
+          "La lealtad pasó a Draco sin que él lo supiera, y de ahí a Harry en la mansión Malfoy. Voldemort mató a Snape para nada."
+        ],
+        [
+          "Porque tenía la misma pluma de fénix",
+          "Esa historia es la de su propia varita."
+        ],
+        [
+          "Porque era el heredero de Ignotus Peverell",
+          "Eso explica la capa, no la varita."
+        ]
+      ]
+    },
+    {
+      "era": "El duelo final",
+      "q": "¿Con qué hechizo termina Harry el duelo?",
+      "a": 0,
+      "why": "Termina con un expelliarmus, su hechizo de siempre, y el avada kedavra de Voldemort rebota contra la varita que nunca le fue leal y lo mata a él. La coherencia es el punto: Harry nunca lanza una maldición asesina en toda la saga, y el desarme es lo que lo define desde el club de duelo del segundo libro.",
+      "opts": [
+        [
+          "Con un expelliarmus",
+          "Su hechizo de siempre. El avada kedavra de Voldemort rebota contra la varita que nunca fue suya y lo mata a él."
+        ],
+        [
+          "Con un avada kedavra",
+          "Nunca la lanza contra nadie."
+        ],
+        [
+          "Con un sectumsempra",
+          "Es un hechizo de Snape que Harry aprendió a temer."
+        ],
+        [
+          "Con fuego maldito",
+          "No domina el fuego maldito, y ese hechizo destruye horrocruxes, no personas."
+        ]
+      ]
+    },
+    {
+      "era": "Libro contra película",
+      "q": "¿Qué hace Harry con la varita de Saúco al final del libro?",
+      "a": 2,
+      "why": "En el libro repara su propia varita con la de Saúco y devuelve esta última a la tumba de Dumbledore, razonando que si muere de muerte natural el poder de la varita se rompe con él. La opción de partirla y tirarla es el final de la película, y esa diferencia es justamente lo que la pregunta busca: el gesto del cine es más vistoso, pero el del libro es una decisión sobre el poder, no un descarte.",
+      "opts": [
+        [
+          "La parte en dos y la tira",
+          "Ese es el final de la película, y cambia bastante el sentido."
+        ],
+        [
+          "Se la queda",
+          "La rechaza justamente por lo que representa."
+        ],
+        [
+          "Repara su propia varita y la devuelve a la tumba de Dumbledore",
+          "Si muere de muerte natural, el poder de la varita se rompe con él. Es la última decisión importante que toma."
+        ],
+        [
+          "Se la da a McGonagall",
+          "No se la entrega a nadie: la deja donde estaba antes de que Draco lo cambiara todo sin saberlo."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "collections": [
+    {
+      "id": "harry-potter",
+      "name": {
+        "es": "Harry Potter",
+        "en": "Harry Potter"
+      }
+    },
+    {
+      "id": "libros",
+      "name": {
+        "es": "Libros y cine",
+        "en": "Books & film"
+      }
+    },
+    {
+      "id": "musica",
+      "name": {
+        "es": "Música",
+        "en": "Music"
+      }
+    }
+  ],
+  "items": [
+    {
+      "slug": "piedra-filosofal",
+      "collection": "harry-potter",
+      "name": {
+        "es": "La piedra filosofal",
+        "en": "The Philosopher's Stone"
+      },
+      "blurb": {
+        "es": "El primer año: el andén, el espejo y las tres pruebas del final.",
+        "en": "First year: the platform, the mirror and the three trials."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#8E6B1E",
+      "coverBg": "#2A2009",
+      "coverInk": "#ECD5A2"
+    },
+    {
+      "slug": "camara-secreta",
+      "collection": "harry-potter",
+      "name": {
+        "es": "La cámara secreta",
+        "en": "The Chamber of Secrets"
+      },
+      "blurb": {
+        "es": "Diarios, pársel y todo lo que la película dejó afuera.",
+        "en": "Diaries, Parseltongue and everything the film left out."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#57792B",
+      "coverBg": "#1B260D",
+      "coverInk": "#CAE1AC"
+    },
+    {
+      "slug": "prisionero-de-azkaban",
+      "collection": "harry-potter",
+      "name": {
+        "es": "El prisionero de Azkaban",
+        "en": "The Prisoner of Azkaban"
+      },
+      "blurb": {
+        "es": "El mapa, el giratiempo y la noche en que cambia todo.",
+        "en": "The map, the Time-Turner and the night everything changes."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#8B6B26",
+      "coverBg": "#281F0B",
+      "coverInk": "#E7D3A7"
+    },
+    {
+      "slug": "caliz-de-fuego",
+      "collection": "harry-potter",
+      "name": {
+        "es": "El cáliz de fuego",
+        "en": "The Goblet of Fire"
+      },
+      "blurb": {
+        "es": "Las tres pruebas del Torneo y el cementerio.",
+        "en": "The three tasks of the Tournament, and the graveyard."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#1C7A96",
+      "coverBg": "#08232B",
+      "coverInk": "#A1DCED"
+    },
+    {
+      "slug": "orden-del-fenix",
+      "collection": "harry-potter",
+      "name": {
+        "es": "La Orden del Fénix",
+        "en": "The Order of the Phoenix"
+      },
+      "blurb": {
+        "es": "El libro más largo, y el que más recortó el cine.",
+        "en": "The longest book, and the one the films cut most."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#C6357B",
+      "coverBg": "#280B19",
+      "coverInk": "#E7A6C6"
+    },
+    {
+      "slug": "misterio-del-principe",
+      "collection": "harry-potter",
+      "name": {
+        "es": "El misterio del príncipe",
+        "en": "The Half-Blood Prince"
+      },
+      "blurb": {
+        "es": "Recuerdos, horrocruxes y la torre.",
+        "en": "Memories, Horcruxes and the tower."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#2F7B71",
+      "coverBg": "#0E2522",
+      "coverInk": "#AEE0DA"
+    },
+    {
+      "slug": "reliquias-de-la-muerte",
+      "collection": "harry-potter",
+      "name": {
+        "es": "Las reliquias de la muerte",
+        "en": "The Deathly Hallows"
+      },
+      "blurb": {
+        "es": "El único año sin colegio.",
+        "en": "The only year without school."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#7E6F51",
+      "coverBg": "#1F1B14",
+      "coverInk": "#D3CBBB"
+    },
+    {
+      "slug": "el-principito",
+      "collection": "libros",
+      "name": {
+        "es": "El Principito",
+        "en": "The Little Prince"
+      },
+      "blurb": {
+        "es": "Diez preguntas sobre el libro de Saint-Exupéry.",
+        "en": "Ten questions on Saint-Exupéry's book."
+      },
+      "count": 10,
+      "minutes": 4,
+      "cover": null,
+      "accent": "#3E749A",
+      "coverBg": "#0F1B24",
+      "coverInk": "#AFCBDF"
+    },
+    {
+      "slug": "coraline",
+      "collection": "libros",
+      "name": {
+        "es": "Coraline",
+        "en": "Coraline"
+      },
+      "blurb": {
+        "es": "La puerta pequeña, los botones y el otro mundo.",
+        "en": "The little door, the buttons and the other world."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#906917",
+      "coverBg": "#2C2007",
+      "coverInk": "#F0D69E"
+    },
+    {
+      "slug": "bts-armys-antiguas",
+      "collection": "musica",
+      "name": {
+        "es": "Examen ARMY",
+        "en": "ARMY Entrance Exam"
+      },
+      "blurb": {
+        "es": "Veinte preguntas de la era escolar en adelante.",
+        "en": "Twenty questions from the school era onwards."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#7753E9",
+      "coverBg": "#0F062D",
+      "coverInk": "#B19BF2"
+    },
+    {
+      "slug": "bts-volumen-2",
+      "collection": "musica",
+      "name": {
+        "es": "Examen ARMY vol. 2",
+        "en": "ARMY Exam vol. 2"
+      },
+      "blurb": {
+        "es": "Créditos, letras y apodos de archivo.",
+        "en": "Credits, lyrics and deep-cut nicknames."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#7257E2",
+      "coverBg": "#0E082B",
+      "coverInk": "#AE9FEE"
+    },
+    {
+      "slug": "5sos",
+      "collection": "musica",
+      "name": {
+        "es": "Examen 5SOS",
+        "en": "5SOS Exam"
+      },
+      "blurb": {
+        "es": "Del garaje de Sídney a los discos en solitario.",
+        "en": "From a Sydney garage to the solo records."
+      },
+      "count": 20,
+      "minutes": 9,
+      "cover": null,
+      "accent": "#D42F22",
+      "coverBg": "#2C0A07",
+      "coverInk": "#EFA49E"
+    }
+  ],
+  "translated": {
+    "en": [
+      "5sos",
+      "bts-armys-antiguas",
+      "bts-volumen-2",
+      "caliz-de-fuego",
+      "camara-secreta",
+      "coraline",
+      "el-principito",
+      "misterio-del-principe",
+      "orden-del-fenix",
+      "piedra-filosofal",
+      "prisionero-de-azkaban",
+      "reliquias-de-la-muerte"
+    ],
+    "es": [
+      "5sos",
+      "bts-armys-antiguas",
+      "bts-volumen-2",
+      "caliz-de-fuego",
+      "camara-secreta",
+      "coraline",
+      "el-principito",
+      "misterio-del-principe",
+      "orden-del-fenix",
+      "piedra-filosofal",
+      "prisionero-de-azkaban",
+      "reliquias-de-la-muerte"
+    ]
+  }
+}

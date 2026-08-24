@@ -1,0 +1,516 @@
+{
+  "slug": "prisionero-de-azkaban",
+  "name": "El prisionero de Azkaban",
+  "title": "El prisionero de Azkaban · Examen",
+  "intro": "20 preguntas sobre El prisionero de Azkaban. Varias cambian en la película: acá vale el libro.",
+  "perfectNote": "Veinte de veinte. Travesura realizada.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Trol",
+      "note": "Recomendación: releer, empezando por el capítulo del boggart."
+    },
+    {
+      "min": 7,
+      "label": "Insatisfactorio",
+      "note": "Recuerdas las escenas, no los datos."
+    },
+    {
+      "min": 11,
+      "label": "Aceptable",
+      "note": "Apruebas, pero solo con la trama gruesa."
+    },
+    {
+      "min": 15,
+      "label": "Supera las expectativas",
+      "note": "Muy sólido. Se te escapan detalles del segundo plano."
+    },
+    {
+      "min": 18,
+      "label": "Extraordinario",
+      "note": "Nivel merodeador. Te sabes el libro, no la película."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Privet Drive",
+      "q": "¿Qué le hace Harry a tía Marge sin querer?",
+      "a": 2,
+      "why": "Harry la infla como un globo hasta que sale flotando por encima del jardín, y el Ministerio tiene que mandar un escuadrón a desinflarla y borrarle la memoria. La confusión con la cerda es entendible porque algo parecido pasa en el primer libro, pero ahí es Hagrid quien intenta transformar a Dudley y solo le sale una cola. Lo importante de la escena es que Harry huye de la casa convencido de que lo van a expulsar.",
+      "opts": [
+        [
+          "La convierte en cerda",
+          "Eso se lo intentó hacer Hagrid a Dudley en el primer libro, y le salió una cola."
+        ],
+        [
+          "Le hace crecer el pelo",
+          "El pelo no entra en la escena. Lo que se le sale de control a Harry es un hechizo de inflado."
+        ],
+        [
+          "La infla como un globo",
+          "Se hincha hasta salir flotando por el techo del jardín. El Ministerio manda un escuadrón a desinflarla."
+        ],
+        [
+          "La deja muda",
+          "Tía Marge sigue hablando hasta el último momento; el problema es su tamaño, no su voz."
+        ]
+      ]
+    },
+    {
+      "era": "El Autobús Noctámbulo",
+      "q": "¿Con qué nombre falso se presenta Harry al subir?",
+      "a": 1,
+      "why": "Da el nombre de Neville Longbottom, dicho por apuro, y la desgracia es que Stan lo repite en voz alta delante de todo el autobús. Ernie Prang es una respuesta trampa porque el nombre sí existe en la escena: es el conductor. Roonil Wazlib llega mucho más adelante y pertenece a Ron, producto de un autocorrector mágico.",
+      "opts": [
+        [
+          "Ernie Prang",
+          "Es el nombre del conductor del autobús."
+        ],
+        [
+          "Neville Longbottom",
+          "Lo dice de apuro, y para su desgracia Stan lo repite delante de medio mundo."
+        ],
+        [
+          "Godric Gryffindor",
+          "Demasiado obvio incluso para Harry."
+        ],
+        [
+          "Roonil Wazlib",
+          "Ese seudónimo aparece mucho después, y es de Ron."
+        ]
+      ]
+    },
+    {
+      "era": "El Autobús Noctámbulo",
+      "q": "¿Quién es el cobrador del autobús?",
+      "a": 0,
+      "why": "El cobrador es Stan Shunpike, el joven de granos que le recita las tarifas y le vende el chocolate caliente. Ernie Prang está en la misma escena pero al volante, y esa cercanía es lo que hace fácil confundirlos. Tom es el tabernero del Caldero Chorreante, donde Harry termina esa noche, así que también aparece pero en otro puesto.",
+      "opts": [
+        [
+          "Stan Shunpike",
+          "El joven de granos que le recita las tarifas y le vende el chocolate caliente."
+        ],
+        [
+          "Ernie Prang",
+          "Es el conductor, un mago muy mayor con lentes gruesos."
+        ],
+        [
+          "Tom",
+          "Es el tabernero del Caldero Chorreante."
+        ],
+        [
+          "Dedalus Diggle",
+          "Aparece en otros momentos de la saga, no en el autobús."
+        ]
+      ]
+    },
+    {
+      "era": "Adivinación",
+      "q": "¿Qué ve Trelawney en el fondo de la taza de Harry?",
+      "a": 3,
+      "why": "Trelawney ve el Grim, el perro negro que anuncia la muerte, y con eso instala la amenaza que sobrevuela todo el libro. La gracia del dato es que la profecía resulta cierta y falsa a la vez: el perro negro existe, pero es Sirius en su forma animaga y no un presagio de muerte. Las otras figuras nunca se mencionan en la lectura de la taza.",
+      "opts": [
+        [
+          "Una calavera",
+          "La calavera no está en la taza. Trelawney nombra una figura con forma de animal."
+        ],
+        [
+          "Un cuervo",
+          "El cuervo no aparece. Los presagios del capítulo son el halcón, la maza y el perro negro."
+        ],
+        [
+          "Una serpiente",
+          "No hay serpiente en la lectura, y ese símbolo pertenece más a Slytherin que a la adivinación."
+        ],
+        [
+          "El Grim",
+          "El perro negro que anuncia la muerte. Termina siendo Sirius en su forma animaga."
+        ]
+      ]
+    },
+    {
+      "era": "Defensa Contra las Artes Oscuras",
+      "q": "¿Qué forma adopta el boggart de Lupin?",
+      "a": 2,
+      "why": "El boggart de Lupin se convierte en una esfera plateada que los alumnos toman por una bola de cristal: es la luna llena. Es la pista de su licantropía puesta a plena vista, y el lector solo la entiende al final. El lobo es la respuesta intuitiva y por eso está ahí, pero un hombre lobo no teme al lobo, teme lo que lo transforma.",
+      "opts": [
+        [
+          "Un dementor",
+          "Ese es el de Harry."
+        ],
+        [
+          "Un lobo",
+          "Sería lo esperable, pero un hombre lobo no teme al lobo: teme lo que lo obliga a transformarse."
+        ],
+        [
+          "Una esfera plateada: la luna llena",
+          "Los alumnos creen que es una bola de cristal. Es la pista de su licantropía escondida a plena vista."
+        ],
+        [
+          "Voldemort",
+          "Voldemort no es su miedo mayor. Lupin teme el día del mes en que deja de ser él mismo."
+        ]
+      ]
+    },
+    {
+      "era": "Defensa Contra las Artes Oscuras",
+      "q": "¿Y el boggart de Harry?",
+      "a": 1,
+      "why": "Su boggart es un dementor, es decir que lo que más teme es el miedo mismo, y Lupin le dice que eso habla muy bien de él. Voldemort es la respuesta que todos esperan, incluido Lupin al principio, que es exactamente por lo que la escena existe. El basilisco pertenece al libro anterior y su tío Vernon ya no le representa nada.",
+      "opts": [
+        [
+          "Voldemort",
+          "Es lo que todos esperaban, incluido Lupin al principio."
+        ],
+        [
+          "Un dementor",
+          "Teme al miedo mismo. Lupin le dice que eso habla muy bien de él."
+        ],
+        [
+          "Su tío Vernon",
+          "Vernon ya no le da miedo: en este libro Harry se le enfrenta y se va de la casa."
+        ],
+        [
+          "Un basilisco",
+          "Pertenece al libro anterior."
+        ]
+      ]
+    },
+    {
+      "era": "El mapa del merodeador",
+      "q": "¿Qué frase activa el mapa?",
+      "a": 0,
+      "why": "El mapa se activa con «juro solemnemente que mis intenciones no son buenas» y se borra con «travesura realizada», así que las dos primeras opciones son la misma fórmula en momentos opuestos. Dissendium es tentador porque también es una contraseña del libro, pero abre la joroba de la bruja tuerta, no el pergamino.",
+      "opts": [
+        [
+          "«Juro solemnemente que mis intenciones no son buenas»",
+          "Y para borrarlo hay que decir «travesura realizada»."
+        ],
+        [
+          "«Travesura realizada»",
+          "Al revés: esa es la que lo apaga."
+        ],
+        [
+          "«Abre sésamo»",
+          "No es una fórmula del mundo mágico; el mapa responde a una frase que los merodeadores eligieron a propósito."
+        ],
+        [
+          "«Dissendium»",
+          "Esa abre la joroba de la bruja tuerta, no el mapa."
+        ]
+      ]
+    },
+    {
+      "era": "El mapa del merodeador",
+      "q": "¿Cómo llega el mapa a manos de Harry?",
+      "a": 3,
+      "why": "Se lo regalan Fred y George, que lo habían robado del despacho de Filch en primer año, para que pueda escaparse a Hogsmeade sin permiso. Lupin sí lo reconoce en cuanto lo ve, pero se lo confisca en lugar de dárselo, lo que hace de esa opción una media verdad. La Sala de los Menesteres aparece dos libros más tarde.",
+      "opts": [
+        [
+          "Lo encuentra en la Sala de los Menesteres",
+          "Esa sala aparece dos libros después."
+        ],
+        [
+          "Se lo entrega Lupin",
+          "Lupin lo reconoce enseguida, pero se lo quita, no se lo da."
+        ],
+        [
+          "Lo hereda de su padre en el testamento",
+          "James murió cuando Harry tenía un año y no dejó testamento con objetos; el mapa siguió otro camino."
+        ],
+        [
+          "Se lo regalan Fred y George",
+          "Lo habían robado del despacho de Filch en primer año y se lo ceden para que pueda ir a Hogsmeade."
+        ]
+      ]
+    },
+    {
+      "era": "Los merodeadores",
+      "q": "¿Cuál es el apodo de Sirius y en qué se transforma?",
+      "a": 1,
+      "why": "Sirius es Canuto y se transforma en un perro negro enorme, que es justamente el animal que todos toman por el Grim. Las otras opciones son los otros tres merodeadores, y ahí está la dificultad: Lunático es Lupin, Cornamenta era James, y Colagusano es Peter Pettigrew convertido en rata. Los apodos describen la forma de cada uno.",
+      "opts": [
+        [
+          "Lunático, y se transforma en lobo",
+          "Lunático es Lupin, y su transformación no es voluntaria."
+        ],
+        [
+          "Canuto, y se transforma en perro",
+          "Un perro negro enorme, que todos confunden con el Grim."
+        ],
+        [
+          "Cornamenta, y se transforma en ciervo",
+          "Cornamenta era James, el padre de Harry."
+        ],
+        [
+          "Colagusano, y se transforma en rata",
+          "Ese es Peter Pettigrew."
+        ]
+      ]
+    },
+    {
+      "era": "Torre de Gryffindor",
+      "q": "¿Cómo consiguió Sirius entrar al dormitorio en su segundo intento?",
+      "a": 2,
+      "why": "Entró con la lista de contraseñas que Neville había anotado porque nunca las recordaba y que terminó perdiendo. Ese detalle está sembrado desde el principio del curso como un rasgo cómico y se cobra su precio en el momento clave. Las otras vías fallan por razones concretas: Sirius no tiene capa invisible y la torre está demasiado alta y protegida para entrar por una ventana.",
+      "opts": [
+        [
+          "Robó una capa invisible",
+          "Sirius no tiene capa invisible: entra al castillo transformado en perro y sube por las escaleras."
+        ],
+        [
+          "Imperius sobre un prefecto",
+          "Esa maldición no aparece hasta más adelante en la saga."
+        ],
+        [
+          "Con la lista de contraseñas que Neville había anotado y perdió",
+          "Neville las escribía porque nunca las recordaba. El papel terminó en manos equivocadas."
+        ],
+        [
+          "Entró por una ventana",
+          "La torre está demasiado alta y protegida."
+        ]
+      ]
+    },
+    {
+      "era": "Retratos",
+      "q": "¿Quién reemplaza a la Dama Gorda tras el ataque de Sirius?",
+      "a": 0,
+      "why": "La reemplaza Sir Cadogan, el caballero del poni gordo, que cambia la contraseña a diario y desafía a duelo a todo el que pasa. El Fraile Gordo es una confusión razonable por el nombre, pero es un fantasma de Hufflepuff y no un retrato. Dejar la torre sin custodia es imposible justo después de un intento de intrusión.",
+      "opts": [
+        [
+          "Sir Cadogan",
+          "El caballero del poni gordo, que cambia la contraseña a diario y desafía a duelo a todo el mundo."
+        ],
+        [
+          "El Fraile Gordo",
+          "Es el fantasma de Hufflepuff, no un retrato."
+        ],
+        [
+          "Violet",
+          "Es amiga de la Dama Gorda, pero no la reemplaza."
+        ],
+        [
+          "Nadie: la puerta queda abierta",
+          "Jamás dejarían la torre sin custodia."
+        ]
+      ]
+    },
+    {
+      "era": "Hermione",
+      "q": "¿Qué asignatura abandona Hermione ese año?",
+      "a": 1,
+      "why": "Abandona Adivinación: se harta de Trelawney, le dice que es un fraude y se va dando un portazo, en una de las pocas escenas donde Hermione pierde la paciencia en público. Las otras materias son las que sí conserva, y ahí está la trampa: sigue con Runas Antiguas y Aritmancia, y mantiene Estudios Muggles aun siendo hija de muggles.",
+      "opts": [
+        [
+          "Estudios Muggles",
+          "La mantiene, incluso siendo hija de muggles."
+        ],
+        [
+          "Adivinación",
+          "Se harta de Trelawney, le grita que es un fraude y se va dando un portazo."
+        ],
+        [
+          "Runas Antiguas",
+          "Runas Antiguas es de sus favoritas y la sigue todo el curso."
+        ],
+        [
+          "Aritmancia",
+          "Aritmancia también la conserva; es la única materia que abandona ese año."
+        ]
+      ]
+    },
+    {
+      "era": "Hermione",
+      "q": "¿Cómo logra asistir a clases que se dictan a la misma hora?",
+      "a": 2,
+      "why": "Usa un giratiempo autorizado por McGonagall, que tuvo que pedir permiso especial al Ministerio para una alumna de tercer año. El objeto no es un detalle de color: es lo que permite salvar dos vidas en el clímax, y por eso el libro lo esconde hasta el final. La capa invisible no serviría porque estar invisible no la duplica, y ningún hechizo de desdoblamiento existe en la historia.",
+      "opts": [
+        [
+          "Con un encantamiento de desdoblamiento",
+          "No existe ningún hechizo de desdoblamiento en la saga. La solución es un objeto, no un conjuro."
+        ],
+        [
+          "Con la capa invisible de Harry",
+          "Estar invisible no la duplica."
+        ],
+        [
+          "Con un giratiempo autorizado por McGonagall",
+          "La profesora tuvo que pedir permiso al Ministerio. Ese mismo objeto salva dos vidas al final."
+        ],
+        [
+          "Los profesores le dan clases privadas",
+          "No hay clases privadas: lo que McGonagall consigue es un permiso del Ministerio para un objeto restringido."
+        ]
+      ]
+    },
+    {
+      "era": "Lupin y Snape",
+      "q": "¿Qué poción le prepara Snape a Lupin todos los meses?",
+      "a": 3,
+      "why": "Snape le prepara la poción matalobos, que le permite conservar la mente humana durante la transformación y es muy difícil de elaborar. Esa dependencia es la que vuelve tan grave que Lupin se olvide de tomarla la noche del sauce boxeador. Las otras pociones pertenecen a otros libros: la multijugos al anterior y el Felix Felicis al sexto.",
+      "opts": [
+        [
+          "Poción multijugos",
+          "Es la del libro anterior."
+        ],
+        [
+          "Felix Felicis",
+          "Aparece recién en el sexto libro."
+        ],
+        [
+          "Veritaserum",
+          "El veritaserum es un suero de la verdad; Snape lo amenaza con usarlo en otros libros, no con curarlo."
+        ],
+        [
+          "La poción matalobos",
+          "Le permite conservar la mente humana durante la transformación. Es muy difícil de elaborar."
+        ]
+      ]
+    },
+    {
+      "era": "Final de curso",
+      "q": "¿Por qué renuncia Lupin a su puesto?",
+      "a": 0,
+      "why": "Renuncia porque Snape dejó saber que es hombre lobo ante los alumnos de Slytherin, y a la mañana siguiente lo sabía todo el colegio; Lupin asume que ningún padre querría tenerlo enseñando. Dumbledore hace lo contrario de despedirlo: le pide que se quede. Sirius huye solo, a lomos de Buckbeak, y la Orden del Fénix se reactiva dos libros después.",
+      "opts": [
+        [
+          "Snape dejó saber que es hombre lobo",
+          "Lo soltó ante los alumnos de Slytherin y a la mañana siguiente lo sabía todo el colegio."
+        ],
+        [
+          "Dumbledore lo despide",
+          "Al contrario: le pide que se quede."
+        ],
+        [
+          "Lo reclama la Orden del Fénix",
+          "Esa organización se retoma dos libros después."
+        ],
+        [
+          "Se marcha con Sirius",
+          "Sirius huye solo, en Buckbeak."
+        ]
+      ]
+    },
+    {
+      "era": "Navidad",
+      "q": "¿Qué escoba recibe Harry y quién se la manda?",
+      "a": 2,
+      "why": "Recibe una Saeta de Fuego sin remitente, McGonagall la confisca para revisarla por si venía embrujada, y solo al final se sabe que la mandó Sirius. Las otras escobas están todas en la saga pero en otros momentos: la Nimbus 2000 fue el regalo de primer año y el sauce boxeador la destroza en este libro, y las Nimbus 2001 son las que Lucius compró para el equipo de Slytherin.",
+      "opts": [
+        [
+          "Una Nimbus 2001, de Malfoy padre",
+          "Esas se las compró Lucius al equipo de Slytherin en el libro anterior."
+        ],
+        [
+          "Una Nimbus 2000, de McGonagall",
+          "Esa fue en primer año, y el Sauce Boxeador la destroza en este."
+        ],
+        [
+          "Una Saeta de Fuego, sin remitente",
+          "Llega anónima, McGonagall la confisca por seguridad, y recién al final se sabe que la mandó Sirius."
+        ],
+        [
+          "Una Barredora 7, de los Weasley",
+          "Es la escoba vieja del equipo, nadie se la regala."
+        ]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "¿Contra qué equipo jugaba Harry cuando cayó de la escoba por los dementores?",
+      "a": 1,
+      "why": "La caída ocurre en el partido contra Hufflepuff, bajo una tormenta feroz, y Cedric Diggory atrapa la snitch sin darse cuenta de que Harry se había desplomado. El partido contra Slytherin es la confusión esperable, pero justamente se posterga por el clima y se juega más adelante; contra Ravenclaw juega después, ya con la Saeta de Fuego.",
+      "opts": [
+        [
+          "Slytherin",
+          "El partido con Slytherin se pospone por el clima y se juega más adelante."
+        ],
+        [
+          "Hufflepuff",
+          "Bajo una tormenta feroz, y Cedric Diggory atrapa la snitch sin darse cuenta de la caída."
+        ],
+        [
+          "Ravenclaw",
+          "Contra ellos juegan después, ya con la Saeta de Fuego."
+        ],
+        [
+          "No estaba jugando",
+          "Estaba jugando, y la caída ocurre en pleno vuelo: Dumbledore frena el golpe antes de que llegue al suelo."
+        ]
+      ]
+    },
+    {
+      "era": "A orillas del lago",
+      "q": "¿Quién conjura el patronus que salva a Harry y Sirius?",
+      "a": 3,
+      "why": "El patronus lo conjura Harry mismo, desde la otra orilla y desde más adelante en la noche, gracias al giratiempo. La clave del capítulo es que puede hacerlo porque ya se vio hacerlo: primero cree que fue su padre, porque el patronus tiene forma de ciervo, y esa creencia es lo que le da la seguridad para lograrlo después. Sirius estaba demasiado débil por los dementores y Dumbledore no estaba en el lago.",
+      "opts": [
+        [
+          "James Potter",
+          "Es lo que Harry cree en el momento, porque el patronus tiene forma de ciervo."
+        ],
+        [
+          "Dumbledore",
+          "Dumbledore no está en el lago esa noche: está en el castillo, comprando tiempo a propósito."
+        ],
+        [
+          "Sirius",
+          "Está demasiado débil por los dementores."
+        ],
+        [
+          "El propio Harry, viajando en el tiempo",
+          "Puede hacerlo porque ya se vio hacerlo. Ese es el nudo de todo el capítulo."
+        ]
+      ]
+    },
+    {
+      "era": "Hogsmeade",
+      "q": "¿Por dónde entra Harry al pueblo sin permiso?",
+      "a": 0,
+      "why": "Entra por la joroba de la estatua de la bruja tuerta, que se abre con «dissendium» y desemboca en el sótano de Honeydukes, tal como indica el mapa. El pasadizo del sauce boxeador existe pero lleva a la Casa de los Gritos, que está en el pueblo aunque cerrada por dentro. Los thestrals aparecen recién en el quinto libro.",
+      "opts": [
+        [
+          "Por la joroba de la estatua de la bruja tuerta",
+          "Se abre con «dissendium» y desemboca en el sótano de Honeydukes."
+        ],
+        [
+          "Por el Sauce Boxeador",
+          "Ese pasadizo lleva a la Casa de los Gritos, no al pueblo."
+        ],
+        [
+          "Por las cocinas",
+          "Los elfos no tienen salida al exterior."
+        ],
+        [
+          "En el carruaje de los thestrals",
+          "Aparecen recién en el quinto libro."
+        ]
+      ]
+    },
+    {
+      "era": "Últimas páginas",
+      "q": "¿Qué le envía Sirius a Ron como compensación por Scabbers?",
+      "a": 2,
+      "why": "Sirius le envía una lechuza diminuta que Ginny bautiza Pigwidgeon; Ron detesta el nombre pero se le queda, y la abrevia como Pig. La compensación tiene sentido porque Scabbers, la rata que perdió, resultó ser Peter Pettigrew. Las otras mascotas ya existen y pertenecen a otros: Errol es la lechuza vieja de la familia, Trevor es el sapo de Neville y Crookshanks es el gato de Hermione.",
+      "opts": [
+        [
+          "Una lechuza parda que Ron llama Errol",
+          "Errol es la lechuza vieja de la familia Weasley, y ya la tenían."
+        ],
+        [
+          "Un sapo",
+          "Ese es Trevor, y es de Neville."
+        ],
+        [
+          "Una lechuza diminuta, que Ginny bautiza Pigwidgeon",
+          "Ron detesta el nombre pero le queda. Le dice Pig para abreviar."
+        ],
+        [
+          "Un gato",
+          "Crookshanks ya cumple ese papel, y es de Hermione."
+        ]
+      ]
+    }
+  ]
+}

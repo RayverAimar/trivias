@@ -1,0 +1,516 @@
+{
+  "slug": "piedra-filosofal",
+  "name": "La piedra filosofal",
+  "title": "La piedra filosofal · Examen",
+  "intro": "20 preguntas. Donde el libro y la película no coinciden, manda el libro.",
+  "perfectNote": "Veinte de veinte. Copa de la casa asegurada.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Trol",
+      "note": "Diez puntos para Neville y a repasar."
+    },
+    {
+      "min": 7,
+      "label": "Insatisfactorio",
+      "note": "Te quedaste con la película, que recorta buena parte del libro."
+    },
+    {
+      "min": 11,
+      "label": "Aceptable",
+      "note": "Apruebas: tienes la trama principal, no los detalles."
+    },
+    {
+      "min": 15,
+      "label": "Supera las expectativas",
+      "note": "Muy buen curso. Se te escapan un par de números."
+    },
+    {
+      "min": 18,
+      "label": "Extraordinario",
+      "note": "Cámara 713, acebo y pluma de fénix. Te sabes el libro de memoria."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Los Dursley",
+      "q": "¿Cuál es la dirección de la casa de los Dursley?",
+      "a": 1,
+      "why": "La casa es Privet Drive número 4, en Little Whinging, condado de Surrey, y Harry duerme en la alacena de debajo de la escalera hasta que empiezan a llegar las cartas. Las otras direcciones son reales dentro de la saga pero de otros momentos: Grimmauld Place 12 es el cuartel de la Orden en el quinto libro, Spinner's End es la casa de Snape, y Magnolia Crescent es una calle del mismo barrio por donde Harry pasea, no donde vive.",
+      "opts": [
+        [
+          "Grimmauld Place, número 12",
+          "Esa aparece recién en el quinto libro."
+        ],
+        [
+          "Privet Drive, número 4",
+          "En Little Whinging, condado de Surrey. Harry duerme en la alacena de debajo de la escalera."
+        ],
+        [
+          "Spinner's End",
+          "Es la casa de Snape, y se menciona mucho después."
+        ],
+        [
+          "Magnolia Crescent",
+          "Existe en el barrio, pero no es su casa."
+        ]
+      ]
+    },
+    {
+      "era": "El callejón Diagon",
+      "q": "¿Qué le regala Hagrid a Harry por su cumpleaños número once?",
+      "a": 2,
+      "why": "Hagrid le compra a Hedwig, una lechuza blanca, y lo dice él mismo: los sapos están fuera de moda y los gatos le dan alergia. Las otras compras de ese día existen pero no son regalos: el caldero es material escolar obligatorio y la varita la elige Ollivander pagada con el dinero de la cámara de Harry. La escoba queda descartada por reglamento, porque los de primer año no pueden tener una.",
+      "opts": [
+        [
+          "Un caldero",
+          "Se lo compran, pero como material escolar."
+        ],
+        [
+          "Su primera varita",
+          "La varita la elige Ollivander, y la paga Harry con su propio dinero."
+        ],
+        [
+          "Una lechuza blanca",
+          "Hedwig. Hagrid se la compra porque los sapos ya no se usan y los gatos le dan alergia."
+        ],
+        [
+          "Una escoba",
+          "Los de primer año tienen prohibido tener escoba."
+        ]
+      ]
+    },
+    {
+      "era": "Gringotts",
+      "q": "¿De qué cámara acorazada saca Hagrid el paquete misterioso?",
+      "a": 3,
+      "why": "El paquete sale de la cámara 713, envuelto en papel marrón, y Hagrid deja claro que no hay que preguntar qué es. El dato importa porque esa misma cámara es la que alguien vacía horas después, y la noticia aparece en el diario que Harry lee más adelante. La 687 es la cámara propia de Harry, la que guarda la herencia de sus padres.",
+      "opts": [
+        [
+          "La 687",
+          "Esa es la cámara de Harry, con la fortuna que le dejaron sus padres."
+        ],
+        [
+          "La 12",
+          "Gringotts numera sus bóvedas, pero esa no aparece: las que se nombran en el libro son la 687 y la 713."
+        ],
+        [
+          "La 1000",
+          "Las bóvedas profundas no se identifican con cifras redondas; el paquete sale de una de tres dígitos concretos."
+        ],
+        [
+          "La 713",
+          "Un paquetito envuelto en papel marrón. Esa misma cámara la vacían horas después, y sale en el diario."
+        ]
+      ]
+    },
+    {
+      "era": "Ollivander",
+      "q": "¿De qué está hecha la varita de Harry?",
+      "a": 0,
+      "why": "La varita de Harry es de acebo con una pluma de fénix, y Ollivander añade el detalle que sostiene toda la saga: ese fénix aportó solo una pluma más, y está en la varita que le hizo la cicatriz. Ahí se explica por qué el tejo es tentador pero falso: el tejo es la madera de la varita de Voldemort. Sauce con unicornio es la de Hermione, y el nervio de dragón aparece en la varita de Ron años después.",
+      "opts": [
+        [
+          "Acebo y pluma de fénix",
+          "El fénix que dio esa pluma dio solo una más, y está en la varita que le hizo la cicatriz."
+        ],
+        [
+          "Roble y pelo de unicornio",
+          "El roble no es su madera. El pelo de unicornio sí es un núcleo real, pero corresponde a otras varitas, como la de Hermione."
+        ],
+        [
+          "Sauce y fibra de dragón",
+          "Sauce y unicornio es la de Hermione; el dragón, la de Ron más adelante."
+        ],
+        [
+          "Tejo y pluma de fénix",
+          "El tejo es la madera de la varita de Voldemort, no la de Harry."
+        ]
+      ]
+    },
+    {
+      "era": "La selección",
+      "q": "¿A qué casa estuvo el sombrero a punto de mandarlo?",
+      "a": 1,
+      "why": "El sombrero considera seriamente Slytherin y se lo dice: allí podría llegar a ser grande. Harry le suplica que no, y esa súplica es lo que decide la casa, que es justamente el punto que Dumbledore le recuerda dos libros más tarde. La opción de que no dudó es la más equivocada: duda tanto que en el colegio queda con el apodo del que dudó.",
+      "opts": [
+        [
+          "Ravenclaw",
+          "El sombrero ni la considera: toda su duda está entre Gryffindor y Slytherin."
+        ],
+        [
+          "Slytherin",
+          "Le dice que ahí podría llegar a ser grande. Harry suplica que no, y eso pesa en su decisión."
+        ],
+        [
+          "Hufflepuff",
+          "Tampoco entra en la discusión. El sombrero solo baraja las dos casas que tiran de Harry en direcciones opuestas."
+        ],
+        [
+          "No dudó ni un segundo",
+          "Al contrario: tarda tanto que después lo llaman «el que dudó»."
+        ]
+      ]
+    },
+    {
+      "era": "Halloween",
+      "q": "¿Dónde encuentran al trol de las montañas?",
+      "a": 2,
+      "why": "El trol aparece en el baño de las chicas, donde Hermione estaba llorando por lo que Ron había dicho de ella, y de ahí sale la amistad de los tres. Las mazmorras entran en la pregunta porque es donde Quirrell dijo haberlo visto, aviso que resulta ser una maniobra para vaciar el castillo. El Gran Comedor se desaloja antes de que el trol llegue, y el bosque queda fuera porque el trol nunca sale del edificio.",
+      "opts": [
+        [
+          "En las mazmorras",
+          "Ahí lo vio Quirrell, o eso dijo él."
+        ],
+        [
+          "En el Gran Comedor",
+          "El comedor se desaloja antes de que llegue."
+        ],
+        [
+          "En el baño de las chicas",
+          "Hermione estaba ahí llorando por lo que Ron había dicho de ella. Salen los tres siendo amigos."
+        ],
+        [
+          "En el bosque prohibido",
+          "El trol nunca sale del castillo: entra por las mazmorras y termina en un baño del primer piso."
+        ]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "¿Qué puesto ocupa Harry en el equipo?",
+      "a": 3,
+      "why": "Harry juega de buscador, el más joven en un siglo, y McGonagall lo ficha después de verlo bajar en picada tras la recordadora de Neville. Las otras posiciones existen en el mismo equipo, lo que las hace tentadoras: Fred y George son los golpeadores, y Ron será guardián años más tarde. Cazador nunca es su puesto.",
+      "opts": [
+        [
+          "Guardián",
+          "Ese puesto lo ocupará Ron, años más tarde."
+        ],
+        [
+          "Cazador",
+          "Los cazadores de Gryffindor ese año son Angelina Johnson, Katie Bell y Alicia Spinnet."
+        ],
+        [
+          "Golpeador",
+          "Esos son Fred y George."
+        ],
+        [
+          "Buscador",
+          "El más joven en un siglo. McGonagall lo ficha después de verlo perseguir la recordadora de Neville."
+        ]
+      ]
+    },
+    {
+      "era": "Navidad",
+      "q": "¿Qué recibe Harry de regalo sin remitente?",
+      "a": 0,
+      "why": "Recibe la capa invisible que fue de su padre, sin firma, con una nota que solo dice que la use bien; recién mucho después se sabe que el remitente era Dumbledore. El suéter tejido es un distractor bueno porque también lo recibe esa Navidad, pero de la señora Weasley y con remitente evidente. El álbum de fotos se lo da Hagrid al terminar el curso, y el espejo de dos caras es del quinto libro.",
+      "opts": [
+        [
+          "La capa invisible de su padre",
+          "Se la manda Dumbledore con una nota que solo dice que la use bien."
+        ],
+        [
+          "Un álbum de fotos",
+          "Ese se lo da Hagrid al final del curso."
+        ],
+        [
+          "Un espejo de dos caras",
+          "Aparece mucho después, en el quinto libro."
+        ],
+        [
+          "Un suéter tejido",
+          "Ese sí lo recibe, pero de la señora Weasley y con remitente clarísimo."
+        ]
+      ]
+    },
+    {
+      "era": "El espejo",
+      "q": "¿Qué muestra el espejo de Oesed?",
+      "a": 2,
+      "why": "El espejo de Oesed muestra el deseo más profundo del corazón, y el nombre lo delata: es deseo escrito al revés. Dumbledore aclara que no muestra nada del futuro ni verdades objetivas, y ahí es donde se caen dos de las opciones. Harry ve a su familia muerta, pero como consecuencia de su deseo, no porque el espejo convoque a los muertos.",
+      "opts": [
+        [
+          "El futuro",
+          "Dumbledore aclara que no muestra nada del futuro."
+        ],
+        [
+          "La verdad sobre quien se mira",
+          "El espejo no revela verdades ni juzga a nadie: devuelve lo que uno desea, aunque sea imposible."
+        ],
+        [
+          "El deseo más profundo del corazón",
+          "Y por eso es peligroso: hay quien se consumió mirándolo. «Oesed» es «deseo» escrito al revés."
+        ],
+        [
+          "A los muertos de la familia",
+          "Harry ve a los suyos, pero porque es lo que más desea, no porque el espejo invoque muertos."
+        ]
+      ]
+    },
+    {
+      "era": "El espejo",
+      "q": "¿Qué ve Ron cuando se mira en él?",
+      "a": 1,
+      "why": "Ron se ve a sí mismo con la copa en la mano, como premio anual y capitán del equipo. La escena está construida como espejo exacto de Harry: uno desea la familia que perdió, el otro desea destacar por encima de cinco hermanos mayores. Su familia completa no puede aparecer porque ya la tiene, y el deseo solo muestra lo que falta.",
+      "opts": [
+        [
+          "A su familia completa",
+          "La tiene, así que no puede desearla."
+        ],
+        [
+          "A sí mismo como premio anual y capitán, con la copa en la mano",
+          "Todo lo contrario de Harry: él desea destacar por encima de sus hermanos."
+        ],
+        [
+          "Una montaña de oro",
+          "El dinero le importa, pero no es lo que aparece."
+        ],
+        [
+          "A Hermione",
+          "Eso llega varios libros después. En primer año Ron y Hermione apenas se toleran."
+        ]
+      ]
+    },
+    {
+      "era": "El bosque prohibido",
+      "q": "¿Por qué castigan a Harry con ir al bosque de noche?",
+      "a": 3,
+      "why": "El castigo llega por sacar de contrabando al dragón de Hagrid: los pescan de madrugada en la torre más alta, y Draco también acaba castigado por andar espiando. Volar sin permiso, que suena a falta grave, en realidad le había valido la entrada al equipo de quidditch. Y en el pasillo prohibido nunca los descubren en ese momento.",
+      "opts": [
+        [
+          "Por volar sin permiso",
+          "Eso le valió, en realidad, entrar al equipo de quidditch."
+        ],
+        [
+          "Por entrar al pasillo prohibido",
+          "Nunca los descubren allí en ese momento."
+        ],
+        [
+          "Por pelear con Malfoy",
+          "Sí discuten, pero no es el motivo del castigo."
+        ],
+        [
+          "Por sacar de contrabando al dragón de Hagrid",
+          "Los pescan de madrugada en la torre. Draco también termina castigado, por andar espiando."
+        ]
+      ]
+    },
+    {
+      "era": "El bosque prohibido",
+      "q": "¿Qué centauro salva a Harry de la figura encapuchada?",
+      "a": 0,
+      "why": "El centauro es Firenze, que lo carga sobre su lomo y lo saca del bosque, gesto que enfurece al resto de la manada por considerarlo rebajarse a hacer de caballo. Bane es precisamente el que más se opone, y por eso funciona como respuesta falsa. Ronan aparece en la escena pero solo habla de los planetas, y Magorian entra en la saga en libros posteriores.",
+      "opts": [
+        [
+          "Firenze",
+          "Lo carga sobre su lomo, cosa que enfurece a los demás centauros por rebajarse a hacer de caballo."
+        ],
+        [
+          "Bane",
+          "Es el que más se opone a que Firenze lo ayude."
+        ],
+        [
+          "Ronan",
+          "Aparece, pero se limita a hablar de los planetas."
+        ],
+        [
+          "Magorian",
+          "Ese centauro entra en escena en libros posteriores."
+        ]
+      ]
+    },
+    {
+      "era": "El dragón",
+      "q": "¿Qué pasa con Norberto?",
+      "a": 1,
+      "why": "A Norberto lo mandan a Rumanía, a la reserva de dragones donde trabaja Charlie Weasley, y la entrega se hace de noche desde la torre más alta del castillo. Esconderlo en el bosque no era opción porque crecía demasiado rápido y Hagrid vive en una cabaña de madera. El Ministerio nunca interviene, y la fuga por su cuenta contradice toda la operación nocturna que arma el trío.",
+      "opts": [
+        [
+          "Hagrid lo esconde en el bosque",
+          "Crece demasiado rápido para eso."
+        ],
+        [
+          "Lo mandan a Rumanía, con Charlie Weasley",
+          "Charlie trabaja allá en una reserva de dragones. Se lo llevan desde la torre más alta del castillo."
+        ],
+        [
+          "Dumbledore lo entrega al Ministerio",
+          "Nunca interviene el Ministerio."
+        ],
+        [
+          "Se escapa solo",
+          "No: hay toda una operación nocturna para sacarlo."
+        ]
+      ]
+    },
+    {
+      "era": "Las pruebas",
+      "q": "¿Cómo consiguen pasar al perro de tres cabezas?",
+      "a": 2,
+      "why": "A Fluffy se lo pasa con música: se duerme en cuanto suena cualquier melodía. El detalle es doblemente importante porque Hagrid lo dejó escapar en una conversación, y de ahí Quirrell también lo supo, que es como llega antes que ellos. No hay cebo de comida ni pasadizo alternativo, porque la trampilla está justo debajo del perro.",
+      "opts": [
+        [
+          "Con un hechizo aturdidor",
+          "En primer año no dominan ningún hechizo capaz de tumbar a un perro de ese tamaño."
+        ],
+        [
+          "Dándole comida",
+          "A Fluffy no lo distrae la comida. Hagrid ya había dejado escapar que lo que lo duerme es la música."
+        ],
+        [
+          "Con música",
+          "Fluffy se duerme apenas suena algo. Hagrid lo dejó escapar en una charla, y por eso Quirrell también lo supo."
+        ],
+        [
+          "Por un pasadizo lateral",
+          "No hay ruta alternativa: la trampilla está justo debajo de las tres cabezas."
+        ]
+      ]
+    },
+    {
+      "era": "Las pruebas",
+      "q": "¿Quién resuelve el acertijo de las pociones?",
+      "a": 3,
+      "why": "La resuelve Hermione, y el libro subraya que no es magia sino lógica pura, algo que según ella la mayoría de los magos es incapaz de hacer. Harry pasa la prueba, pero solo bebe lo que ella deduce. Ron ya había quedado atrás en el ajedrez, y romper las botellas no lleva a ninguna parte porque el acertijo obliga a beber.",
+      "opts": [
+        [
+          "Harry",
+          "Él pasa la prueba, pero no la descifra."
+        ],
+        [
+          "Ron",
+          "Ron ya había quedado atrás, en el ajedrez."
+        ],
+        [
+          "Nadie: rompen las botellas",
+          "Las botellas hay que beberlas, no romperlas."
+        ],
+        [
+          "Hermione",
+          "No es magia sino lógica pura, y ella comenta que la mayoría de los magos son incapaces de resolverla."
+        ]
+      ]
+    },
+    {
+      "era": "Las pruebas",
+      "q": "¿Quién se sacrifica en la partida de ajedrez gigante?",
+      "a": 0,
+      "why": "Se sacrifica Ron: se coloca como caballo y deja que la reina lo derribe para que Harry pueda dar jaque mate. Es la única forma de ganar la partida, así que la opción de terminar sin perder piezas es imposible. Hermione queda deliberadamente atrás para atender a Ron, y Harry tiene que seguir porque es quien debe llegar al espejo.",
+      "opts": [
+        [
+          "Ron",
+          "Se pone él mismo como caballo y deja que la reina lo derribe para que Harry pueda dar jaque mate."
+        ],
+        [
+          "Hermione",
+          "Ella queda para atender a Ron después."
+        ],
+        [
+          "Harry",
+          "Es quien debe seguir adelante."
+        ],
+        [
+          "Nadie: ganan sin perder piezas",
+          "Es una partida real, con piezas que destrozan a las que capturan. No hay forma de cruzar el tablero sin perder a alguien."
+        ]
+      ]
+    },
+    {
+      "era": "La cámara final",
+      "q": "¿Dónde estaba escondido Voldemort?",
+      "a": 1,
+      "why": "Voldemort estaba en la nuca de Quirrell, oculto bajo el turbante, y eso explica dos detalles que el libro venía sembrando: el olor a ajo y que Quirrell nunca se descubría la cabeza. También explica por qué a Harry le dolía la cicatriz cuando quedaban de espaldas. Que fuera Snape es la trampa que la novela entera se dedica a construir.",
+      "opts": [
+        [
+          "En el espejo",
+          "El espejo solo guardaba la piedra."
+        ],
+        [
+          "En la nuca de Quirrell, bajo el turbante",
+          "Por eso Quirrell olía a ajo y llevaba siempre la cabeza envuelta. La cicatriz le dolía a Harry cuando estaban de espaldas."
+        ],
+        [
+          "En el sótano del castillo",
+          "El castillo no esconde nada así. Voldemort no estaba oculto en un lugar sino dentro de una persona."
+        ],
+        [
+          "Poseyendo a Snape",
+          "Toda la novela empuja a pensar eso, y ahí está la trampa."
+        ]
+      ]
+    },
+    {
+      "era": "La cámara final",
+      "q": "¿Por qué Quirrell no puede tocar a Harry sin quemarse?",
+      "a": 2,
+      "why": "Quirrell se quema al tocarlo por la protección que dejó Lily al morir para salvarlo: un sacrificio así deja una marca en la piel de Harry, y Dumbledore se lo explica en la enfermería. La cicatriz es la señal visible de esa noche, no la causa de la protección. La capa no la lleva puesta en ese momento y la piedra no defiende a nadie por sí sola.",
+      "opts": [
+        [
+          "Por la cicatriz",
+          "La cicatriz es consecuencia, no causa."
+        ],
+        [
+          "Por la capa invisible",
+          "No la lleva puesta en ese momento."
+        ],
+        [
+          "Por la protección que dejó su madre al morir por él",
+          "Un amor así deja una marca en la piel. Dumbledore se lo explica en la enfermería."
+        ],
+        [
+          "Por la piedra que llevaba en el bolsillo",
+          "La piedra alarga la vida, no protege de un contacto. Además Quirrell se quema antes de que Harry la tenga."
+        ]
+      ]
+    },
+    {
+      "era": "La cámara final",
+      "q": "¿Cómo logra Harry sacar la piedra del espejo?",
+      "a": 3,
+      "why": "La piedra le cae en el bolsillo porque quería encontrarla, no usarla: ese era el encantamiento que Dumbledore puso en el espejo, que solo la entrega a quien no piensa aprovecharla. Por eso Quirrell podía verla en el reflejo pero no alcanzarla. El espejo nunca se rompe, no hay contraseña, y Dumbledore llega cuando el enfrentamiento ya terminó.",
+      "opts": [
+        [
+          "Rompiendo el cristal",
+          "El espejo queda intacto."
+        ],
+        [
+          "Diciendo una contraseña",
+          "No hay contraseña. La protección del espejo depende de la intención de quien mira, no de una palabra."
+        ],
+        [
+          "Se la entrega Dumbledore",
+          "Dumbledore llega después, cuando ya todo pasó."
+        ],
+        [
+          "Porque quería encontrarla, no usarla",
+          "Ese fue el encantamiento de Dumbledore: solo la obtiene quien no piensa aprovecharla. La piedra le cae en el bolsillo."
+        ]
+      ]
+    },
+    {
+      "era": "El banquete final",
+      "q": "¿Cuántos puntos le da Dumbledore a Neville, y por qué pesan tanto?",
+      "a": 0,
+      "why": "Son diez puntos, y con esos diez Gryffindor gana la copa: Dumbledore se los da por enfrentarse a sus amigos, algo que según él exige más valor que enfrentarse a un enemigo. La cifra de cincuenta corresponde a Ron y Hermione, lo que hace la confusión razonable, pero la gracia de la escena es que la copa se decide con la puntuación más pequeña de la noche.",
+      "opts": [
+        [
+          "Diez, y con esos diez Gryffindor gana la copa",
+          "Se los da por enfrentarse a sus amigos, que según él cuesta más que enfrentarse a un enemigo."
+        ],
+        [
+          "Cincuenta, empatando con Slytherin",
+          "Cincuenta reciben Ron y Hermione; a él le corresponden menos y deciden todo."
+        ],
+        [
+          "Cinco, sin cambiar nada",
+          "Cambian todo, y son diez."
+        ],
+        [
+          "Ninguno: Neville no recibe puntos",
+          "Sí los recibe, y es el momento más celebrado del banquete."
+        ]
+      ]
+    }
+  ]
+}

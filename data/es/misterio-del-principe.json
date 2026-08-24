@@ -1,0 +1,516 @@
+{
+  "slug": "misterio-del-principe",
+  "name": "El misterio del príncipe",
+  "title": "El misterio del príncipe · Examen",
+  "intro": "20 preguntas. El año de los recuerdos, los horrocruxes y la torre.",
+  "perfectNote": "Veinte de veinte. Sin necesidad de Felix Felicis.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Trol",
+      "note": "Ni con Felix Felicis. A releer."
+    },
+    {
+      "min": 7,
+      "label": "Insatisfactorio",
+      "note": "La película recorta casi todos los recuerdos, y se nota."
+    },
+    {
+      "min": 11,
+      "label": "Aceptable",
+      "note": "Tienes la trama de la torre y poco del pasado de Ryddle."
+    },
+    {
+      "min": 15,
+      "label": "Supera las expectativas",
+      "note": "Buen curso, con algún hueco en los recuerdos."
+    },
+    {
+      "min": 18,
+      "label": "Extraordinario",
+      "note": "Nivel pensadero. Recuerdas hasta los apellidos de los Gaunt."
+    }
+  ],
+  "questions": [
+    {
+      "era": "El título",
+      "q": "¿Quién es el príncipe mestizo?",
+      "a": 3,
+      "why": "El príncipe mestizo es Snape: su madre, Eileen Prince, era bruja y su padre muggle, así que el apodo es un juego con el apellido materno y con su condición de mestizo. Voldemort es la trampa que el libro sostiene hasta el final, porque también es mestizo y el lector espera que el libro anotado sea suyo. Draco y Regulus quedan fuera por lo mismo: los dos son de sangre pura.",
+      "opts": [
+        [
+          "Voldemort",
+          "También es mestizo, y esa es la trampa de la pregunta durante todo el libro."
+        ],
+        [
+          "Regulus Black",
+          "Su firma aparece en otro objeto, y es de sangre pura."
+        ],
+        [
+          "Draco Malfoy",
+          "Es de sangre pura por los dos lados."
+        ],
+        [
+          "Severus Snape",
+          "Su madre era Eileen Prince, bruja, y su padre un muggle. El apodo es un juego con el apellido materno."
+        ]
+      ]
+    },
+    {
+      "era": "Los profesores",
+      "q": "¿Qué cátedra consigue Snape por fin, y quién ocupa la suya?",
+      "a": 1,
+      "why": "Snape consigue por fin Defensa Contra las Artes Oscuras, y Slughorn vuelve del retiro para hacerse cargo de Pociones. El orden importa porque explica la maniobra de Dumbledore: no trae a Slughorn por falta de profesor, lo trae para poder mover a Snape y, de paso, para que Harry consiga un recuerdo que solo Slughorn tiene. Que Snape siguiera en Pociones es la respuesta cómoda y es justo lo que cambia ese año.",
+      "opts": [
+        [
+          "Transformaciones, y Slughorn queda con Defensa",
+          "Es al revés: Snape pasa a Defensa y Slughorn se hace cargo de Pociones."
+        ],
+        [
+          "Defensa Contra las Artes Oscuras, y Slughorn toma Pociones",
+          "Dumbledore saca a Slughorn del retiro justamente para poder mover a Snape de cátedra."
+        ],
+        [
+          "Sigue en Pociones",
+          "Cambia de puesto ese año, y es un hecho central."
+        ],
+        [
+          "Herbología",
+          "Herbología no cambia de manos: la profesora Sprout sigue en su puesto todo el curso."
+        ]
+      ]
+    },
+    {
+      "era": "Pociones",
+      "q": "¿Cuál es el premio de la primera clase de Slughorn?",
+      "a": 2,
+      "why": "El premio es un frasco de Felix Felicis, suerte líquida para doce horas, y Harry lo gana gracias a las anotaciones del libro del príncipe. La cadena completa es lo que hace la pregunta interesante: usa ese premio para sacarle a Slughorn el recuerdo verdadero. La amortentia y el veritaserum aparecen en la misma clase como ejemplos, y por eso resultan tentadores, pero no se regalan.",
+      "opts": [
+        [
+          "Un caldero de oro",
+          "No hay caldero de premio. Lo que Slughorn pone en juego cabe en un frasco pequeño."
+        ],
+        [
+          "Veritaserum",
+          "Se menciona como ejemplo, no como premio."
+        ],
+        [
+          "Un frasco de Felix Felicis",
+          "Suerte líquida para doce horas. Harry lo gana usando el libro anotado, y lo termina usando para sacarle un recuerdo al propio Slughorn."
+        ],
+        [
+          "Amortentia",
+          "También la muestra en clase, pero no la regala."
+        ]
+      ]
+    },
+    {
+      "era": "El libro anotado",
+      "q": "¿Qué hechizo del libro usa Harry contra Draco en el baño?",
+      "a": 0,
+      "why": "Usa el sectumsempra, un hechizo que el libro anotado marcaba solo como «para enemigos», y lo lanza sin saber qué hace: deja a Draco sangrando en el suelo del baño hasta que Snape aparece y lo salva. Levicorpus es la confusión razonable porque también sale del mismo libro, pero Harry lo prueba antes y solo cuelga a Ron cabeza abajo. Muffliato sirve para que nadie escuche.",
+      "opts": [
+        [
+          "Sectumsempra",
+          "Lo lanza sin saber qué hace y lo deja sangrando en el suelo. Snape aparece y lo salva."
+        ],
+        [
+          "Levicorpus",
+          "Ese lo prueba antes, y solo cuelga a Ron cabeza abajo."
+        ],
+        [
+          "Muffliato",
+          "Sirve para que nadie escuche la conversación."
+        ],
+        [
+          "Petrificus totalus",
+          "El petrificus totalus es un hechizo común de la escuela, no una anotación del príncipe."
+        ]
+      ]
+    },
+    {
+      "era": "El pasado de Voldemort",
+      "q": "¿Quién es Merope Gaunt?",
+      "a": 1,
+      "why": "Merope Gaunt es la madre de Voldemort: descendiente de Slytherin, hechizó al muggle Tom Ryddle para que se casara con ella y murió al dar a luz en un orfanato muggle. Que fuera la dueña del guardapelo es cierto y por eso engaña, pero lo vendió por diez galeones y ese no es el dato que la define en la historia. Nunca pisó Hogwarts.",
+      "opts": [
+        [
+          "La abuela de Voldemort",
+          "Es de la generación anterior a la suya, pero no la abuela."
+        ],
+        [
+          "Su madre",
+          "Descendiente de Slytherin, hechizó al muggle Tom Ryddle para que se casara con ella y murió al dar a luz en un orfanato."
+        ],
+        [
+          "Una profesora de Hogwarts",
+          "Nunca pisó el colegio."
+        ],
+        [
+          "La dueña del guardapelo",
+          "Lo tuvo y lo vendió por diez galeones, pero no es lo que la define."
+        ]
+      ]
+    },
+    {
+      "era": "El recuerdo clave",
+      "q": "¿Qué recuerdo necesita Harry, y cómo lo consigue?",
+      "a": 2,
+      "why": "Necesita el recuerdo verdadero de Slughorn, que estaba falsificado por vergüenza, y lo consigue bajo los efectos del Felix Felicis. El contenido es lo que justifica todo el libro: Slughorn le explicó al Ryddle adolescente qué era un horrocrux y cuántos podían hacerse. Los recuerdos de Snape existen pero llegan en el último libro, y Dumbledore ya le había mostrado los suyos.",
+      "opts": [
+        [
+          "El de Snape, con legeremancia",
+          "Los recuerdos de Snape llegan en el último libro."
+        ],
+        [
+          "El de Dumbledore, pidiéndoselo",
+          "Dumbledore ya le mostró todos los suyos."
+        ],
+        [
+          "El verdadero de Slughorn, bajo los efectos del Felix Felicis",
+          "Slughorn lo había falsificado por vergüenza: le explicó a Ryddle adolescente qué era un horrocrux y cuántos se podían hacer."
+        ],
+        [
+          "El de Aragog",
+          "Va al funeral de Aragog, pero por otro motivo."
+        ]
+      ]
+    },
+    {
+      "era": "Horrocruxes",
+      "q": "¿En cuántos fragmentos quiso dividir su alma Voldemort?",
+      "a": 3,
+      "why": "Quiso siete fragmentos: seis horrocruxes más el trozo que seguía en su cuerpo, porque consideraba el siete el número mágico más poderoso. Ese detalle no es decorativo: es lo que permite a Dumbledore calcular cuántos faltan y, más adelante, entender que la cuenta se corrió cuando Nagini entró en la lista.",
+      "opts": [
+        [
+          "Tres",
+          "Tres se queda muy corto, y el número que buscaba Voldemort tenía para él un valor mágico."
+        ],
+        [
+          "Cinco",
+          "Cinco tampoco. La cuenta que hizo incluía el fragmento que seguía en su propio cuerpo."
+        ],
+        [
+          "Doce",
+          "No: el número tiene un motivo mágico preciso."
+        ],
+        [
+          "Siete",
+          "Seis horrocruxes más el fragmento que llevaba en el cuerpo, porque el siete le parecía el número mágico más poderoso."
+        ]
+      ]
+    },
+    {
+      "era": "Horrocruxes",
+      "q": "¿Qué horrocrux destruyó Dumbledore antes de que empezara el curso?",
+      "a": 0,
+      "why": "Dumbledore destruyó el anillo de los Gaunt antes de que empezara el curso, y la maldición del anillo le dejó la mano ennegrecida y le costó la vida a mediano plazo. Ese es el dato que explica por qué está muriendo durante todo el libro. El guardapelo es la respuesta tentadora, pero el que se recupera resulta falso; la copa sigue en Gringotts y de la diadema nadie sabe nada aún.",
+      "opts": [
+        [
+          "El anillo de los Gaunt",
+          "La maldición del anillo le dejó la mano ennegrecida y le costó la vida a mediano plazo."
+        ],
+        [
+          "El guardapelo",
+          "Ese resulta ser falso al final del libro."
+        ],
+        [
+          "La copa de Hufflepuff",
+          "Sigue escondida en Gringotts."
+        ],
+        [
+          "La diadema",
+          "Nadie sabe dónde está todavía."
+        ]
+      ]
+    },
+    {
+      "era": "La cueva",
+      "q": "¿Qué protege la poción del cuenco en la cueva?",
+      "a": 1,
+      "why": "En el cuenco había un guardapelo, y resulta ser falso: dentro hay una nota firmada con las iniciales R.A.B. Dumbledore bebe la poción entera para llegar a él, y esa es la razón por la que llega indefenso a la torre. El anillo no puede ser porque ya estaba destruido antes del curso, y la espada está en el despacho del director.",
+      "opts": [
+        [
+          "El anillo",
+          "El anillo ya estaba destruido."
+        ],
+        [
+          "Un guardapelo, que resulta ser falso",
+          "Dumbledore bebe la poción entera para llegar a él, y adentro hay una nota firmada con las iniciales R.A.B."
+        ],
+        [
+          "La copa",
+          "Está en otro lado."
+        ],
+        [
+          "La espada",
+          "La espada está en el despacho del director."
+        ]
+      ]
+    },
+    {
+      "era": "La cueva",
+      "q": "¿Qué son los inferi del lago?",
+      "a": 2,
+      "why": "Los inferi son cadáveres reanimados por magia oscura, y salen del lago en cuanto Harry toca el agua; Dumbledore los contiene con un anillo de fuego. La diferencia con los fantasmas es justamente la que la pregunta pone a prueba: los fantasmas son transparentes y no pueden tocar a nadie, mientras que los inferi son cuerpos físicos y arrastran.",
+      "opts": [
+        [
+          "Fantasmas",
+          "Los fantasmas son transparentes y no atacan."
+        ],
+        [
+          "Dementores acuáticos",
+          "No existen dementores acuáticos. Lo que sale del lago son cuerpos, no criaturas que chupan alegría."
+        ],
+        [
+          "Cadáveres reanimados por magia oscura",
+          "Salen del agua en cuanto Harry la toca. Dumbledore los frena con un anillo de fuego."
+        ],
+        [
+          "Ilusiones",
+          "No son ilusiones: agarran, arrastran y hay que quemarlos para soltarse."
+        ]
+      ]
+    },
+    {
+      "era": "El plan de Draco",
+      "q": "¿Cómo mete Draco a los mortífagos en el castillo?",
+      "a": 3,
+      "why": "Repara el armario evanescente de la Sala de los Menesteres, cuyo gemelo está en Borgin y Burkes: al funcionar, los dos armarios forman un pasaje y los mortífagos entran caminando. Eso explica en qué se pasó Draco el año entero, y por qué el mapa nunca lo mostraba en ninguna parte. Los trasladores no sirven porque Hogwarts los bloquea, y el pasadizo de la bruja tuerta está vigilado.",
+      "opts": [
+        [
+          "Por el pasadizo de la bruja tuerta",
+          "Ese está vigilado y va a Honeydukes."
+        ],
+        [
+          "Con trasladores",
+          "Hogwarts los bloquea."
+        ],
+        [
+          "Con la capa invisible",
+          "Draco no tiene capa invisible, y una capa no le serviría para meter a varias personas a la vez."
+        ],
+        [
+          "Reparando el armario evanescente",
+          "Su gemelo está en Borgin y Burkes. Pasa el año entero arreglándolo en la Sala de los Menesteres."
+        ]
+      ]
+    },
+    {
+      "era": "Los intentos fallidos",
+      "q": "¿Cuáles son los dos atentados que salen mal antes del final?",
+      "a": 0,
+      "why": "Los dos atentados son un collar maldito, que alcanza a Katie Bell, y una botella de hidromiel envenenada, que casi mata a Ron. Los dos iban dirigidos a Dumbledore y fallan por intermediarios, que es precisamente lo que revela la torpeza del plan y la desesperación de Draco. Ninguna de las otras combinaciones ocurre en el libro.",
+      "opts": [
+        [
+          "Un collar maldito y una botella de hidromiel envenenada",
+          "El collar alcanza a Katie Bell y el hidromiel casi mata a Ron. Los dos iban dirigidos a Dumbledore."
+        ],
+        [
+          "Un caldero y una escoba",
+          "Ni caldero ni escoba. Los dos objetos que usa entran por la puerta como regalos."
+        ],
+        [
+          "Una carta explosiva y una poción",
+          "Tampoco. Uno de los dos intentos sí llega en una botella, pero no acompañado de ninguna carta."
+        ],
+        [
+          "Un ataque en Hogsmeade y un incendio",
+          "No hay incendio ni ataque en Hogsmeade: los dos atentados ocurren dentro del colegio."
+        ]
+      ]
+    },
+    {
+      "era": "El voto",
+      "q": "¿Qué promete Snape en el Voto Inquebrantable?",
+      "a": 1,
+      "why": "Snape jura proteger a Draco y completar la misión si él no puede: se lo hace jurar Narcissa, con Bellatrix como testigo. Ese voto es la clave del final, porque convierte lo que pasa en la torre en el cumplimiento de una promesa y no en una traición espontánea. Proteger a Harry es lo que sí hace durante toda la saga, pero no es el contenido del voto.",
+      "opts": [
+        [
+          "Proteger a Harry",
+          "Proteger a Harry es lo que hace durante toda la saga, pero no es lo que jura esa noche."
+        ],
+        [
+          "Proteger a Draco y terminar la misión si él no puede",
+          "Se lo hace jurar Narcissa, con Bellatrix como testigo. Ese voto explica el final entero."
+        ],
+        [
+          "Guardar el secreto de la profecía",
+          "La profecía es asunto de otro libro y no entra en el voto."
+        ],
+        [
+          "No revelar el paradero de Voldemort",
+          "Tampoco jura silencio: lo que jura es cumplir una tarea concreta si Draco no puede."
+        ]
+      ]
+    },
+    {
+      "era": "La torre",
+      "q": "¿Qué es lo primero que hace Draco al desarmar a Dumbledore?",
+      "a": 2,
+      "why": "Lo primero que hace es bajar la varita mientras hablan: Dumbledore le ofrece protección para él y su familia, y Draco duda. Ahí queda claro que no es un asesino, aunque el desarme por sí solo tenga consecuencias enormes, porque convierte a Draco en dueño de la varita de saúco sin que nadie lo sepa. Que lo matara es justamente lo que no llega a hacer.",
+      "opts": [
+        [
+          "Matarlo",
+          "No llega a hacerlo, y eso es lo importante del capítulo."
+        ],
+        [
+          "Huir",
+          "No huye: se queda con la varita en alto mientras Dumbledore le habla."
+        ],
+        [
+          "Bajar la varita mientras hablan",
+          "Dumbledore le ofrece protección y él duda. Ahí queda claro que no es un asesino, aunque el desarme tenga consecuencias enormes para la varita."
+        ],
+        [
+          "Llamar a Voldemort",
+          "No lo llama. La Marca la lanzó antes, y los mortífagos ya venían subiendo."
+        ]
+      ]
+    },
+    {
+      "era": "La torre",
+      "q": "¿Quién mata a Dumbledore?",
+      "a": 0,
+      "why": "Lo mata Snape, con un avada kedavra, delante de Harry, que está paralizado bajo la capa por orden del propio Dumbledore. Draco es la opción esperable porque era su misión, pero ya había bajado la varita cuando llegaron los demás. Bellatrix está presente sin intervenir y Greyback ataca a otra persona esa misma noche.",
+      "opts": [
+        [
+          "Snape",
+          "Con un avada kedavra, delante de Harry, que está paralizado bajo la capa por orden del propio Dumbledore."
+        ],
+        [
+          "Bellatrix",
+          "Está presente, pero no lo hace."
+        ],
+        [
+          "Greyback",
+          "Ataca a otros esa noche."
+        ],
+        [
+          "Draco",
+          "Baja la varita antes de que lleguen los demás."
+        ]
+      ]
+    },
+    {
+      "era": "La batalla",
+      "q": "¿A quién muerde Fenrir Greyback en el castillo?",
+      "a": 3,
+      "why": "Greyback muerde a Bill Weasley y le deja la cara marcada de por vida. El detalle que la pregunta premia es la consecuencia: no estaba transformado, así que Bill no se vuelve licántropo, pero le quedan rasgos y una afición nueva por la carne poco hecha. Neville sale herido esa noche sin ser mordido, y Tonks queda ilesa.",
+      "opts": [
+        [
+          "A Neville",
+          "Sale herido, pero no mordido."
+        ],
+        [
+          "A Ron",
+          "Ron pelea sin recibir mordida."
+        ],
+        [
+          "A Tonks",
+          "Ella queda ilesa."
+        ],
+        [
+          "A Bill Weasley",
+          "Le deja la cara marcada de por vida. No estaba transformado, así que Bill no se vuelve licántropo, pero le quedan rasgos y le gusta la carne poco hecha."
+        ]
+      ]
+    },
+    {
+      "era": "El deporte",
+      "q": "¿Qué cargo asume Harry en el equipo de quidditch?",
+      "a": 1,
+      "why": "Harry asume como capitán, además de seguir siendo buscador, y le toca dirigir las pruebas del equipo, incluida la incomodidad de elegir guardián entre Ron y McLaggen. Esa decisión no es un adorno: el conflicto con McLaggen recorre buena parte del curso. Seguir solo como buscador es la respuesta a medias, porque el cargo nuevo es el que genera las escenas.",
+      "opts": [
+        [
+          "Sigue solo como buscador",
+          "Sigue siendo buscador, pero ese año le dan además el brazalete de capitán."
+        ],
+        [
+          "Capitán",
+          "Y le toca dirigir las pruebas, incluida la agonía de elegir guardián entre Ron y McLaggen."
+        ],
+        [
+          "Guardián",
+          "Ese puesto es de Ron."
+        ],
+        [
+          "Queda fuera del equipo",
+          "Al contrario: no solo sigue en el equipo, ahora decide quién entra."
+        ]
+      ]
+    },
+    {
+      "era": "Relaciones",
+      "q": "¿Con quién sale Ron durante buena parte del curso?",
+      "a": 2,
+      "why": "Sale con Lavender Brown, que lo llama Won-Won y de la que no encuentra manera de librarse. La opción de Hermione es exactamente lo que no pasa, y es de ahí de donde sale el conflicto central entre los dos ese año. Con Luna solo va a una fiesta, y lo de Padma Patil quedó en el baile de cuarto año y terminó mal.",
+      "opts": [
+        [
+          "Con Hermione",
+          "Es justamente lo que no pasa, y de ahí viene todo el conflicto."
+        ],
+        [
+          "Con Luna",
+          "Van juntos a una fiesta, pero no salen."
+        ],
+        [
+          "Con Lavender Brown",
+          "Ella lo llama Won-Won, y él no encuentra la manera de terminar la relación."
+        ],
+        [
+          "Con Padma Patil",
+          "Eso quedó en el baile de cuarto año, y muy mal."
+        ]
+      ]
+    },
+    {
+      "era": "El club",
+      "q": "¿Qué es el Club de las Eminencias?",
+      "a": 0,
+      "why": "El Club de las Eminencias es el círculo de alumnos prometedores que Slughorn cultiva: colecciona estudiantes con talento o con apellido para tener contactos útiles en el futuro. Harry entra por ser quien es y Hermione por capacidad, lo que muestra los dos criterios del coleccionista. No es una sociedad de Slytherin ni tiene nada de oscuro: es puro interés social.",
+      "opts": [
+        [
+          "El círculo de alumnos prometedores que cultiva Slughorn",
+          "Colecciona estudiantes con futuro o con apellido para tener contactos después. Harry entra por ser quien es, Hermione por talento."
+        ],
+        [
+          "Una sociedad secreta de Slytherin",
+          "No es de una sola casa: en el club hay alumnos de varias, elegidos por talento o apellido."
+        ],
+        [
+          "El nombre nuevo del ED",
+          "El ED no cambia de nombre."
+        ],
+        [
+          "Un grupo de mortífagos jóvenes",
+          "No tiene nada de oscuro: es una red de contactos para el futuro, no una organización política."
+        ]
+      ]
+    },
+    {
+      "era": "El final",
+      "q": "¿Qué decisión toma Harry en la última página?",
+      "a": 2,
+      "why": "Decide no volver al colegio y salir a buscar los horrocruxes, y Ron y Hermione le avisan que van con él sin darle opción a discutirlo. Antes se separa de Ginny para no convertirla en un blanco, decisión que la pregunta suele hacer olvidar. Entregarse a Voldemort llega mucho después, y la carrera de auror nunca se plantea en ese momento.",
+      "opts": [
+        [
+          "Volver a Hogwarts a terminar sus estudios",
+          "Es justo lo contrario: decide no volver a séptimo año."
+        ],
+        [
+          "Entregarse a Voldemort",
+          "Eso llega mucho después."
+        ],
+        [
+          "No volver al colegio y salir a buscar los horrocruxes",
+          "Ron y Hermione le avisan que van con él, sin discutirlo. Antes se separa de Ginny para no ponerla en peligro."
+        ],
+        [
+          "Entrar al Ministerio como auror",
+          "Ser auror es lo que quería antes; en esa página tiene otra prioridad."
+        ]
+      ]
+    }
+  ]
+}
