@@ -72,7 +72,6 @@ def palette(brand, background, dark):
         "accent": rgb_to_hex(accent),
         "accent-strong": rgb_to_hex(at_lightness(accent, min(.94, accent_l + .12) if dark else max(.06, accent_l - .10))),
         "accent-soft": rgb_to_hex(at_lightness(brand, .10 if dark else .93, .38 if dark else None)),
-        "on-accent": "#17130A" if dark else "#FFFFFF",
     }
 
 

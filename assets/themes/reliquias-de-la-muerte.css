@@ -2,7 +2,6 @@
   --accent:#7E6F51;
   --accent-strong:#5E533D;
   --accent-soft:#F1EEE9;
-  --on-accent:#FFFFFF;
   --cover-bg:#1F1B14;
   --cover-ink:#D3CBBB;
 }
@@ -11,7 +10,6 @@
   --accent:#A89878;
   --accent-strong:#C0B49D;
   --accent-soft:#231D10;
-  --on-accent:#17130A;
 }
 
 @media (prefers-color-scheme:dark){
@@ -19,6 +17,5 @@
     --accent:#A89878;
     --accent-strong:#C0B49D;
     --accent-soft:#231D10;
-    --on-accent:#17130A;
   }
 }
