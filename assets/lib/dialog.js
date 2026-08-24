@@ -25,6 +25,7 @@ export function openModal({ title, body, footer, wide = false, closeLabel, onClo
     role: "dialog",
     "aria-modal": "true",
     "aria-labelledby": "dialog-title",
+    tabindex: "-1",
   });
 
   const close = result => release()?.(result);
@@ -50,6 +51,12 @@ export function openModal({ title, body, footer, wide = false, closeLabel, onClo
     const items = focusables(card);
     if (!items.length) return;
     const at = items.indexOf(document.activeElement);
+    // Focus outside the card would otherwise tab on through the page behind it.
+    if (at === -1) {
+      event.preventDefault();
+      items[0].focus();
+      return;
+    }
     const next = event.shiftKey ? at - 1 : at + 1;
     if (next < 0 || next >= items.length) {
       event.preventDefault();
@@ -65,6 +72,7 @@ export function openModal({ title, body, footer, wide = false, closeLabel, onClo
   active = { node, onKey, onClose, previous: document.activeElement, overflow: document.body.style.overflow };
   document.body.style.overflow = "hidden";
   document.body.append(node);
+  card.focus({ preventScroll: true });
 
   return close;
 }
