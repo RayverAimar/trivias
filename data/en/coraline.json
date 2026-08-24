@@ -1,0 +1,256 @@
+{
+  "slug": "coraline",
+  "name": "Coraline",
+  "title": "Coraline · The little door exam",
+  "intro": "Based mostly on the 2009 film, with a few traps taken from Neil Gaiman's book.",
+  "perfectNote": "Twenty out of twenty. Not one button more.",
+  "ranks": [
+    { "min": 0, "label": "Buttons for you", "note": "The Other Mother is already threading the needle. Go and watch it again." },
+    { "min": 7, "label": "You are missing an eye", "note": "You remember the big scenes and almost nothing else." },
+    { "min": 11, "label": "You get through the door", "note": "You know the plot, the corners get away from you." },
+    { "min": 15, "label": "Good eyesight", "note": "You noticed the details in the background, which is where this story lives." },
+    { "min": 18, "label": "You hold the stone", "note": "You see what others do not. Annual-rewatch level." }
+  ],
+  "questions": [
+    {
+      "era": "The move",
+      "q": "What is Coraline's surname?",
+      "a": 1,
+      "why": "It is Coraline Jones, and the running joke of the whole story is that almost everyone calls her Caroline, which drives her mad and incidentally explains why she feels invisible in her own house. The other surnames belong to the neighbours in the building: Spink is one of the two old ladies downstairs, Bobinsky the man upstairs, and Lovat belongs to Wybie and his grandmother, who own the place.",
+      "opts": [
+        ["Lovat", "That is the surname of Wybie and his grandmother, who own the building."],
+        ["Jones", "Coraline Jones. And everyone calls her Caroline, which drives her mad."],
+        ["Spink", "She is one of the neighbours on the floor below."],
+        ["Bobinsky", "That is the neighbour upstairs."]
+      ]
+    },
+    {
+      "era": "The move",
+      "q": "What is the building they move into called?",
+      "a": 2,
+      "why": "The building is the Pink Palace: an old house painted a faded pink and split into flats, with the neglected garden where Coraline gets bored. The name matters because the place is a character too: it is the house that has the door, not the family. The other names sound plausible but do not appear in the story.",
+      "opts": [
+        ["The Crooked House", "An invented name. The building is named for its colour, not its shape."],
+        ["Button Villa", "It sounds like the story because of the buttons, but it is not the name of the place."],
+        ["The Pink Palace", "An old house split into flats, painted a faded pink."],
+        ["The Shady Gardens", "It does not exist in the story. The garden is neglected, but the building is called something else."]
+      ]
+    },
+    {
+      "era": "The parents",
+      "q": "What do Coraline's parents do for a living?",
+      "a": 3,
+      "why": "Her parents write a gardening catalogue and they are against the clock on the deadline, which is the concrete reason neither of them pays her any attention. The irony the book underlines is that neither of them likes soil: they write about plants without touching them, while their daughter looks for something to do. Botanists in a greenhouse is the near answer and that is why it is there, but it changes the portrait completely.",
+      "opts": [
+        ["They are botanists in a greenhouse", "They work with plants, but not like that."],
+        ["They run an antiques shop", "There is no antiques shop. They both work from home, at the computer."],
+        ["They are university lecturers", "They do not teach: they write a catalogue, with a deadline on top of them."],
+        ["They write a gardening catalogue", "They are against the clock on the deadline, which is why neither pays her attention. The irony is that neither of them even likes soil."]
+      ]
+    },
+    {
+      "era": "The neighbour",
+      "q": "What is Wybie's full name?",
+      "a": 0,
+      "why": "His name is Wyborne Lovat, and he admits himself that it is a horrible name, which is why he shortens it to Wybie. The false options mix his first name with other neighbours' surnames, which is the easiest mistake to make because they all live in the same building. The surname Lovat is what connects him to the owner of the house.",
+      "opts": [
+        ["Wyborne Lovat", "He admits himself that it is a horrible name, which is why he shortens it."],
+        ["Wyatt Bobinsky", "A mix of two different characters."],
+        ["William Byrne", "That name does not appear. The right surname is shared with the building's owner."],
+        ["Wybourne Spink", "That surname belongs to another neighbour."]
+      ]
+    },
+    {
+      "era": "The neighbour",
+      "q": "Why does Wybie's grandmother not rent to families with children?",
+      "a": 2,
+      "why": "She does not rent to families with children because her twin sister disappeared in that house: she was one of the Other Mother's victims. The detail comes back at the end, when Coraline gives her the memory back with the photograph, and the circle closes. That children break everything is what Wybie repeats at first, and that is why it is listed first: it is the cover story, not the real reason.",
+      "opts": [
+        ["Because children break everything", "That is what Wybie tells her at first, but it is not the real reason."],
+        ["Because of an insurance clause", "Nothing bureaucratic: the reason is personal and has to do with someone in her family."],
+        ["Because her twin sister disappeared in that house", "She was one of the Other Mother's victims. Coraline gives the memory back at the end, with the photograph."],
+        ["Because the well is dangerous", "The well matters, but it is not the reason."]
+      ]
+    },
+    {
+      "era": "Upstairs",
+      "q": "What does Mr Bobinsky claim to have in his flat?",
+      "a": 1,
+      "why": "He claims to have a jumping mouse circus that never performs because, according to him, they are not ready yet. The joke is that in the other world the act does happen, with music and all, and that is part of the lure: over there every broken promise of the real world is kept. He really does play the accordion, which makes that option a reasonable distractor.",
+      "opts": [
+        ["A clock collection", "There are no clocks. What he claims to have are trained animals."],
+        ["A jumping mouse circus", "They never perform because, he says, they are not ready. In the other world the act does happen."],
+        ["An observatory", "He lives in the attic, but what he says he has up there is not a telescope."],
+        ["An accordion workshop", "He plays one, but that is not what he keeps."]
+      ]
+    },
+    {
+      "era": "Downstairs",
+      "q": "What did Miss Spink and Miss Forcible used to do?",
+      "a": 3,
+      "why": "They were stage actresses and they live surrounded by posters from their glory years, among dogs and tea. In the other world they become young again and perform on a stage, which is once more the same logic of the lure. Sewing is the fine trap: there is someone who sews in this story, but it is the Other Mother and not with good intentions.",
+      "opts": [
+        ["They were teachers", "They were not teachers. The mementoes they display are from the stage, not a classroom."],
+        ["They were seamstresses", "The sewing is handled by another character, and not with good intentions."],
+        ["They were vets", "They have plenty of dogs, but that is not their trade."],
+        ["They were stage actresses", "They live surrounded by posters from their glory years, and in the other world they act young again."]
+      ]
+    },
+    {
+      "era": "A gift",
+      "q": "What do Spink and Forcible give her that turns out to matter?",
+      "a": 0,
+      "why": "They give her a stone with a hole in the middle, which lets her see what is lost or hidden, and with it Coraline finds the three hidden eyes. It is the only object she is handed that actually works, which makes it the key answer of the plot. The black key exists but her mother finds it in a drawer in the house; it is not a gift.",
+      "opts": [
+        ["A stone with a hole in the middle", "It shows you lost things. With it she finds the three hidden eyes."],
+        ["A silver thimble", "There is no thimble in the story. What they give her is for looking, not for sewing."],
+        ["A black key", "Her mother finds the key in a drawer in the house."],
+        ["A hand mirror", "A mirror does appear, but not as a gift from them."]
+      ]
+    },
+    {
+      "era": "The cat",
+      "q": "What is the black cat called?",
+      "a": 2,
+      "why": "The cat has no name, and he explains it himself: cats do not need one because they already know who they are, and the ones who go around giving themselves names are dogs and people. The answer is not a piece of trivia but an idea belonging to the character, which is why invented names passed off as his sound so believable.",
+      "opts": [
+        ["Shadow", "He uses no name at all, and that is exactly his answer when he is asked."],
+        ["Whiskers", "Also no. The cat rejects the very idea of having a name."],
+        ["He has no name", "He explains that cats do not need names because they already know who they are. Dogs and people are the ones who need them."],
+        ["Malachai", "An invented name that circulates, but it does not appear in the story."]
+      ]
+    },
+    {
+      "era": "The Other Mother",
+      "q": "What does the Other Mother ask of Coraline so she can stay forever?",
+      "a": 1,
+      "why": "She asks to sew buttons over her eyes, and brings out the box with the needle, the black thread and the two buttons: that is the price of staying forever. The scene is literal and physical on purpose, and all the imagery of the story comes from it. Cutting the tie with her parents is what the Other Mother wants underneath, but she never puts it that way: she asks for something far more concrete.",
+      "opts": [
+        ["To hand over her name", "There is no bargain about names. What she asks for is physical, and she brings the sewing box to do it."],
+        ["To let her sew buttons over her eyes", "She brings out the box with the needle, the black thread and two buttons. That is the price of staying."],
+        ["To cut ties with her parents", "She never puts it that way: she would rather replace the parents than ask her to give them up."],
+        ["To give her the stone", "The stone bothers her, but she never makes it a condition for staying."]
+      ]
+    },
+    {
+      "era": "Behind the mirror",
+      "q": "How many ghost children does Coraline find?",
+      "a": 2,
+      "why": "There are three ghost children, all previous victims of the Other Mother, trapped behind the mirror without their eyes and without their memories. The number is not a detail: it defines the structure of the challenge, because exactly three hidden eyes have to be found, one for each of them.",
+      "opts": [
+        ["Two", "One short. There are enough of them for the eye hunt to have three stops."],
+        ["Four", "One too many."],
+        ["Three", "All previous victims of the Other Mother, trapped behind the mirror without their eyes or their memories."],
+        ["Five", "Fewer than that. The number matches the eyes she has to find."]
+      ]
+    },
+    {
+      "era": "The challenge",
+      "q": "What does Coraline have to find to free the ghosts?",
+      "a": 3,
+      "why": "She has to find their three eyes, disguised around the other world: one in the garden, one in the theatre and one in the attic. The names are a good distractor because the ghosts have indeed forgotten them, but remembering them is not the task. And there is only one key in the whole story: the one to the little door.",
+      "opts": [
+        ["Their three names", "They have forgotten their names, and the names are not the object of the hunt."],
+        ["Three hidden keys", "There is only one key, and it belongs to the door."],
+        ["Their three portraits", "There are no portraits to find. What the Other Mother took from them were their eyes."],
+        ["Their three eyes, hidden around the other world", "One for each ghost, disguised in the garden, in the theatre and in the attic."]
+      ]
+    },
+    {
+      "era": "The challenge",
+      "q": "Where does the Other Mother keep Coraline's parents locked up?",
+      "a": 0,
+      "why": "She keeps them inside the snow globe that was on the mantelpiece, and you can see them tiny, banging on the glass. The object is a piece of decoration planted from the very beginning, which is why it goes unnoticed. Behind the mirror is the hardest option to rule out, because she does lock Coraline in there for a while with the ghosts, but not her parents.",
+      "opts": [
+        ["Inside the snow globe", "The one on the mantelpiece. You can see them tiny, banging on the glass."],
+        ["In the garden well", "The well matters, but only at the end and for something else: it is where the key ends up."],
+        ["Behind the mirror in the hallway", "She locks Coraline in there for a while, with the ghosts, but not them."],
+        ["In the cellar", "The cellar exists in the other world, but that is where the Other Father ends up, not the real parents."]
+      ]
+    },
+    {
+      "era": "The other garden",
+      "q": "Seen from above, what shape does the garden in the other world make?",
+      "a": 1,
+      "why": "Seen from above, the garden makes the shape of Coraline's face, and she discovers it from the Other Father's mechanical mantis. The image sums up the whole trap: that world is not a place, it is bait made to her measure and to nobody else's. The cobweb comes later, when the enchantment falls apart and the real architecture shows.",
+      "opts": [
+        ["A cobweb", "The cobweb comes later, when the world falls apart."],
+        ["Coraline's face", "Visible from the Other Father's mechanical mantis. That whole world is made for her and only her."],
+        ["A giant button", "The buttons are elsewhere, not in the layout."],
+        ["A maze", "It is not a maze: the layout draws something recognisable from the air."]
+      ]
+    },
+    {
+      "era": "The other world",
+      "q": "What has happened to the Other Wybie?",
+      "a": 2,
+      "why": "The Other Wybie has his mouth sewn into a permanent smile, because the Other Mother silenced him when she noticed how much the real Wybie's talking annoyed Coraline. The logic of the punishment is the same as the buttons: everything is fixed by sewing. The option that he does not exist is true, but of the book, not the film.",
+      "opts": [
+        ["He talks non-stop", "The other way round: he is the silent version."],
+        ["He is identical to the original", "He changes in the most visible way: the Other Mother did something to his mouth."],
+        ["His mouth is sewn into a permanent smile", "The Other Mother silenced him because Coraline was annoyed by how much he talked."],
+        ["He does not exist", "He does exist in the film. In the book, on the other hand, Wybie does not appear at all."]
+      ]
+    },
+    {
+      "era": "The circus",
+      "q": "What are the other Mr Bobinsky's mice really?",
+      "a": 3,
+      "why": "They are rats: when the enchantment drops, the mouse circus is revealed as a swarm in the Other Mother's service, and one of them is the one that runs off with an eye. Clockwork toys would be more benign, and that is why it is an option: the point is that they are alive and they obey someone.",
+      "opts": [
+        ["Clockwork toys", "They are alive, and that makes them worse."],
+        ["Ghosts", "The ghosts are the three children."],
+        ["Illusions", "They are flesh and blood: one of them gets away with an eye between its teeth."],
+        ["Rats", "When the enchantment drops, the circus is revealed as a swarm of rats in the Other Mother's service."]
+      ]
+    },
+    {
+      "era": "The ending",
+      "q": "What form does the Other Mother take when the façade falls?",
+      "a": 0,
+      "why": "When the façade falls, the Other Mother is revealed as an elongated spider made of needles and metal, with a body of pins and fingers like knitting needles. The shape is no accident: it is the seamstress turning into her own workshop. The rag doll appears in the story, but as the spy that watches her, not as her body.",
+      "opts": [
+        ["An elongated spider made of needles and metal", "A body of pins, fingers like knitting needles. The mother disguise comes apart entirely."],
+        ["A snake", "There is nothing reptilian about her. Her true form is made of sewing tools."],
+        ["A broken mirror", "The mirror is a stage, not her shape."],
+        ["A giant rag doll", "The doll is her spy, not her body."]
+      ]
+    },
+    {
+      "era": "The ending",
+      "q": "What does Coraline do with the key at the end?",
+      "a": 1,
+      "why": "She throws the key down the well, with the Other Mother's hand still clinging to it, and with Wybie's help; afterwards they cover the well. The gesture closes the story because the well was announced in the very first scene as the dangerous place in the garden. Hiding it under her pillow would be the worst possible ending, and it is the option that measures whether you remember the ending or only the mood.",
+      "opts": [
+        ["She melts it", "She has nothing to melt it with, and the Other Mother's hand is still clinging to the key."],
+        ["She throws it down the well", "With the Other Mother's hand still clinging to it, and with Wybie's help. Afterwards they cover the well."],
+        ["She gives it to Wybie's grandmother", "It never reaches her hands."],
+        ["She hides it under her pillow", "Keeping it in the house would leave the door available, which is exactly what the ending avoids."]
+      ]
+    },
+    {
+      "era": "Book versus film",
+      "q": "Which character from the film does not exist in Neil Gaiman's book?",
+      "a": 2,
+      "why": "Wybie does not exist in the book: the film created him to give Coraline someone to talk to, because a filmed story needs dialogue where a novel can stay inside a head. In the book she is far more alone, and that changes the tone. The cat, Bobinsky and the three ghosts are all in the novel, though with variations: in the book the children's souls are three marbles Coraline keeps.",
+      "opts": [
+        ["The cat", "He is in both, and in the book he talks just the same."],
+        ["Mr Bobinsky", "In the book he is the mad old man upstairs with his mouse circus, without the Russian name but present."],
+        ["Wybie", "The film created him so Coraline had someone to talk to; in the book she is far more alone."],
+        ["The three ghost children", "They appear in the book, and their souls are three marbles Coraline keeps."]
+      ]
+    },
+    {
+      "era": "Behind the camera",
+      "q": "Who directed the 2009 film?",
+      "a": 3,
+      "why": "Henry Selick directed it, the same director as The Nightmare Before Christmas, and it was studio Laika's first feature. Tim Burton is the most common mistake because he produced that earlier film and his name stuck to the style, but he had nothing to do with this one. Gaiman wrote the novel and del Toro only praised the film in public.",
+      "opts": [
+        ["Tim Burton", "The most common mistake. He had nothing to do with this film."],
+        ["Neil Gaiman", "He wrote the novel, he did not direct it."],
+        ["Guillermo del Toro", "He praised the film a great deal, but he did not direct it."],
+        ["Henry Selick", "The same director as The Nightmare Before Christmas, and studio Laika's first feature."]
+      ]
+    }
+  ]
+}

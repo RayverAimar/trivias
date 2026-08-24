@@ -1,0 +1,256 @@
+{
+  "slug": "reliquias-de-la-muerte",
+  "name": "The Deathly Hallows",
+  "title": "The Deathly Hallows · Exam",
+  "intro": "20 questions. The only year without school, and the one that changes most from the films.",
+  "perfectNote": "Twenty out of twenty. All three Hallows are yours.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "Go back to the tale of the three brothers and start again." },
+    { "min": 7, "label": "Dreadful", "note": "The two films change a great deal, and it shows in the answers." },
+    { "min": 11, "label": "Acceptable", "note": "You have the battle; the road to it is missing." },
+    { "min": 15, "label": "Exceeds Expectations", "note": "Very solid, with a gap or two around the Hallows." },
+    { "min": 18, "label": "Outstanding", "note": "Master of Death. You even remember the initials on the note." }
+  ],
+  "questions": [
+    {
+      "era": "The seven Potters",
+      "q": "Who dies during Harry's move from Privet Drive?",
+      "a": 2,
+      "why": "Mad-Eye Moody dies, struck by Voldemort in mid-flight, and the body is never recovered. Mundungus, who was flying with him, appears as an option because he vanishes from the scene, but he Disapparates in panic: he runs, which is worse and rather more in character. Kingsley survives and ends up as Minister, and Bill comes out of that night unharmed.",
+      "opts": [
+        ["Kingsley Shacklebolt", "He survives and ends up as Minister."],
+        ["Bill Weasley", "He comes out of that night unharmed."],
+        ["Mad-Eye Moody", "Voldemort strikes him in mid-flight. The body is never recovered, and Mundungus, flying with him, Disapparates in panic."],
+        ["Mundungus Fletcher", "He runs, which is worse and also more in character."]
+      ]
+    },
+    {
+      "era": "The seven Potters",
+      "q": "Which owl does not make it to the end of the journey?",
+      "a": 0,
+      "why": "Hedwig dies, in her cage, while Sirius's motorbike is under fire. The loss opens the book on purpose: it is the first death, it changes nothing in the plot, and it marks the end of Harry's childhood. The other owls are real within the series but take no part in the move: Errol stays at the Burrow and Pigwidgeon is Ron's.",
+      "opts": [
+        ["Hedwig", "She dies in her cage, with Sirius's motorbike under fire. The first loss of the book, and the end of childhood."],
+        ["Errol", "He stays at the Burrow."],
+        ["Pigwidgeon", "Pigwidgeon does not fly that night: Ron's owl stays at the Burrow."],
+        ["None of them", "One of them does die, and the book puts it there on purpose: the first of many losses."]
+      ]
+    },
+    {
+      "era": "The will",
+      "q": "What does Dumbledore leave Ron?",
+      "a": 1,
+      "why": "He leaves Ron the Deluminator, which looks like a simple candle-snuffer and ends up being what guides him back to his friends when he hears Hermione's voice come out of it. Every wrong option is a real bequest from the same will, and that is what makes the question hard: The Tales of Beedle the Bard is Hermione's, and the snitch and the sword are Harry's, even if the Ministry refuses to hand the second one over.",
+      "opts": [
+        ["The sword of Gryffindor", "He leaves that to Harry, and the Ministry refuses to hand it over."],
+        ["The Deluminator", "It looks like a simple candle-snuffer, but it ends up guiding him back to his friends when he hears Hermione's voice."],
+        ["The Tales of Beedle the Bard", "That book is Hermione's."],
+        ["The snitch from his first match", "That is Harry's, with the inscription about opening at the close."]
+      ]
+    },
+    {
+      "era": "The wedding",
+      "q": "How is Bill and Fleur's wedding interrupted?",
+      "a": 3,
+      "why": "The wedding is interrupted by Kingsley's Patronus, a silver lynx that comes through the marquee and announces that the Minister is dead, that the Ministry has fallen and that they are on their way. The warning arrives that way because it is the Order's method for messages that cannot be intercepted. The Dark Mark appears at other moments in the series, but not that night.",
+      "opts": [
+        ["With a dementor attack", "There are no dementors at the wedding. What arrives is a warning, and then the Death Eaters."],
+        ["With a Howler", "There is no post at the wedding. The warning comes by a means that cannot be intercepted."],
+        ["With the Dark Mark in the sky", "The Mark does not appear that night: the warning arrives before the Death Eaters."],
+        ["With Kingsley's Patronus announcing the Ministry has fallen", "A silver lynx comes through the marquee and says the Minister is dead and they are coming."]
+      ]
+    },
+    {
+      "era": "The locket",
+      "q": "Where do they find Slytherin's locket?",
+      "a": 2,
+      "why": "They find it around Umbridge's neck, at the Ministry, where she was wearing it as proof of an invented pure-blood lineage; they tear it off her disguised with Polyjuice. Grimmauld Place is the half-answer because the locket was indeed there, but Mundungus had already stolen and sold it. The cave held the fake one, and Gringotts holds the cup.",
+      "opts": [
+        ["At Gringotts", "That is where Hufflepuff's cup is."],
+        ["At Grimmauld Place", "It was there, but Mundungus had already stolen it."],
+        ["Around Umbridge's neck, at the Ministry", "She wore it as proof of an invented pure-blood lineage. They tear it off her disguised with Polyjuice."],
+        ["In the cave", "The one in the cave was Regulus's fake."]
+      ]
+    },
+    {
+      "era": "The initials",
+      "q": "Who was R.A.B., the author of the note in the fake locket?",
+      "a": 1,
+      "why": "R.A.B. is Regulus Arcturus Black, Sirius's younger brother: he was a Death Eater, turned on discovering how Voldemort treated Kreacher, stole the Horcrux with his help and died in the cave. The revelation reorders everything the reader believed about the Black family. The other initials belong to nobody connected to the Horcruxes.",
+      "opts": [
+        ["Rita A. Skeeter", "Rita Skeeter has nothing to do with the Horcruxes, and the initials do not fit either."],
+        ["Regulus Arcturus Black", "Sirius's younger brother. A Death Eater who turned, stole the Horcrux with Kreacher's help and died in the cave."],
+        ["Rubeus Hagrid", "Neither the initials nor the character fit."],
+        ["Remus A. Black", "That name does not exist: it mixes Lupin's first name with Sirius's surname."]
+      ]
+    },
+    {
+      "era": "The Forest of Dean",
+      "q": "Whose was the silver doe that leads them to the sword?",
+      "a": 0,
+      "why": "The doe was Snape's Patronus, the same shape as Lily's, and that detail is the definitive clue Harry only understands on seeing his memories. The option that it was Lily from beyond is the most seductive and the one the book wants you to consider, but the dead do not cast Patronuses. Dumbledore's is a phoenix.",
+      "opts": [
+        ["Snape's", "His Patronus had the same shape as Lily's. It is the definitive clue Harry only grasps on seeing his memories."],
+        ["Dumbledore's", "Dumbledore's Patronus is a phoenix, and by then he is dead."],
+        ["Lily's, from beyond", "The dead do not cast Patronuses."],
+        ["Tonks's", "Hers changed shape because of Lupin, and it is not a doe."]
+      ]
+    },
+    {
+      "era": "The Forest of Dean",
+      "q": "Who destroys the locket, and with what?",
+      "a": 3,
+      "why": "Ron destroys it with the sword of Gryffindor, right after coming back, because Harry insists that he be the one to do it. The Horcrux shows him his worst fears first, and that scene closes off his abandonment. The basilisk fang is the trap: it worked on the diary five years earlier and will work again on the cup, but not on the locket.",
+      "opts": [
+        ["Harry, with a basilisk fang", "That is how he destroyed the diary, five years earlier."],
+        ["Hermione, with Fiendfyre", "Fiendfyre finishes off a different Horcrux, and she is not the one who casts it."],
+        ["Ron, with his wand", "It needs something far more powerful than a spell."],
+        ["Ron, with the sword of Gryffindor", "Harry insists he does it, right after he comes back. The Horcrux shows him his worst fears before it breaks."]
+      ]
+    },
+    {
+      "era": "The Hallows",
+      "q": "What are the three Deathly Hallows?",
+      "a": 2,
+      "why": "The three Hallows are the Elder Wand, the Resurrection Stone and the Cloak of Invisibility, presented in the tale of the three brothers as gifts from Death to whoever gathers them. The option mixing the wand with the ring and the locket is the hardest to rule out because it mixes the book's two hunts, and that crossover is exactly the dilemma Harry has to resolve: Hallows or Horcruxes.",
+      "opts": [
+        ["The sword, the cup and the diadem", "Those are Horcruxes or house heirlooms."],
+        ["The Pensieve, the Time-Turner and the mirror", "Real magical objects from the series, but none comes from the tale of the three brothers."],
+        ["The Elder Wand, the Resurrection Stone and the Cloak of Invisibility", "The tale of the three brothers presents them as gifts from Death. Whoever gathers all three would be its master."],
+        ["The wand, the ring and the locket", "It mixes the two hunts, which is exactly the dilemma of the book."]
+      ]
+    },
+    {
+      "era": "Godric's Hollow",
+      "q": "Who does Bathilda Bagshot really turn out to be?",
+      "a": 1,
+      "why": "Bathilda Bagshot was already dead and what was moving was Nagini, hidden inside the corpse, waiting for days for Harry to turn up in Godric's Hollow. Harry's wand is broken in that fight, a consequence that drags through the whole second half of the book. It is not an Inferius nor a human disguise: it is a snake using a body.",
+      "opts": [
+        ["A Death Eater in disguise", "There is no human disguise: what was moving inside that house was not a person."],
+        ["Nagini, inside the corpse", "The snake had been waiting there for days. Harry's wand is broken in that fight."],
+        ["An Inferius", "Not a corpse reanimated by magic: a corpse occupied by something alive."],
+        ["Rita Skeeter on Polyjuice", "Rita interviewed her, but she did not impersonate her."]
+      ]
+    },
+    {
+      "era": "Malfoy Manor",
+      "q": "How do they escape the Malfoys?",
+      "a": 0,
+      "why": "Dobby rescues them, Disapparating with them to Bill's house, and dies in the escape from the knife Bellatrix throws; Harry buries him by hand, without magic. Draco is the tempting option because he hesitates when asked to identify them, and that hesitation helps, but he does not free them. Nobody in the Order knew where they were.",
+      "opts": [
+        ["Dobby rescues them and dies in the escape", "He Disapparates with them to Bill's house. Bellatrix throws a knife. Harry buries him by hand, without magic."],
+        ["Draco frees them", "He hesitates over identifying them, but he does not free them."],
+        ["The Order arrives", "Nobody in the Order knew where they were: the rescue comes from someone who did not need to be told."],
+        ["Kreacher gets them out", "Kreacher fights later, at Hogwarts."]
+      ]
+    },
+    {
+      "era": "Gringotts",
+      "q": "How do they get out of the bank after stealing the cup?",
+      "a": 3,
+      "why": "They get out riding the blind dragon that guarded the vaults: they free it, it crashes through the roof of the hall and they drop into a lake hours later. The other routes are ruled out by the bank's protections, which is what the question rewards knowing: inside Gringotts you cannot Disapparate and Portkeys do not work.",
+      "opts": [
+        ["With a Portkey", "Gringotts blocks them."],
+        ["By Disapparating", "It is impossible inside the bank."],
+        ["Through a passage", "There is no passage: the vaults are hundreds of metres underground with no other way out."],
+        ["Riding the blind dragon that guarded the vaults", "They free it and it crashes through the roof of the hall. They let go over a lake, hours later."]
+      ]
+    },
+    {
+      "era": "Hogwarts",
+      "q": "Which Horcrux was hidden in the Room of Requirement?",
+      "a": 2,
+      "why": "The Horcrux in the Room of Requirement was Ravenclaw's diadem, lost for centuries among mountains of junk, and it is destroyed by the Fiendfyre Crabbe lets loose and cannot control. The other three options are real Horcruxes, and there lies the difficulty: you have to remember the state of each one at that moment, because the ring and the locket were already destroyed and the cup was still in Gringotts.",
+      "opts": [
+        ["The locket", "It was already destroyed by then."],
+        ["The cup", "It was in Gringotts, in the Lestrange vault."],
+        ["Ravenclaw's diadem", "Lost for centuries among mountains of junk. Destroyed by the Fiendfyre Crabbe lets loose and cannot control."],
+        ["The ring", "Dumbledore destroyed it a year earlier."]
+      ]
+    },
+    {
+      "era": "The battle",
+      "q": "Who kills Bellatrix Lestrange?",
+      "a": 1,
+      "why": "Molly Weasley kills her, shoving her way through screaming when she sees a curse pass close to Ginny. Neville appears as an option because he had every personal motive, with his parents tortured by Bellatrix, but his great moment that night is another. Ginny is the reason for the duel, not the one who fights it.",
+      "opts": [
+        ["Ginny", "Bellatrix attacks her, and that is why what happens happens."],
+        ["Molly Weasley", "She shoves through screaming when she sees the curse that nearly hit her daughter. The most talked-about duel in the book."],
+        ["Neville", "He had every motive, but his part is another."],
+        ["Harry", "Harry does not face Bellatrix at the end: his duel that night is with Voldemort."]
+      ]
+    },
+    {
+      "era": "The battle",
+      "q": "Who kills Nagini, and with what?",
+      "a": 0,
+      "why": "Neville kills her with the sword of Gryffindor, which he pulls from the burning Sorting Hat Voldemort had just put on his head to humiliate him. The echo of the second book is deliberate: the sword comes out of the hat again for a true Gryffindor. The basilisk fangs served for the cup, and Harry has his duel with Voldemort to attend to.",
+      "opts": [
+        ["Neville, with the sword of Gryffindor", "He pulls the sword from the burning hat Voldemort had just put on his head."],
+        ["Ron, with a fang", "The fangs served for the cup."],
+        ["Hermione, with Fiendfyre", "Hermione does not cast Fiendfyre; the one loose in the castle is Crabbe's, out of control."],
+        ["Harry, with the Elder Wand", "His final duel is against Voldemort, not the snake."]
+      ]
+    },
+    {
+      "era": "Snape",
+      "q": "How does Snape die and what does he give Harry?",
+      "a": 2,
+      "why": "Nagini bites him in the Shrieking Shack on Voldemort's orders, and Snape gives him his memories, asking Harry to look at him while he bleeds out. Those memories, seen in the Pensieve, rewrite the whole book and explain the doe, the vow and the tower. The confusion with the Avada Kedavra is understandable, but Voldemort needed him dead for another reason: he believed it would win him the wand.",
+      "opts": [
+        ["Voldemort kills him with an Avada Kedavra, and he gives him a letter", "Neither the spell nor the object is right."],
+        ["He falls from the tower and leaves him his wand", "There is no fall, and his wand does not change hands: what he gives is immaterial."],
+        ["Nagini bites him in the Shrieking Shack, and he gives him his memories", "He asks Harry to look at him while he bleeds out. The memories, in the Pensieve, rewrite the whole book."],
+        ["He takes his own life and leaves a diary", "He neither takes his own life nor leaves anything written: what he passes on he passes on in person, at the last moment."]
+      ]
+    },
+    {
+      "era": "The Forbidden Forest",
+      "q": "What does Harry use so his dead can walk with him before he gives himself up?",
+      "a": 3,
+      "why": "He uses the Resurrection Stone, hidden in the snitch Dumbledore left him, and the snitch only opens once he accepts that he is going to die. His parents, Sirius and Lupin appear and walk with him to the clearing. The two-way mirror is broken and only gives back a blue eye, which is a good distractor because it too shows someone who is not there.",
+      "opts": [
+        ["The two-way mirror", "It is broken, and all it gives back is a blue eye."],
+        ["The Pensieve", "That stayed in the headmaster's office."],
+        ["A Patronus", "A Patronus drives off dementors, it summons nobody."],
+        ["The Resurrection Stone, hidden in the snitch", "The snitch opens when he accepts he is going to die. His parents, Sirius and Lupin appear and walk with him to the clearing."]
+      ]
+    },
+    {
+      "era": "The wand",
+      "q": "Why did the Elder Wand obey Harry and not Voldemort?",
+      "a": 1,
+      "why": "The wand obeyed him because loyalty is won by disarming: Draco disarmed Dumbledore on the tower, without knowing what that meant, and later Harry disarmed Draco at Malfoy Manor. Hence the irony of the ending: Voldemort killed Snape convinced it would win him the wand, and Snape never had it. The Peverell line explains the cloak, not the wand.",
+      "opts": [
+        ["Because Dumbledore left it to him", "Wands are not inherited by will."],
+        ["Because Draco disarmed Dumbledore, and Harry then disarmed Draco", "The loyalty passed to Draco without his knowing, and from there to Harry at Malfoy Manor. Voldemort killed Snape for nothing."],
+        ["Because it had the same phoenix feather", "That is the story of his own wand."],
+        ["Because he was Ignotus Peverell's heir", "That explains the cloak, not the wand."]
+      ]
+    },
+    {
+      "era": "The final duel",
+      "q": "Which spell does Harry end the duel with?",
+      "a": 0,
+      "why": "He ends it with an Expelliarmus, his spell all along, and Voldemort's Avada Kedavra rebounds off the wand that was never loyal to him and kills him instead. The consistency is the point: Harry never casts a killing curse in the whole series, and disarming is what has defined him since the duelling club in the second book.",
+      "opts": [
+        ["With an Expelliarmus", "His spell all along. Voldemort's Avada Kedavra rebounds off the wand that was never his and kills him."],
+        ["With an Avada Kedavra", "He never casts it at anyone."],
+        ["With a Sectumsempra", "That is a spell of Snape's that Harry learned to fear."],
+        ["With Fiendfyre", "He cannot cast Fiendfyre, and that spell destroys Horcruxes, not people."]
+      ]
+    },
+    {
+      "era": "Book versus film",
+      "q": "What does Harry do with the Elder Wand at the end of the book?",
+      "a": 2,
+      "why": "In the book he repairs his own wand with the Elder Wand and returns the latter to Dumbledore's tomb, reasoning that if he dies a natural death the wand's power breaks with him. Snapping it and throwing it away is the film's ending, and that difference is exactly what the question is after: the cinema gesture is showier, but the book's is a decision about power, not a discard.",
+      "opts": [
+        ["He snaps it in two and throws it away", "That is the film's ending, and it changes the meaning quite a bit."],
+        ["He keeps it", "He turns it down precisely because of what it represents."],
+        ["He repairs his own wand and returns it to Dumbledore's tomb", "If he dies a natural death, the wand's power breaks with him. The last important decision he makes."],
+        ["He gives it to McGonagall", "He hands it to nobody: he leaves it where it was before Draco changed everything without knowing."]
+      ]
+    }
+  ]
+}

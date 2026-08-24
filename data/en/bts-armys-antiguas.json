@@ -1,0 +1,516 @@
+{
+  "slug": "bts-armys-antiguas",
+  "name": "ARMY Entrance Exam",
+  "title": "ARMY Entrance Exam",
+  "intro": "20 questions from the school era onwards. One shot per question.",
+  "perfectNote": "Twenty out of twenty. Nothing to review.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "New intake",
+      "note": "There are seven years of archive waiting for you. Start with Rookie King."
+    },
+    {
+      "min": 7,
+      "label": "Class of Wings",
+      "note": "You got on board when they were already flying. The bottom of the iceberg is missing."
+    },
+    {
+      "min": 11,
+      "label": "Class of Hwayangyeonhwa",
+      "note": "You arrived with “I Need U”, like half of Korea. Solid base, gaps in the pre-debut years."
+    },
+    {
+      "min": 15,
+      "label": "Class of Skool Luv Affair",
+      "note": "You came in during the school era and stayed. Only the fine detail gets away from you."
+    },
+    {
+      "min": 18,
+      "label": "You were there on 13 June",
+      "note": "This is not fandom any more, it is living memory. Nothing left to teach you."
+    }
+  ],
+  "questions": [
+    {
+      "era": "13 June 2013",
+      "q": "On which music show did BTS make their debut stage?",
+      "a": 0,
+      "why": "The debut stage was on Mnet's M Countdown, on 13 June 2013, with “No More Dream”. The other three options are shows they did perform on during that same promotion cycle, and there lies the difficulty: Music Bank, Inkigayo and Show Champion came in the following days, so the question is not solved by remembering where they appeared but which came first.",
+      "opts": [
+        [
+          "M Countdown",
+          "They debuted on 13 June 2013 on Mnet's M Countdown with “No More Dream”."
+        ],
+        [
+          "Music Bank",
+          "They performed there in the days that followed, but the debut stage had already happened."
+        ],
+        [
+          "Inkigayo",
+          "The SBS one came later within the same promotion cycle."
+        ],
+        [
+          "Show Champion",
+          "That came later too; it was not the first performance."
+        ]
+      ]
+    },
+    {
+      "era": "Early discography",
+      "q": "What was BTS's first release?",
+      "a": 1,
+      "why": "The first release was 2 Cool 4 Skool, a single album published on 12 June 2013, one day before the televised debut. All the other options are real releases but later ones, in order: O!RUL8,2? in September 2013, Skool Luv Affair in February 2014 and Dark & Wild in August 2014. The first three make up the school trilogy.",
+      "opts": [
+        [
+          "O!RUL8,2?",
+          "That is the first mini album, from September 2013. It came second."
+        ],
+        [
+          "2 Cool 4 Skool",
+          "A single album released on 12 June 2013, one day before the television debut."
+        ],
+        [
+          "Skool Luv Affair",
+          "The second mini album, February 2014. It closes the school trilogy."
+        ],
+        [
+          "Dark & Wild",
+          "The first full studio album, August 2014."
+        ]
+      ]
+    },
+    {
+      "era": "9 July 2013",
+      "q": "What does the acronym ARMY stand for?",
+      "a": 2,
+      "why": "The official acronym is Adorable Representative M.C. for Youth, and the idea behind it is that an army and its armour go together: if they are bulletproof, the fandom is the armour. The other versions are reconstructions that circulated over the years and sound more elegant, which is why they are the ones most often chosen; none is official.",
+      "opts": [
+        [
+          "All Right, My Youth",
+          "It sounds good, but it is not the official acronym."
+        ],
+        [
+          "Always Ready, My Youth",
+          "Invented by the fandom over the years, not the original."
+        ],
+        [
+          "Adorable Representative M.C. for Youth",
+          "That is the official one. The idea is that army and armour go together: BTS and ARMY."
+        ],
+        [
+          "Adorable Real Music Youth",
+          "It matches no official version."
+        ]
+      ]
+    },
+    {
+      "era": "Fandom",
+      "q": "When was the fandom name officially announced?",
+      "a": 1,
+      "why": "The fandom name was announced on 9 July 2013, less than a month after the debut, which is why that date is celebrated as ARMY Day. The other two dates are real June 2013 milestones and there lies the trap: the 12th is the first release and the 13th the M Countdown debut, both celebrated separately.",
+      "opts": [
+        [
+          "12 June 2013",
+          "That is the date of 2 Cool 4 Skool, not of the fandom."
+        ],
+        [
+          "9 July 2013",
+          "Less than a month after the debut. That is why 9 July is celebrated as ARMY Day."
+        ],
+        [
+          "13 June 2013",
+          "That is the M Countdown debut, celebrated separately."
+        ],
+        [
+          "17 August 2013",
+          "It matches no fandom milestone."
+        ]
+      ]
+    },
+    {
+      "era": "5 May 2015",
+      "q": "With which song, and on which show, did they win their first trophy?",
+      "a": 2,
+      "why": "The first win came on 5 May 2015 with “I Need U” on The Show, on SBS MTV, and it stayed in the fandom's memory because Jin and Jungkook cried on stage. The other songs are real singles from the previous era, which makes them believable: “Boy In Luv” did well in 2014 without reaching a trophy, “Danger” was the weakest performer, and “Dope” came later.",
+      "opts": [
+        [
+          "“Boy In Luv” on Music Bank",
+          "It was a 2014 hit, but it did not give them their first trophy."
+        ],
+        [
+          "“Danger” on Inkigayo",
+          "It never won; in fact it was the weakest performing single of that era."
+        ],
+        [
+          "“I Need U” on The Show",
+          "The first win of their career, on SBS MTV's The Show. Jin and Jungkook cried on stage."
+        ],
+        [
+          "“Dope” on Show Champion",
+          "“Dope” had an extremely long life on YouTube, but it came later."
+        ]
+      ]
+    },
+    {
+      "era": "Names",
+      "q": "Where does Suga's stage name come from?",
+      "a": 3,
+      "why": "Suga comes from Shooting Guard, the position he played in basketball: he took the initials SU and GA. The explanation that it comes from how sweet he is, is the one that circulates most, mostly because it sounds like sugar, and that is why it is the trap answer. Daegu does appear in one of his names, but the other one: Agust D.",
+      "opts": [
+        [
+          "From how sweet his personality is",
+          "That is the explanation that circulates, but it is not the real origin."
+        ],
+        [
+          "From the name of his neighbourhood in Daegu",
+          "He used that for Agust D, not for Suga."
+        ],
+        [
+          "From an anime character",
+          "It comes from no anime. The origin is on a basketball court."
+        ],
+        [
+          "From “Shooting Guard”, his basketball position",
+          "He played shooting guard and took the initials SU-GA."
+        ]
+      ]
+    },
+    {
+      "era": "Pre-debut",
+      "q": "Which street dance crew did J-Hope belong to in Gwangju?",
+      "a": 0,
+      "why": "He danced in Neuron, a street dance crew from Gwangju, where he did popping and won regional competitions before joining Big Hit. The other three are real and very well known Korean crews, which is exactly what makes them hard to rule out: Jinjo Crew and Morning of Owl are b-boying teams, and Prepix a choreography team that has worked with several groups.",
+      "opts": [
+        [
+          "Neuron",
+          "He danced popping there before joining Big Hit, and won regional competitions."
+        ],
+        [
+          "Jinjo Crew",
+          "A real and very well known b-boy crew, but with no connection to him."
+        ],
+        [
+          "Prepix",
+          "A choreography team that worked with several groups, not his crew."
+        ],
+        [
+          "Morning of Owl",
+          "Another famous Korean b-boying crew, also not his."
+        ]
+      ]
+    },
+    {
+      "era": "The line-up",
+      "q": "Who was the last member to join the final line-up before the debut?",
+      "a": 1,
+      "why": "The last to join the line-up was Jimin, who came in during 2012 from Busan on a dance teacher's recommendation. V is the classic trap answer because he was the last to be revealed to the public, but he had been training at the company for some time. Jungkook had signed in 2011 and J-Hope was one of the earliest trainees.",
+      "opts": [
+        [
+          "V",
+          "Classic trap: V was the last to be revealed to the public, but he had been training for a while."
+        ],
+        [
+          "Jimin",
+          "He joined in 2012, the last one in. He came from Busan and was recommended by a dance teacher."
+        ],
+        [
+          "Jungkook",
+          "He signed in 2011, considerably earlier."
+        ],
+        [
+          "J-Hope",
+          "He was one of the first to come in as a trainee."
+        ]
+      ]
+    },
+    {
+      "era": "August 2014",
+      "q": "What was their first full Korean studio album?",
+      "a": 2,
+      "why": "The first full studio album was Dark & Wild, from August 2014, with “Danger” and “War of Hormone”. The question is solved by telling formats apart, which is where people usually slip: Skool Luv Affair and The Most Beautiful Moment in Life Pt.1 are mini albums, and Wings is the second studio album, from 2016.",
+      "opts": [
+        [
+          "The Most Beautiful Moment in Life, Pt.1",
+          "That is a mini album from 2015."
+        ],
+        [
+          "Skool Luv Affair",
+          "Also a mini album, from February 2014."
+        ],
+        [
+          "Dark & Wild",
+          "August 2014, with “Danger” and “War of Hormone”. The first full-length."
+        ],
+        [
+          "Wings",
+          "That is the second studio album, from 2016."
+        ]
+      ]
+    },
+    {
+      "era": "Wings, 2016",
+      "q": "Which novel inspired the concept of the album Wings?",
+      "a": 1,
+      "why": "The concept of Wings comes from Demian, by Hermann Hesse: the quote about the bird breaking out of the egg opens the album's short films, and Big Hit even gave away copies of the book. Siddhartha is the hardest option to rule out because it is by the same author and shares the coming-of-age air, but it is not the one behind the concept.",
+      "opts": [
+        [
+          "Siddhartha",
+          "By the same author, Hermann Hesse, but not the one behind the concept."
+        ],
+        [
+          "Demian",
+          "The quote about the egg and the bird opens the Wings short films. Big Hit even gave away copies."
+        ],
+        [
+          "The Catcher in the Rye",
+          "No connection to the album, even though it is also a novel about an adolescent finding himself."
+        ],
+        [
+          "The Little Prince",
+          "It appears in fan references, but it is not the basis of Wings."
+        ]
+      ]
+    },
+    {
+      "era": "Mixtapes",
+      "q": "Which was the first mixtape by a BTS member?",
+      "a": 0,
+      "why": "The first mixtape was RM, released free in March 2015. The full order is what is being measured: Agust D arrived in August 2016, Hope World in March 2018, and mono that same year as RM's second solo work, which he himself preferred to call a playlist rather than a mixtape.",
+      "opts": [
+        [
+          "RM, by RM (2015)",
+          "Released free in March 2015. The group's first."
+        ],
+        [
+          "Agust D, by Suga (2016)",
+          "It came out in August 2016, more than a year later."
+        ],
+        [
+          "Hope World, by J-Hope (2018)",
+          "That only arrived in March 2018."
+        ],
+        [
+          "mono, by RM (2018)",
+          "That is his second solo work, and he called it a “playlist” himself."
+        ]
+      ]
+    },
+    {
+      "era": "Alter ego",
+      "q": "What does “Agust D” mean?",
+      "a": 3,
+      "why": "Agust D read backwards gives DT Suga, where DT stands for Daegu Town, his city. The readings that link it to August or to August Dream are popular interpretations that fit the sound of the name, which is why they are the most frequent answers, but the game is reversal, not translation.",
+      "opts": [
+        [
+          "It is “August” with a D for Daegu",
+          "The month has nothing to do with it."
+        ],
+        [
+          "It comes from “August Dream”",
+          "A popular interpretation, but a false one."
+        ],
+        [
+          "It is his grandfather's name",
+          "No, there is no family reference."
+        ],
+        [
+          "It is “DT Suga” backwards, with DT for Daegu Town",
+          "Read from back to front and his city appears."
+        ]
+      ]
+    },
+    {
+      "era": "Awards",
+      "q": "What was BTS's first daesang?",
+      "a": 1,
+      "why": "The first daesang was Album of the Year at the MMA 2016 for Wings, on 19 November 2016. The confusion with that same year's MAMA is the most reasonable of all, because they also won Artist of the Year there, but that was on 2 December, two weeks later. The Best New Artist award in 2013 was important but it is a rookie category, not a daesang.",
+      "opts": [
+        [
+          "Artist of the Year at MAMA 2016",
+          "They won it, but on 2 December: two weeks later."
+        ],
+        [
+          "Album of the Year at MMA 2016, for Wings",
+          "19 November 2016. The very first, and the speech stayed in the fandom's memory."
+        ],
+        [
+          "Best New Artist at MAMA 2013",
+          "It was an important award, but a rookie category, not a daesang."
+        ],
+        [
+          "Song of the Year at MMA 2017",
+          "That came later, with “Spring Day”."
+        ]
+      ]
+    },
+    {
+      "era": "July 2017",
+      "q": "What second meaning did the letters BTS take on alongside the new logo?",
+      "a": 2,
+      "why": "With the new visual identity of July 2017, the letters took on the second meaning Beyond The Scene: young people going beyond the reality in front of them. Bring The Soul is the hard option because it exists as the title of one of their films, so the name is real but belongs to something else.",
+      "opts": [
+        [
+          "Bring The Soul",
+          "That is the title of one of the group's films, not of the acronym."
+        ],
+        [
+          "Bulletproof To Success",
+          "It does not exist as an official reading, though it circulates among fans because it sounds good."
+        ],
+        [
+          "Beyond The Scene",
+          "Presented in July 2017 with the new visual identity: young people going beyond the reality they see."
+        ],
+        [
+          "Boys To Stars",
+          "A fan invention."
+        ]
+      ]
+    },
+    {
+      "era": "Origin",
+      "q": "What does 방탄소년단 (Bangtan Sonyeondan) mean?",
+      "a": 0,
+      "why": "방탄소년단 means Bulletproof Boy Scouts, and the original idea was to block the prejudice and pressure aimed at teenagers, working like a bulletproof vest. Youth in bloom is the hardest option to rule out because it comes close to hwayangyeonhwa, which is another of the band's concepts and from another era.",
+      "opts": [
+        [
+          "Bulletproof Boy Scouts",
+          "The original idea was to block prejudice against teenagers, like a bulletproof vest."
+        ],
+        [
+          "The seven who resist",
+          "No connection to the name. The seven refers to the members, not to anything in the Korean."
+        ],
+        [
+          "Youth in bloom",
+          "That comes closer to hwayangyeonhwa, which is something else."
+        ],
+        [
+          "Guardians of youth",
+          "It sounds similar, but it is not the translation."
+        ]
+      ]
+    },
+    {
+      "era": "Pre-debut",
+      "q": "How did Jin end up at Big Hit?",
+      "a": 3,
+      "why": "Jin was street-cast: a company employee approached him near his university, where he was studying acting. The other options describe real routes taken by other members, which is why they work so well as distractors: Jungkook auditioned on Superstar K and Suga got in after finishing second in the company's Hit It competition in 2010.",
+      "opts": [
+        [
+          "He auditioned on Superstar K",
+          "That was Jungkook, in the season filmed in Daegu."
+        ],
+        [
+          "He won a company rap competition",
+          "Suga got in that way, finishing second in the 2010 Hit It contest."
+        ],
+        [
+          "RM recommended him",
+          "There was no recommendation: RM got in before him and by another route, from the underground rap scene."
+        ],
+        [
+          "He was street-cast",
+          "A company employee approached him near his university, where he was studying acting."
+        ]
+      ]
+    },
+    {
+      "era": "Love Yourself: Her",
+      "q": "What is the album's hidden track?",
+      "a": 2,
+      "why": "The hidden track is “Sea”, at the end of the record, and it talks about the desert and the sea as the two faces of the years when they had nothing. The other options are all on the visible tracklist, which is exactly what rules them out, and “Magic Shop” also belongs to Love Yourself: Tear.",
+      "opts": [
+        [
+          "“Outro: Her”",
+          "It is on the normal tracklist, in plain sight."
+        ],
+        [
+          "“Skit: Billboard Music Awards Speech”",
+          "That is on the official list too."
+        ],
+        [
+          "“Sea” (바다)",
+          "A hidden track at the end of the record. It talks about the desert and the sea: the years with nothing."
+        ],
+        [
+          "“Magic Shop”",
+          "It belongs to Love Yourself: Tear and was never hidden."
+        ]
+      ]
+    },
+    {
+      "era": "2013",
+      "q": "What was BTS's first own variety show?",
+      "a": 1,
+      "why": "The first show of their own was Rookie King: Channel Bangtan, broadcast in September 2013, only a few months after the debut. The rest are also their shows but later ones, and the question turns on the order: American Hustle Life is from 2014, Run BTS! began in August 2015 and Bon Voyage travelled for the first time in 2016.",
+      "opts": [
+        [
+          "American Hustle Life",
+          "That is from 2014, filmed in Los Angeles."
+        ],
+        [
+          "Rookie King: Channel Bangtan",
+          "Broadcast in September 2013, only months after the debut."
+        ],
+        [
+          "Run BTS!",
+          "It began in August 2015."
+        ],
+        [
+          "Bon Voyage",
+          "The first trip, to Scandinavia, was in 2016."
+        ]
+      ]
+    },
+    {
+      "era": "Festa 2018",
+      "q": "Who performs “Ddaeng”, released on 13 June 2018?",
+      "a": 0,
+      "why": "“Ddaeng” is performed by RM, Suga and J-Hope, the rap line, and they released it free for the 2018 anniversary until it became a fandom cult song. Suga appears as an option because he contributes the most quoted verse on the track, which makes it easy to remember as his, but it is a song by all three.",
+      "opts": [
+        [
+          "RM, Suga and J-Hope",
+          "The rap line released it free for the anniversary, and it became a fandom cult song."
+        ],
+        [
+          "Suga alone",
+          "He contributes the most quoted verse, but it is not a solo track of his."
+        ],
+        [
+          "The vocal line",
+          "They released other Festa songs, not this one."
+        ],
+        [
+          "All seven members",
+          "Only the three rappers take part here."
+        ]
+      ]
+    },
+    {
+      "era": "2015–2016",
+      "q": "What does 화양연화 (hwayangyeonhwa) mean?",
+      "a": 2,
+      "why": "화양연화 means the most beautiful moment in life, and that whole era turns on the double idea: the beauty and the fragility of youth at the same time. The other options are real titles and concepts of the band but from other stages, which forces you to place each expression in its period: the school trilogy comes earlier and Map of the Soul arrives in 2019 and 2020.",
+      "opts": [
+        [
+          "Blood, sweat and tears",
+          "That is the title of a single from Wings, not the expression."
+        ],
+        [
+          "Map of the soul",
+          "That belongs to the 2019 and 2020 albums."
+        ],
+        [
+          "The most beautiful moment in life",
+          "The HYYH era turns on that idea: the beauty and the fragility of youth at once."
+        ],
+        [
+          "The school days",
+          "That was the earlier trilogy, from 2013 and 2014."
+        ]
+      ]
+    }
+  ]
+}

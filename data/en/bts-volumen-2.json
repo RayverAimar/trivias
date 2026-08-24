@@ -1,0 +1,256 @@
+{
+  "slug": "bts-volumen-2",
+  "name": "ARMY Exam vol. 2",
+  "title": "ARMY Exam · Second round",
+  "intro": "Another 20. Credits, lyrics, nicknames and details that only stick if you were watching.",
+  "perfectNote": "Twenty out of twenty. Nothing to review.",
+  "ranks": [
+    { "min": 0, "label": "Homework needed", "note": "Good news: the whole archive is still there for you to find." },
+    { "min": 7, "label": "Repertoire fan", "note": "You know the songs; what happened around them is missing." },
+    { "min": 11, "label": "Attentive listener", "note": "You know the songs inside out, but the awards and dates side is shaky." },
+    { "min": 15, "label": "Credits reader", "note": "You have read the booklets. A couple of dates get away from you, nothing serious." },
+    { "min": 18, "label": "Living archive", "note": "You know things that do not even make the compilations. Archive-account level." }
+  ],
+  "questions": [
+    {
+      "era": "Real names",
+      "q": "What is V's real name?",
+      "a": 2,
+      "why": "V's real name is Kim Taehyung, born on 30 December 1995 in Daegu; the company gave him the stage name shortly before the debut. The other three options are real names of his bandmates, which is what makes the question hard if you only know the stage names: Kim Seokjin is Jin, Min Yoongi is Suga and Jung Hoseok is J-Hope.",
+      "opts": [
+        ["Kim Seokjin", "That is Jin, the oldest in the group."],
+        ["Min Yoongi", "That is Suga."],
+        ["Kim Taehyung", "Born on 30 December 1995 in Daegu. The company gave him the stage name shortly before the debut."],
+        ["Jung Hoseok", "That is J-Hope."]
+      ]
+    },
+    {
+      "era": "Bangtan geography",
+      "q": "Which two members are from Daegu?",
+      "a": 1,
+      "why": "Suga and V are from Daegu, and the city's satoori turns up several times in their songs and interviews. The other combinations mix real cities from the group, which is why they are tricky: Jimin and Jungkook are both from Busan, J-Hope is from Gwangju, and RM from Ilsan, in the Seoul area.",
+      "opts": [
+        ["Jimin and Jungkook", "Both are from Busan, not Daegu."],
+        ["Suga and V", "Both grew up in Daegu, and the satoori appears several times in their songs."],
+        ["Suga and J-Hope", "J-Hope is from Gwangju, at the other end of the country."],
+        ["V and RM", "RM is from Ilsan, in the Seoul area."]
+      ]
+    },
+    {
+      "era": "November 2017",
+      "q": "What did RM change that month?",
+      "a": 0,
+      "why": "In November 2017 he stopped going by Rap Monster and became RM: he wanted to drop the “rap monster” label and keep the initials, which he linked to Real Me. The other options are real facts but from other dates, and there lies the trap: he has been leader since before the debut, his mixtape is from 2015, and he had been writing and producing since the school era.",
+      "opts": [
+        ["He stopped going by Rap Monster and became RM", "He wanted to drop the “rap monster” label and keep the initials, which he linked to “Real Me”."],
+        ["He became the group's leader", "He has been leader since before the debut."],
+        ["He released his first mixtape", "That was in 2015."],
+        ["He started producing for the group", "He had been writing and producing since the school era."]
+      ]
+    },
+    {
+      "era": "Concerts",
+      "q": "What was BTS's first solo concert?",
+      "a": 3,
+      "why": "The first solo concert was Episode II: The Red Bullet, in October 2014. The numbering is the deliberate trap of the question: Episode I: BTS Begins was held in March 2015, that is, afterwards, because the trilogy was numbered by story order and not by the order it happened.",
+      "opts": [
+        ["Episode I: BTS Begins", "A trap: despite the “Episode I”, it was held in March 2015, after the other one."],
+        ["The Wings Tour", "That is from 2017, already filling stadiums in several countries."],
+        ["Love Yourself World Tour", "Much later, from 2018."],
+        ["Episode II: The Red Bullet", "October 2014. The trilogy was numbered in reverse of the order it happened."]
+      ]
+    },
+    {
+      "era": "Wings, 2016",
+      "q": "Which is V's solo on the album Wings?",
+      "a": 1,
+      "why": "V's solo on Wings is “Stigma”, with that low voice and a guilt carried over from the album's short films. The other three are his bandmates' solos on the same record, which forces you to remember the whole run: “Begin” is Jungkook's, “Lie” is Jimin's and “Awake” is Jin's, closing the series.",
+      "opts": [
+        ["“Begin”", "That is Jungkook's, about arriving in Seoul at fifteen and finding brothers."],
+        ["“Stigma”", "His solo, with that low voice and a guilt carried over from the Wings short films."],
+        ["“Lie”", "That one is Jimin's."],
+        ["“Awake”", "That one is Jin's, the one that closes the run of solos."]
+      ]
+    },
+    {
+      "era": "HYYH Pt.2",
+      "q": "What does “Whalien 52” refer to?",
+      "a": 2,
+      "why": "“Whalien 52” refers to the 52-hertz whale, which sings at a frequency no other whale can hear, and that image is the loneliness metaphor holding the record together. The other readings turn the 52 into a calendar or a historical fact, which is the natural mistake when you see a number in a title.",
+      "opts": [
+        ["A fishing boat from Busan", "There is no nautical reference of that kind."],
+        ["52 days of touring", "The 52 is not a count of dates: it is a frequency, and the metaphor comes from there."],
+        ["The 52-hertz whale", "It sings at a frequency no other whale can hear. The loneliness metaphor of the record."],
+        ["The year 1952", "The song has no historical setting."]
+      ]
+    },
+    {
+      "era": "Lyrics with a double bottom",
+      "q": "In “Ma City”, J-Hope sings “062-518”. What does it mean?",
+      "a": 0,
+      "why": "062-518 combines the dialling code of Gwangju, J-Hope's home city, with 18 May, the date of the 1980 Gwangju Uprising. It is a political line hidden inside a party track, and that is what makes it memorable. His birthday does not fit: he was born on 18 February 1994.",
+      "opts": [
+        ["Gwangju's dialling code and 18 May", "His home city and the date of the 1980 Gwangju Uprising. A political line hidden in a party track."],
+        ["His date of birth", "He was born on 18 February 1994."],
+        ["The coordinates of the Big Hit building", "It is not a reference to the company."],
+        ["His old school's number", "It is not a school number. The two figures point to a place and a date in Korean history."]
+      ]
+    },
+    {
+      "era": "Cyphers",
+      "q": "Which album does “Cypher Pt.4” appear on?",
+      "a": 3,
+      "why": "“Cypher Pt.4” closes the saga on Wings, in 2016, with the “I love, I love, I love myself” chorus. The question is solved by placing the whole series, which is where the difficulty lies: part 1 debuted on O!RUL8,2?, part 2 on Skool Luv Affair and part 3 on Dark & Wild.",
+      "opts": [
+        ["Dark & Wild", "That is where “Cypher Pt.3: KILLER” is."],
+        ["Skool Luv Affair", "That is where “Cypher Pt.2: Triptych” goes."],
+        ["O!RUL8,2?", "That is where the series debuted, with “Cypher Pt.1”."],
+        ["Wings", "It closes the saga in 2016, with the “I love, I love, I love myself” chorus."]
+      ]
+    },
+    {
+      "era": "February 2017",
+      "q": "Which album was “Spring Day” released on?",
+      "a": 1,
+      "why": "“Spring Day” came out on You Never Walk Alone, the Wings repackage, in February 2017, alongside “Not Today”. Wings is the almost-correct answer and that is why it is hard: the song belongs to that era but not to the original record, and that distinction between album and repackage is exactly what the question measures.",
+      "opts": [
+        ["Wings", "Close, but no: “Spring Day” arrived on the repackage."],
+        ["You Never Walk Alone", "The Wings repackage. It came out alongside “Not Today”."],
+        ["Love Yourself: Her", "That is from September 2017, later."],
+        ["The Most Beautiful Moment in Life: Young Forever", "That one is from 2016."]
+      ]
+    },
+    {
+      "era": "Japan",
+      "q": "What was their first Japanese album?",
+      "a": 2,
+      "why": "The first Japanese album was Wake Up, from December 2014, with Japanese versions of known tracks and originals such as “The Stars”. The others are real Japanese records but later ones: Youth in 2016, Face Yourself in 2018 and Map of the Soul: 7 ~The Journey~ in 2020.",
+      "opts": [
+        ["Youth", "That is the second, from 2016."],
+        ["Face Yourself", "From 2018, considerably later."],
+        ["Wake Up", "December 2014, with Japanese versions and originals such as “The Stars”."],
+        ["Map of the Soul: 7 ~The Journey~", "That one is from 2020."]
+      ]
+    },
+    {
+      "era": "May 2016",
+      "q": "What is the repackage that closed the HYYH era called?",
+      "a": 0,
+      "why": "The HYYH era closed with Young Forever, in May 2016: a double record with “Fire” and “Save Me” as singles and the short film that caps the trilogy. The other options are real names from the group's world but from a different kind of product, which is what makes them tempting: Now 3 is a documentary and Butterfly Dream was an exhibition.",
+      "opts": [
+        ["Young Forever", "A double record with “Fire” and “Save Me” as singles, and the short film that ends the trilogy."],
+        ["Now 3", "That is a documentary, not an album."],
+        ["Butterfly Dream", "The name of an exhibition, not the record."],
+        ["Epilogue", "It appears in the concert subtitle, not as the album title."]
+      ]
+    },
+    {
+      "era": "Behind the songs",
+      "q": "Who was the lead producer on almost every title track of that era?",
+      "a": 3,
+      "why": "The house producer of that era is Pdogg, who is behind “No More Dream”, “I Need U”, “Fire”, “Blood Sweat & Tears” and a good part of the catalogue. The other three names really do appear in the credits, which is what makes it hard: Bang Si-hyuk signs a great deal as composer and lyricist, Supreme Boi works mostly with the rap line, and Slow Rabbit with the ballads.",
+      "opts": [
+        ["Bang Si-hyuk", "He takes part a great deal as composer and lyricist, but he is not the house producer."],
+        ["Supreme Boi", "He worked on several, especially with the rap line, without being the main one."],
+        ["Slow Rabbit", "He signs several of the group's ballads, but he does not lead either."],
+        ["Pdogg", "He is behind “No More Dream”, “I Need U”, “Fire”, “Blood Sweat & Tears” and much of the catalogue."]
+      ]
+    },
+    {
+      "era": "Wings, 2016",
+      "q": "Which song on the album is explicitly dedicated to ARMY?",
+      "a": 2,
+      "why": "The song explicitly dedicated to the fandom on Wings is “2!3!”, whose subtitle asks for more good days than bad, and which ended up being the track sung back in chorus at concerts. The others are also songs for ARMY, and there lies the difficulty: “A Supplementary Story” came on the 2017 repackage, “Magic Shop” in 2018 and “Mikrokosmos” in 2019.",
+      "opts": [
+        ["“A Supplementary Story: You Never Walk Alone”", "Also for the fandom, but it came out on the 2017 repackage."],
+        ["“Magic Shop”", "That is from Love Yourself: Tear, 2018."],
+        ["“2!3!”", "Its subtitle asks for more good days than bad. It became the track sung back in chorus at concerts."],
+        ["“Mikrokosmos”", "That is from Map of the Soul: Persona, 2019."]
+      ]
+    },
+    {
+      "era": "Pre-debut",
+      "q": "Which underground hip hop crew did RM belong to before joining Big Hit?",
+      "a": 1,
+      "why": "Before Big Hit, RM rapped in Daenamhyup under the name Runch Randa, and it was from that underground scene that he was signed. The other options are real and very well known Korean rap labels and groups, which makes them plausible, but he never belonged to any of them.",
+      "opts": [
+        ["Rhythm Power", "A real Korean rap group, with no connection to him."],
+        ["Daenamhyup", "He rapped there under the name Runch Randa. Big Hit signed him from that scene."],
+        ["Illionaire Records", "A well known rap label, but he was never part of it."],
+        ["Amoeba Culture", "Another real label, also not his."]
+      ]
+    },
+    {
+      "era": "May 2018",
+      "q": "Which was the first BTS album to reach number one on the Billboard 200?",
+      "a": 0,
+      "why": "The first to reach number one on the Billboard 200 was Love Yourself: Tear, in May 2018, and it was also the first mostly Korean-language album to top that chart. The other options are real milestones from the same climb, which is why they confuse: Her reached number seven, Wings number twenty-six, and Answer was also number one but only in August of that year.",
+      "opts": [
+        ["Love Yourself: Tear", "The first mostly Korean-language album to top the chart in its history."],
+        ["Love Yourself: Her", "It reached number seven, very high, but not the top."],
+        ["Wings", "It entered at twenty-six, a record for a Korean group at the time."],
+        ["Love Yourself: Answer", "It was also number one, but only in August of that year."]
+      ]
+    },
+    {
+      "era": "Billboard Music Awards",
+      "q": "What was the first award they won there, in 2017?",
+      "a": 2,
+      "why": "The first was Top Social Artist, in 2017, and the detail that stuck is that they broke Justin Bieber's six-year run in that category. The other categories they won or contested later, so the typical mistake is not about the name but about the date.",
+      "opts": [
+        ["Top Duo/Group", "That came years later."],
+        ["Top Song Sales Artist", "They won that category too, but years after the first one."],
+        ["Top Social Artist", "They broke Justin Bieber's six-year run in that category."],
+        ["Top Selling Song", "Not 2017. That year the award that broke the run was the social artist one."]
+      ]
+    },
+    {
+      "era": "Birthdays",
+      "q": "Jimin and V were both born in 1995. Who is older?",
+      "a": 1,
+      "why": "Jimin is older: he was born on 13 October 1995 and V on 30 December of the same year, so there are just over two months between them and the two make up what is called the 95 line. Jungkook is listed as an option to rule out immediately: he is from 1 September 1997 and is the youngest in the group.",
+      "opts": [
+        ["V", "He was born on 30 December, almost closing the year."],
+        ["Jimin", "Born on 13 October, a few months earlier. They are the “95 line”."],
+        ["They were born on the same day", "No, there are more than two months between them."],
+        ["Jungkook is older than both", "Jungkook is from 1 September 1997, the youngest in the group."]
+      ]
+    },
+    {
+      "era": "2017",
+      "q": "Which Seo Taiji and Boys classic did BTS cover for the group's anniversary?",
+      "a": 3,
+      "why": "They covered “Come Back Home” in 2017, for Seo Taiji's twenty-fifth anniversary, and made a video of their own for it. The other three are emblematic songs by the same artist, which is what makes the question hard: “Classroom Idea” is the one that would fit BTS's school era best, and precisely for that reason it is the most effective trap.",
+      "opts": [
+        ["“Nan Arayo”", "That is Seo Taiji's debut, but not the one they remade."],
+        ["“Classroom Idea”", "It would fit BTS's school era, but that was not the one."],
+        ["“Regret of the Times”", "Another emblematic track, also not it."],
+        ["“Come Back Home”", "They remade it in 2017 for Seo Taiji's twenty-fifth anniversary, with a video of their own."]
+      ]
+    },
+    {
+      "era": "September 2018",
+      "q": "Who gave BTS's speech at UN headquarters?",
+      "a": 0,
+      "why": "The UN speech in September 2018 was given by RM, in English, during the launch of Generation Unlimited, and he closed with the idea of saying your name and telling your story. All seven were present, which makes it reasonable to think they took turns, but that happened at the 2020 appearance.",
+      "opts": [
+        ["RM", "He spoke in English at the Generation Unlimited launch and closed with the idea of saying your name and your story."],
+        ["Jin", "He was present, but he did not speak."],
+        ["Suga", "Suga was present, but the speech was given by the group's leader, in English."],
+        ["All seven in turn", "They took turns at the 2020 appearance, not the 2018 one."]
+      ]
+    },
+    {
+      "era": "Autumn 2017",
+      "q": "What was the first BTS song to enter the Billboard Hot 100?",
+      "a": 1,
+      "why": "The first entry on the Hot 100 was “DNA”, which debuted at number 85 in 2017 and opened the door to everything that followed. “Mic Drop” is the most reasonable confusion because its remix charted much higher that same year, but it came afterwards and was not the first. “Fake Love” is from 2018 and “Spring Day”, for all it is one of the most loved songs, never entered that chart.",
+      "opts": [
+        ["“Spring Day”", "One of the group's most loved songs, but it did not enter the Hot 100."],
+        ["“DNA”", "It debuted at number 85 and was the first time the group appeared on that chart."],
+        ["“Mic Drop”", "Its remix charted considerably higher, but that came after “DNA”."],
+        ["“Fake Love”", "That is from May 2018, and by then they had already charted."]
+      ]
+    }
+  ]
+}

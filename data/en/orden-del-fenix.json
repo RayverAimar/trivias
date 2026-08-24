@@ -1,0 +1,256 @@
+{
+  "slug": "orden-del-fenix",
+  "name": "The Order of the Phoenix",
+  "title": "The Order of the Phoenix · Exam",
+  "intro": "20 questions. The longest book in the series, and the one the films cut most.",
+  "perfectNote": "Twenty out of twenty. Not even Umbridge takes a point off you.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "I must not answer at random. I must not answer at random." },
+    { "min": 7, "label": "Dreadful", "note": "This is the book that loses most in adaptation, and it shows." },
+    { "min": 11, "label": "Acceptable", "note": "You have the core: Umbridge, the DA and the ending." },
+    { "min": 15, "label": "Exceeds Expectations", "note": "Good year, with a gap or two in the Department of Mysteries." },
+    { "min": 18, "label": "Outstanding", "note": "Dumbledore's Army level. You read all nine hundred pages." }
+  ],
+  "questions": [
+    {
+      "era": "Little Whinging",
+      "q": "What forces Harry to use magic in front of a muggle over the summer?",
+      "a": 2,
+      "why": "Two dementors attack Harry and Dudley in the alley, and Harry casts a Patronus to save his cousin: that is magic in front of a muggle, and the Ministry uses it as an excuse to try to expel him. The important detail is that the dementors did not come on their own: Umbridge sent them from the Ministry, something only revealed at the end. Inferi are creatures of the next book.",
+      "opts": [
+        ["A Death Eater", "None turns up in the alley."],
+        ["A boggart", "There are no boggarts that summer, and a boggart would not have left Dudley in that state."],
+        ["Two dementors attacking Dudley", "He casts a Patronus to save him, and the Ministry uses it as grounds for expulsion."],
+        ["An Inferius", "Those creatures arrive a book later."]
+      ]
+    },
+    {
+      "era": "Little Whinging",
+      "q": "What does Mrs Figg, the neighbour with the cats, turn out to be?",
+      "a": 0,
+      "why": "Mrs Figg is a squib, someone born to a magical family but without powers, and Dumbledore placed her in the neighbourhood from the start to keep watch over Harry; her testimony is decisive at the hearing. The answer that she was an ordinary muggle is what Harry believed his whole childhood, and there lies the surprise. She does not work for the Ministry: she answers to Dumbledore.",
+      "opts": [
+        ["A squib who was watching Harry", "Born to a magical family but without powers. Dumbledore placed her there from the start, and she testifies at the hearing."],
+        ["A Ministry witch", "She does not work for the Ministry: Dumbledore put her in the neighbourhood, and she answers to him."],
+        ["An Animagus", "She is no Animagus: she has no powers at all, which is exactly what makes her invisible as a watcher."],
+        ["An ordinary muggle", "That is what Harry believed since childhood, and there lies the surprise."]
+      ]
+    },
+    {
+      "era": "Headquarters",
+      "q": "Where is the Order's headquarters?",
+      "a": 1,
+      "why": "Headquarters is 12 Grimmauld Place, the Black family house Sirius inherits and loathes, hidden by the Fidelius Charm. The Burrow is the intuitive answer because that is where the family always gathers, but being well known is exactly what makes it useless as a hiding place. A Ministry basement would be the worst possible spot, with Fudge denying everything upstairs.",
+      "opts": [
+        ["At the Burrow", "That is the Weasleys' house, not headquarters."],
+        ["At 12 Grimmauld Place", "The Black family house Sirius hates and inherits. Hidden by the Fidelius Charm."],
+        ["In Hogsmeade", "There is no headquarters in Hogsmeade. The village appears, but as an occasional meeting place."],
+        ["Under the Ministry", "It would be the worst possible hiding place."]
+      ]
+    },
+    {
+      "era": "Hogwarts",
+      "q": "What detention does Umbridge give Harry?",
+      "a": 3,
+      "why": "The detention is writing with a quill that carves the words into his own skin: “I must not tell lies”, with his blood as ink, and the scar stays on the back of his hand. Copying lines onto parchment is the almost-correct answer and that is why it is there: the shape of the punishment is the same, what changes is the instrument, and that change is the whole meaning of the character.",
+      "opts": [
+        ["Scrubbing cauldrons", "That is Snape's style."],
+        ["Going into the Forbidden Forest", "She does not send him to the forest: Umbridge's detention happens entirely inside her office."],
+        ["Copying lines onto ordinary parchment", "Almost. Copying lines is the form, but the quill she gives him uses no ink."],
+        ["Writing with a quill that carves into his skin", "“I must not tell lies”, written in his own blood. The scar stays on the back of his hand."]
+      ]
+    },
+    {
+      "era": "The resistance",
+      "q": "Who proposes the name “Dumbledore's Army”?",
+      "a": 2,
+      "why": "Ginny proposes the name: she says Dumbledore's Army is exactly what the Ministry fears most, so they may as well use it. Hermione is the one who organises the group and jinxes the list of members, which makes her the expected option, but the christening is not hers. Harry in fact resists a name that grand.",
+      "opts": [
+        ["Hermione", "She organises everything and jinxes the list, but the name is not hers."],
+        ["Harry", "He resists anything with that ring to it."],
+        ["Ginny", "She says it is exactly what the Ministry fears most, so they may as well use it."],
+        ["Neville", "He joins enthusiastically, but he does not name it."]
+      ]
+    },
+    {
+      "era": "The resistance",
+      "q": "How do the DA members hear about meetings?",
+      "a": 1,
+      "why": "They hear through enchanted fake galleons: Hermione puts a Protean Charm on them, so changing the date on hers changes it on all of them. The solution is deliberately discreet because the whole year turns on leaving no trace: owls are being intercepted and the Patronus as messenger is used later, between Order members.",
+      "opts": [
+        ["By owl", "Far too easy to intercept."],
+        ["With enchanted fake galleons", "Hermione puts a Protean Charm on them: change hers and they all change with the date."],
+        ["Through the Marauder's Map", "The map shows where everyone is, it summons nobody, and by then Umbridge has it in her sights."],
+        ["With Patronuses", "That technique is used later, between Order members."]
+      ]
+    },
+    {
+      "era": "The resistance",
+      "q": "Who betrays Dumbledore's Army?",
+      "a": 0,
+      "why": "Marietta Edgecombe betrays them, Cho's friend, and the jinx Hermione had put on the list leaves the word written across her face for months. Cho appears as an option because Harry suspects her and that suspicion destroys what there was between them, but it was not her. Zacharias Smith distrusts them all year without ever betraying anyone.",
+      "opts": [
+        ["Marietta Edgecombe", "Cho's friend. Hermione's jinx leaves the word written across her face for months."],
+        ["Cho Chang", "Harry suspects her and it wrecks what there was between them, but it was not her."],
+        ["Zacharias Smith", "He distrusts them the whole time, without ever betraying them."],
+        ["Nobody: they are found by chance", "There was a betrayal, and it has a name."]
+      ]
+    },
+    {
+      "era": "Creatures",
+      "q": "Who can see the thestrals?",
+      "a": 3,
+      "why": "Only those who have witnessed a death and taken it in can see thestrals. Harry starts seeing them because of Cedric, and Luna has seen them since childhood because of her mother, which explains why some students see horses and others empty carriages. Neither blood nor age nor dark magic has anything to do with it: it is a rule about experience, not power.",
+      "opts": [
+        ["Only dark wizards", "It has nothing to do with dark magic: the condition is having witnessed a death."],
+        ["Those of pure magical blood", "Blood status plays no part."],
+        ["Only adults", "Age does not either."],
+        ["Those who have seen someone die and taken it in", "Harry starts seeing them because of Cedric. Luna has seen them since childhood, because of her mother."]
+      ]
+    },
+    {
+      "era": "The press",
+      "q": "Where is the interview published in which Harry tells what really happened?",
+      "a": 1,
+      "why": "The interview runs in The Quibbler, Luna's father's magazine, and Rita Skeeter writes it for free because Hermione has her blackmailed with her Animagus secret. The Prophet is ruled out for the opposite reason: it spends the year discrediting him, which is why the only possible route is a fringe publication nobody expected anything from.",
+      "opts": [
+        ["In the Daily Prophet", "The Prophet spends the whole year discrediting him."],
+        ["In The Quibbler", "Luna's father's magazine. Rita Skeeter writes it for free, under pressure from Hermione."],
+        ["In Witch Weekly", "It prints gossip about him, not the interview."],
+        ["In a DA pamphlet", "The DA prints nothing: it is a clandestine group, and publishing would give it away."]
+      ]
+    },
+    {
+      "era": "The past",
+      "q": "What does Harry see in Snape's worst memory?",
+      "a": 2,
+      "why": "He sees his father humiliating Snape by the lake: James hangs him upside down in front of everyone, and Snape, defended by Lily, calls her a mudblood. The memory destroys the image Harry had of his father, and it is the moment he understands where Snape's hatred comes from. The option of Snape torturing someone inverts the roles: there he is the one humiliated.",
+      "opts": [
+        ["Snape torturing a classmate", "He is the one humiliated, not the one humiliating."],
+        ["Lily kissing James", "Lily is there, but defending Snape."],
+        ["His father humiliating Snape by the lake", "James hangs him upside down in front of everyone, and Snape calls Lily a mudblood. Harry is left shattered."],
+        ["Voldemort recruiting him", "That is not in that memory."]
+      ]
+    },
+    {
+      "era": "Closing the mind",
+      "q": "What does Snape teach Harry in their private lessons?",
+      "a": 0,
+      "why": "He teaches him Occlumency, the art of closing the mind to intrusion, and the lessons end badly when Harry looks into the Pensieve. Legilimency is its exact opposite and is what Snape practises on him, which makes that option the easiest confusion to fall into. The Patronus he learned with Lupin in third year, and Apparition is taught in sixth.",
+      "opts": [
+        ["Occlumency", "The art of closing the mind to intrusion. The lessons end badly when Harry looks into the Pensieve."],
+        ["Legilimency", "That is the opposite, and it is what Snape practises on him."],
+        ["How to cast a Patronus", "Lupin taught him that in third year."],
+        ["Apparition", "Apparition lessons come in sixth year."]
+      ]
+    },
+    {
+      "era": "The twins",
+      "q": "How do Fred and George leave the school?",
+      "a": 1,
+      "why": "They leave flying on brooms after setting off a portable swamp in a corridor, and go out through the entrance hall in front of the whole school, inviting everyone to visit their new shop in Diagon Alley. Umbridge expelling them is the opposite of what happens, and there lies the humiliation for her: they leave on their own terms, with an audience. The Ford Anglia has been living wild in the forest since second year.",
+      "opts": [
+        ["In the Ford Anglia", "The car has been living in the forest since second year."],
+        ["Flying on brooms after setting off a portable swamp", "They go out through the entrance hall in front of everyone, inviting the school to their new shop in Diagon Alley."],
+        ["Umbridge expels them", "They leave of their own accord, and that is exactly what humiliates her."],
+        ["On the train, without fuss", "Leaving on the train like everyone else is the opposite of the point: they wanted the whole school watching."]
+      ]
+    },
+    {
+      "era": "Hagrid",
+      "q": "What is Hagrid hiding in the Forbidden Forest?",
+      "a": 3,
+      "why": "He is hiding Grawp, his giant half-brother, whom he brought back from the mountains and is trying to teach to speak; he entrusts him to Harry and Hermione before leaving the school. The acromantulas are a good distractor because they also live in that forest and Hagrid raised them, but they are not a new secret. The dragon belongs to the first book.",
+      "opts": [
+        ["A dragon", "Norbert belongs to the first book."],
+        ["An injured centaur", "There is no injured centaur. The forest centaurs are part of Hagrid's problem, not his secret."],
+        ["A young acromantula", "Aragog and his family live there, but that is not what he is hiding."],
+        ["Grawp, his giant half-brother", "He brought him from the mountains and is trying to teach him to speak. He entrusts him to Harry and Hermione before leaving."]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "What song do the Slytherins invent to rattle Ron?",
+      "a": 2,
+      "why": "The song is “Weasley is our King”, which the Slytherins chant to sink Ron in his first year as Keeper. The detail that makes it memorable is the ending: when Gryffindor wins the cup, it is his own house singing it in earnest. The other titles do not exist in the book.",
+      "opts": [
+        ["“Weasley is worthless”", "Not the title, though the insult goes that way: the song uses the word king mockingly."],
+        ["“The keeper of the hoop”", "Also no. Ron is Keeper and the chorus mocks exactly that, but not under that name."],
+        ["“Weasley is our King”", "Chanted from the stands to sink him, and at the end of the year Gryffindor sings it in earnest, when he wins."],
+        ["“Poor old Ronald”", "It does not exist. The song uses the surname, not the first name."]
+      ]
+    },
+    {
+      "era": "Divination",
+      "q": "Who takes the post when Umbridge sacks Trelawney?",
+      "a": 0,
+      "why": "The post goes to the centaur Firenze, hired by Dumbledore, and it costs him exile from his own herd for serving humans; he teaches in a classroom turned into a forest clearing. Umbridge cannot take it because she teaches Defence and her plan is to control, not to teach. The subject is not cancelled and Slughorn arrives a year later, for Potions.",
+      "opts": [
+        ["The centaur Firenze", "Dumbledore hires him, which costs him exile from his herd. He teaches in a classroom turned into a forest clearing."],
+        ["Umbridge herself", "She teaches Defence."],
+        ["Nobody: the subject is cancelled", "It carries on being taught."],
+        ["Slughorn", "He turns up a year later, and for Potions."]
+      ]
+    },
+    {
+      "era": "The prophecy",
+      "q": "What does the key part of the prophecy say about Harry and Voldemort?",
+      "a": 1,
+      "why": "The key part says neither of them can live while the other survives, and that the Dark Lord would mark his equal. What is decisive is that Snape heard only the first half and took it to Voldemort, which is what caused the attack on the Potters. Neville appears as an option because he fitted the description just as well, and that is the disturbing part, but the prophecy names nobody.",
+      "opts": [
+        ["That Harry will die young", "The prophecy speaks of no ages or dates: it speaks of a mutual dependence between the two."],
+        ["That neither of them can live while the other survives", "And that the Dark Lord would mark his equal. Snape heard only the first half and took it to Voldemort."],
+        ["That Neville is the chosen one", "He could have been, and that is the disturbing part, but the prophecy does not name him."],
+        ["That Dumbledore will defeat him", "Dumbledore is not in the prophecy, and that absence is part of what makes it inescapable for Harry."]
+      ]
+    },
+    {
+      "era": "The Department of Mysteries",
+      "q": "How does Sirius die?",
+      "a": 3,
+      "why": "Bellatrix hits him with a spell and Sirius falls backwards, through the veil in the archway. The death is not an Avada Kedavra nor an ordinary fall: the veil works as a border nobody returns from, and that ambiguity is what makes Harry refuse to accept it. Voldemort reaches the Ministry afterwards, and Wormtail is not present.",
+      "opts": [
+        ["With an Avada Kedavra from Voldemort", "Voldemort arrives afterwards."],
+        ["Wormtail kills him", "Wormtail is not in the Department of Mysteries that night."],
+        ["He falls down a staircase", "It is not an ordinary fall: he falls backwards and passes through the veil in the archway."],
+        ["Bellatrix hits him and he falls behind the veil", "The archway works as a border. Nobody comes back from there, however hard Harry tries."]
+      ]
+    },
+    {
+      "era": "The Ministry",
+      "q": "Why does the Ministry finally stop denying Voldemort's return?",
+      "a": 2,
+      "why": "The Ministry changes because Fudge sees Voldemort with his own eyes in the atrium, where he appears for an instant after the duel with Dumbledore and in front of a dozen officials. Harry's testimony had gone a year without being believed, which rules that option out as insufficient, and the Azkaban breakout had already been explained away by blaming Sirius. The Prophet changes its tone afterwards, not before.",
+      "opts": [
+        ["Because of Harry's testimony", "He had spent a year saying it with nobody believing him."],
+        ["Because of an article in the Prophet", "The paper changes afterwards, not before."],
+        ["Because Fudge sees him with his own eyes in the atrium", "He appears for an instant after the duel with Dumbledore, in front of a dozen officials."],
+        ["Because of the Azkaban breakout", "They explained the breakout away by blaming Sirius."]
+      ]
+    },
+    {
+      "era": "End of year",
+      "q": "What happens to Umbridge at the end of the year?",
+      "a": 1,
+      "why": "The centaurs carry her off into the forest after she insults them as half-breeds, and she comes back mute and terrified of any sound of hooves. The Ministry sacking her does not fit because the Ministry would have backed her: she was their envoy. Dumbledore was a fugitive until that very moment, so he could not have expelled her.",
+      "opts": [
+        ["The Ministry sacks her", "The Ministry would have backed her."],
+        ["The centaurs carry her off into the forest", "She insults them as half-breeds and they haul her off among the trees. She comes back mute and terrified of hooves."],
+        ["Dumbledore expels her", "Dumbledore was a fugitive until that moment."],
+        ["She resigns", "She would never resign on her own: she leaves the castle from the hospital wing, not by choice."]
+      ]
+    },
+    {
+      "era": "The present",
+      "q": "What does Sirius give Harry so they can talk, and which he does not open in time?",
+      "a": 0,
+      "why": "He gives him a two-way mirror, the pair of the one he used with James when they were given separate detentions, so they could talk whenever they liked. Harry puts it away without opening the package and finds out what it was once it is no use to anyone, which makes the gift the most bitter object in the book. The magical knife also exists, but he gave him that at Christmas and it melts in a Ministry door.",
+      "opts": [
+        ["A two-way mirror", "The pair of the one he used with James in detention. Harry puts it away unopened and finds out too late."],
+        ["An owl", "He already has Hedwig."],
+        ["A magical knife", "He gave him that at Christmas and it melts in a Ministry door."],
+        ["A Portkey", "He never gives him a Portkey. The gift is for talking, not for travelling."]
+      ]
+    }
+  ]
+}

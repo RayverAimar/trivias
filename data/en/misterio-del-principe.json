@@ -1,0 +1,256 @@
+{
+  "slug": "misterio-del-principe",
+  "name": "The Half-Blood Prince",
+  "title": "The Half-Blood Prince · Exam",
+  "intro": "20 questions. The year of the memories, the Horcruxes and the tower.",
+  "perfectNote": "Twenty out of twenty. And no Felix Felicis needed.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "Not even Felix Felicis would help. Read it again." },
+    { "min": 7, "label": "Dreadful", "note": "The film cuts almost every memory, and it shows." },
+    { "min": 11, "label": "Acceptable", "note": "You have the tower plot and little of Riddle's past." },
+    { "min": 15, "label": "Exceeds Expectations", "note": "Good year, with a gap or two in the memories." },
+    { "min": 18, "label": "Outstanding", "note": "Pensieve level. You even remember the Gaunts' surname." }
+  ],
+  "questions": [
+    {
+      "era": "The title",
+      "q": "Who is the Half-Blood Prince?",
+      "a": 3,
+      "why": "The Half-Blood Prince is Snape: his mother, Eileen Prince, was a witch and his father a muggle, so the nickname plays on his mother's surname and on his own half-blood status. Voldemort is the trap the book keeps alive to the end, because he is half-blood too and the reader expects the annotated book to be his. Draco and Regulus are out for the same reason: both are pure-blood.",
+      "opts": [
+        ["Voldemort", "He is half-blood too, and that is the trap running through the whole book."],
+        ["Regulus Black", "His signature turns up on a different object, and he is pure-blood."],
+        ["Draco Malfoy", "He is pure-blood on both sides."],
+        ["Severus Snape", "His mother was Eileen Prince, a witch, and his father a muggle. The nickname plays on her surname."]
+      ]
+    },
+    {
+      "era": "The teachers",
+      "q": "Which post does Snape finally get, and who takes his?",
+      "a": 1,
+      "why": "Snape finally gets Defence Against the Dark Arts, and Slughorn comes out of retirement to take Potions. The order matters because it explains Dumbledore's manoeuvre: he does not bring Slughorn in because a teacher is missing, he brings him in so he can move Snape and, along the way, so Harry can get a memory only Slughorn has. Snape staying in Potions is the comfortable answer and it is exactly what changes that year.",
+      "opts": [
+        ["Transfiguration, and Slughorn takes Defence", "The other way round: Snape moves to Defence and Slughorn takes Potions."],
+        ["Defence Against the Dark Arts, and Slughorn takes Potions", "Dumbledore pulls Slughorn out of retirement precisely so he can move Snape."],
+        ["He stays in Potions", "He changes post that year, and it is a central fact."],
+        ["Herbology", "Herbology does not change hands: Professor Sprout keeps her post all year."]
+      ]
+    },
+    {
+      "era": "Potions",
+      "q": "What is the prize in Slughorn's first lesson?",
+      "a": 2,
+      "why": "The prize is a vial of Felix Felicis, twelve hours of liquid luck, and Harry wins it thanks to the notes in the Prince's book. The full chain is what makes the question interesting: he uses that prize to get the true memory out of Slughorn himself. Amortentia and Veritaserum appear in the same lesson as examples, which is why they tempt, but they are not given away.",
+      "opts": [
+        ["A gold cauldron", "There is no cauldron prize. What Slughorn puts up fits in a small vial."],
+        ["Veritaserum", "Mentioned as an example, not as the prize."],
+        ["A vial of Felix Felicis", "Twelve hours of liquid luck. Harry wins it using the annotated book, and spends it on a memory of Slughorn's."],
+        ["Amortentia", "He shows that in class too, but he does not give it away."]
+      ]
+    },
+    {
+      "era": "The annotated book",
+      "q": "Which spell from the book does Harry use on Draco in the bathroom?",
+      "a": 0,
+      "why": "He uses Sectumsempra, a spell the annotated book marked only as “for enemies”, and he casts it without knowing what it does: it leaves Draco bleeding on the bathroom floor until Snape appears and saves him. Levicorpus is the reasonable confusion because it comes from the same book, but Harry tries that one earlier and it only hangs Ron upside down. Muffliato is for keeping a conversation private.",
+      "opts": [
+        ["Sectumsempra", "He casts it without knowing what it does and leaves him bleeding on the floor. Snape appears and saves him."],
+        ["Levicorpus", "He tries that one earlier, and it only hangs Ron upside down."],
+        ["Muffliato", "That keeps anyone from overhearing a conversation."],
+        ["Petrificus Totalus", "Petrificus Totalus is an ordinary school spell, not one of the Prince's notes."]
+      ]
+    },
+    {
+      "era": "Voldemort's past",
+      "q": "Who is Merope Gaunt?",
+      "a": 1,
+      "why": "Merope Gaunt is Voldemort's mother: a descendant of Slytherin, she bewitched the muggle Tom Riddle into marrying her and died giving birth in a muggle orphanage. That she owned the locket is true and that is why it misleads, but she sold it for ten galleons and that is not what defines her in the story. She never set foot in Hogwarts.",
+      "opts": [
+        ["Voldemort's grandmother", "She belongs to the generation before his, but she is not his grandmother."],
+        ["His mother", "A descendant of Slytherin, she bewitched the muggle Tom Riddle into marrying her and died giving birth in an orphanage."],
+        ["A Hogwarts teacher", "She never set foot in the school."],
+        ["The owner of the locket", "She had it and sold it for ten galleons, but that is not what defines her."]
+      ]
+    },
+    {
+      "era": "The key memory",
+      "q": "Which memory does Harry need, and how does he get it?",
+      "a": 2,
+      "why": "He needs Slughorn's true memory, which had been doctored out of shame, and he gets it under the effects of Felix Felicis. The content is what justifies the whole book: Slughorn explained to the teenage Riddle what a Horcrux was and how many could be made. Snape's memories exist but arrive in the last book, and Dumbledore had already shown him his own.",
+      "opts": [
+        ["Snape's, through Legilimency", "Snape's memories arrive in the last book."],
+        ["Dumbledore's, by asking for it", "Dumbledore has already shown him all of his."],
+        ["Slughorn's true one, under Felix Felicis", "Slughorn had doctored it out of shame: he had told the teenage Riddle what a Horcrux was and how many could be made."],
+        ["Aragog's", "He goes to Aragog's funeral, but for another reason."]
+      ]
+    },
+    {
+      "era": "Horcruxes",
+      "q": "Into how many pieces did Voldemort mean to split his soul?",
+      "a": 3,
+      "why": "He meant seven: six Horcruxes plus the piece still in his body, because he considered seven the most powerfully magical number. That detail is not decoration: it is what lets Dumbledore work out how many are left and, later, understand that the count shifted when Nagini joined the list.",
+      "opts": [
+        ["Three", "Three falls well short, and the number Voldemort wanted carried magical weight for him."],
+        ["Five", "Five is not it either. His count included the piece still in his own body."],
+        ["Twelve", "No: the number has a precise magical reason behind it."],
+        ["Seven", "Six Horcruxes plus the piece in his body, because seven struck him as the most powerful magical number."]
+      ]
+    },
+    {
+      "era": "Horcruxes",
+      "q": "Which Horcrux did Dumbledore destroy before the year began?",
+      "a": 0,
+      "why": "Dumbledore destroyed the Gaunt ring before the year began, and the ring's curse left his hand blackened and cost him his life in the medium term. That is the fact that explains why he is dying all through the book. The locket is the tempting answer, but the one recovered turns out to be fake; the cup is still in Gringotts and nobody knows anything about the diadem yet.",
+      "opts": [
+        ["The Gaunt ring", "The ring's curse left his hand blackened and cost him his life in the medium term."],
+        ["The locket", "That one turns out to be fake at the end of the book."],
+        ["Hufflepuff's cup", "It is still hidden in Gringotts."],
+        ["The diadem", "Nobody knows where it is yet."]
+      ]
+    },
+    {
+      "era": "The cave",
+      "q": "What does the potion in the basin protect in the cave?",
+      "a": 1,
+      "why": "In the basin there was a locket, and it turns out to be fake: inside is a note signed with the initials R.A.B. Dumbledore drinks the whole potion to reach it, and that is why he arrives at the tower defenceless. The ring cannot be it because it was already destroyed before the year, and the sword is in the headmaster's office.",
+      "opts": [
+        ["The ring", "The ring was already destroyed."],
+        ["A locket, which turns out to be fake", "Dumbledore drinks the whole potion to reach it, and inside is a note signed R.A.B."],
+        ["The cup", "That is somewhere else."],
+        ["The sword", "The sword is in the headmaster's office."]
+      ]
+    },
+    {
+      "era": "The cave",
+      "q": "What are the Inferi in the lake?",
+      "a": 2,
+      "why": "The Inferi are corpses reanimated by dark magic, and they come out of the lake the moment Harry touches the water; Dumbledore holds them off with a ring of fire. The difference from ghosts is exactly what the question tests: ghosts are transparent and cannot touch anyone, while Inferi are physical bodies that drag.",
+      "opts": [
+        ["Ghosts", "Ghosts are transparent and do not attack."],
+        ["Water dementors", "There is no such thing as a water dementor. What comes out of the lake are bodies, not creatures that drain joy."],
+        ["Corpses reanimated by dark magic", "They come out the moment Harry touches the water. Dumbledore holds them off with a ring of fire."],
+        ["Illusions", "They are not illusions: they grab, they drag, and it takes fire to get free."]
+      ]
+    },
+    {
+      "era": "Draco's plan",
+      "q": "How does Draco get the Death Eaters into the castle?",
+      "a": 3,
+      "why": "He repairs the Vanishing Cabinet in the Room of Requirement, whose twin stands in Borgin and Burkes: once it works, the two cabinets form a passage and the Death Eaters walk in. That explains what Draco spent the whole year doing, and why the map never showed him anywhere. Portkeys do not work because Hogwarts blocks them, and the one-eyed witch passage is being watched.",
+      "opts": [
+        ["Through the one-eyed witch passage", "That one is watched and it leads to Honeydukes."],
+        ["With Portkeys", "Hogwarts blocks them."],
+        ["With an invisibility cloak", "Draco has no cloak, and a cloak would not get several people in at once."],
+        ["By repairing the Vanishing Cabinet", "Its twin stands in Borgin and Burkes. He spends the whole year mending it in the Room of Requirement."]
+      ]
+    },
+    {
+      "era": "The failed attempts",
+      "q": "What are the two attempts that go wrong before the end?",
+      "a": 0,
+      "why": "The two attempts are a cursed necklace, which hits Katie Bell, and a bottle of poisoned mead, which nearly kills Ron. Both were meant for Dumbledore and both fail on go-betweens, which is precisely what reveals the clumsiness of the plan and Draco's desperation. None of the other combinations happens in the book.",
+      "opts": [
+        ["A cursed necklace and a bottle of poisoned mead", "The necklace hits Katie Bell and the mead nearly kills Ron. Both were meant for Dumbledore."],
+        ["A cauldron and a broom", "Neither cauldron nor broom. Both objects he uses come through the door as gifts."],
+        ["An exploding letter and a potion", "Also no. One of the two attempts does arrive in a bottle, but with no letter attached."],
+        ["An attack in Hogsmeade and a fire", "There is no fire and no attack in Hogsmeade: both attempts happen inside the school."]
+      ]
+    },
+    {
+      "era": "The vow",
+      "q": "What does Snape promise in the Unbreakable Vow?",
+      "a": 1,
+      "why": "Snape swears to protect Draco and to finish the task if he cannot: Narcissa makes him swear it, with Bellatrix as bonder. That vow is the key to the ending, because it turns what happens on the tower into the keeping of a promise rather than a spontaneous betrayal. Protecting Harry is what he does throughout the series, but it is not the content of the vow.",
+      "opts": [
+        ["To protect Harry", "Protecting Harry is what he does all series long, but it is not what he swears that night."],
+        ["To protect Draco and finish the task if he cannot", "Narcissa makes him swear it, with Bellatrix as bonder. That vow explains the whole ending."],
+        ["To keep the secret of the prophecy", "The prophecy is another book's business and is no part of the vow."],
+        ["Not to reveal Voldemort's whereabouts", "He does not swear silence either: he swears to carry out a specific task if Draco cannot."]
+      ]
+    },
+    {
+      "era": "The tower",
+      "q": "What is the first thing Draco does after disarming Dumbledore?",
+      "a": 2,
+      "why": "The first thing he does is lower his wand while they talk: Dumbledore offers protection for him and his family, and Draco hesitates. That is where it becomes clear he is no murderer, even though the disarming alone has enormous consequences, because it makes Draco the master of the Elder Wand without anyone knowing. Killing him is exactly what he does not manage.",
+      "opts": [
+        ["Kill him", "He never manages it, and that is what matters in the chapter."],
+        ["Run", "He does not run: he stays with his wand up while Dumbledore talks to him."],
+        ["Lower his wand while they talk", "Dumbledore offers him protection and he hesitates. He is no murderer, though the disarming has enormous consequences for the wand."],
+        ["Call Voldemort", "He does not call him. He cast the Mark earlier, and the Death Eaters were already on their way up."]
+      ]
+    },
+    {
+      "era": "The tower",
+      "q": "Who kills Dumbledore?",
+      "a": 0,
+      "why": "Snape kills him, with an Avada Kedavra, in front of Harry, who is frozen under the cloak on Dumbledore's own orders. Draco is the expected option because it was his task, but he had already lowered his wand by the time the others arrived. Bellatrix is present without intervening and Greyback attacks someone else that same night.",
+      "opts": [
+        ["Snape", "With an Avada Kedavra, in front of Harry, frozen under the cloak on Dumbledore's own orders."],
+        ["Bellatrix", "She is present, but she does not do it."],
+        ["Greyback", "He attacks others that night."],
+        ["Draco", "He lowers his wand before the others arrive."]
+      ]
+    },
+    {
+      "era": "The battle",
+      "q": "Who does Fenrir Greyback bite in the castle?",
+      "a": 3,
+      "why": "Greyback bites Bill Weasley and leaves his face scarred for life. The detail the question rewards is the consequence: he was not transformed, so Bill does not become a werewolf, but he keeps some traits and a new taste for very rare meat. Neville is hurt that night without being bitten, and Tonks comes out unharmed.",
+      "opts": [
+        ["Neville", "He is hurt, but not bitten."],
+        ["Ron", "Ron fights without taking a bite."],
+        ["Tonks", "She comes out unharmed."],
+        ["Bill Weasley", "It scars his face for life. He was not transformed, so Bill is no werewolf, but some traits stick and he likes his meat very rare."]
+      ]
+    },
+    {
+      "era": "Sport",
+      "q": "What role does Harry take on the Quidditch team?",
+      "a": 1,
+      "why": "Harry takes over as captain, on top of remaining Seeker, and it falls to him to run the trials, including the discomfort of choosing a Keeper between Ron and McLaggen. That decision is no ornament: the conflict with McLaggen runs through much of the year. Staying only as Seeker is the half-answer, because the new role is what generates the scenes.",
+      "opts": [
+        ["He stays only as Seeker", "He is still Seeker, but that year he also gets the captain's armband."],
+        ["Captain", "And it falls to him to run the trials, including the agony of choosing a Keeper between Ron and McLaggen."],
+        ["Keeper", "That position is Ron's."],
+        ["He is dropped from the team", "Quite the opposite: he not only stays, he now decides who gets in."]
+      ]
+    },
+    {
+      "era": "Relationships",
+      "q": "Who does Ron go out with for much of the year?",
+      "a": 2,
+      "why": "He goes out with Lavender Brown, who calls him Won-Won and whom he cannot find a way to get rid of. The Hermione option is exactly what does not happen, and that is where the central conflict between them that year comes from. With Luna he only goes to one party, and the Padma Patil business ended at the fourth-year ball, badly.",
+      "opts": [
+        ["Hermione", "That is exactly what does not happen, and all the conflict comes from it."],
+        ["Luna", "They go to a party together, but they are not going out."],
+        ["Lavender Brown", "She calls him Won-Won, and he cannot find a way to end it."],
+        ["Padma Patil", "That ended at the fourth-year ball, and badly."]
+      ]
+    },
+    {
+      "era": "The club",
+      "q": "What is the Slug Club?",
+      "a": 0,
+      "why": "The Slug Club is the circle of promising students Slughorn cultivates: he collects pupils with talent or with a surname so he will have useful contacts in the future. Harry is in for being who he is and Hermione for ability, which shows the collector's two criteria. It is not a Slytherin society and there is nothing dark about it: it is pure social interest.",
+      "opts": [
+        ["The circle of promising students Slughorn cultivates", "He collects pupils with a future or a surname to have contacts later. Harry is in for who he is, Hermione for talent."],
+        ["A secret Slytherin society", "It is not from one house: the club has students from several, chosen for talent or surname."],
+        ["The DA's new name", "The DA does not change its name."],
+        ["A group of young Death Eaters", "There is nothing dark about it: it is a contact network for the future, not a political organisation."]
+      ]
+    },
+    {
+      "era": "The ending",
+      "q": "What does Harry decide on the last page?",
+      "a": 2,
+      "why": "He decides not to go back to school and to go after the Horcruxes, and Ron and Hermione tell him they are coming without giving him the option to argue. Before that he breaks things off with Ginny so as not to make her a target, a decision the question tends to make people forget. Handing himself over to Voldemort comes much later, and the Auror career is not on the table at that moment.",
+      "opts": [
+        ["To return to Hogwarts and finish his studies", "It is exactly the opposite: he decides not to go back for seventh year."],
+        ["To hand himself over to Voldemort", "That comes much later."],
+        ["Not to go back to school and to hunt the Horcruxes", "Ron and Hermione tell him they are coming, without discussion. Before that he breaks up with Ginny to keep her out of danger."],
+        ["To join the Ministry as an Auror", "Being an Auror is what he wanted before; on that page he has another priority."]
+      ]
+    }
+  ]
+}

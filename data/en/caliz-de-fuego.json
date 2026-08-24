@@ -1,0 +1,516 @@
+{
+  "slug": "caliz-de-fuego",
+  "name": "The Goblet of Fire",
+  "title": "The Goblet of Fire · Exam",
+  "intro": "20 questions. Where the book and the film disagree, the book wins.",
+  "perfectNote": "Twenty out of twenty. The tournament is yours.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Troll",
+      "note": "Fourth name in the goblet and you did not study. Read it again."
+    },
+    {
+      "min": 7,
+      "label": "Dreadful",
+      "note": "You remember the film, which cuts half the novel."
+    },
+    {
+      "min": 11,
+      "label": "Acceptable",
+      "note": "You have the three tasks, not the rest of the year."
+    },
+    {
+      "min": 15,
+      "label": "Exceeds Expectations",
+      "note": "Very good year. The odd detail from the graveyard gets away from you."
+    },
+    {
+      "min": 18,
+      "label": "Outstanding",
+      "note": "Champion level. You even know the dragon draw."
+    }
+  ],
+  "questions": [
+    {
+      "era": "The World Cup",
+      "q": "Which two national teams play the World Cup final?",
+      "a": 2,
+      "why": "The final is Ireland against Bulgaria: Ireland wins, though Krum catches the snitch so the match ends on his terms and not in a rout. England is the tempting option because the reader assumes the home side, but the book mocks it: they were knocked out long before. Peru and Egypt are mentioned in the series without reaching that final.",
+      "opts": [
+        [
+          "England and Bulgaria",
+          "England were knocked out long before, to everyone's embarrassment."
+        ],
+        [
+          "Ireland and Peru",
+          "Peru does not reach the final. Ireland does, and wins even though the best player on the pitch was Bulgarian."
+        ],
+        [
+          "Ireland and Bulgaria",
+          "Ireland wins, though Krum catches the snitch to end the match on his own terms."
+        ],
+        [
+          "Bulgaria and Egypt",
+          "Egypt does not reach the final. The one played sets the Irish side against the Bulgarian one."
+        ]
+      ]
+    },
+    {
+      "era": "The World Cup",
+      "q": "Which wand is the Dark Mark conjured with after the match?",
+      "a": 1,
+      "why": "The Dark Mark is conjured with Harry's wand, stolen from him in the stands during the stampede. That detail sets up the scene that follows: the Ministry questions Winky first, because the elf was the one found holding the wand. The option that the wand is Winky's falls on a rule of the wizarding world: elves do not use wands.",
+      "opts": [
+        [
+          "Barty Crouch senior's",
+          "Crouch senior's wand plays no part. The one used had been stolen from Harry in the stands."
+        ],
+        [
+          "Harry's",
+          "It had been stolen from him in the stands. That is why the Ministry questions Winky first, as she was holding it."
+        ],
+        [
+          "Winky's",
+          "Elves do not use wands."
+        ],
+        [
+          "Ludo Bagman's",
+          "Bagman is at the stadium that night, but his role is another: organising the tournament to come."
+        ]
+      ]
+    },
+    {
+      "era": "The new teacher",
+      "q": "Who was Mad-Eye Moody really, all year long?",
+      "a": 3,
+      "why": "It was Barty Crouch junior, who spent the whole year drinking Polyjuice, while the real Moody survived locked in a seven-lock trunk inside his own office. That it was Snape is the suspicion the novel feeds on purpose, and it would be far too simple. Pettigrew is with Voldemort all year and Karkaroff is headmaster of Durmstrang and flees before the end.",
+      "opts": [
+        [
+          "Peter Pettigrew",
+          "He is with Voldemort all year, not in the castle."
+        ],
+        [
+          "Igor Karkaroff",
+          "He is headmaster of Durmstrang and flees before the end."
+        ],
+        [
+          "Snape on Polyjuice",
+          "Far too simple, and Snape spends the year in the castle under his own name."
+        ],
+        [
+          "Barty Crouch junior",
+          "The real Moody spent the year locked in a seven-lock trunk, inside his own office."
+        ]
+      ]
+    },
+    {
+      "era": "Defence",
+      "q": "How does he demonstrate the Unforgivable Curses in class?",
+      "a": 0,
+      "why": "He demonstrates all three Unforgivable Curses on spiders, one by one, in front of the students, and the scene is brutal above all because of Neville, whose parents were tortured with the Cruciatus. Merely describing them is the reasonable answer for a teacher and that is why it is there: the scandal of the chapter is precisely that he goes far beyond what is allowed. Boggarts belong to the previous book.",
+      "opts": [
+        [
+          "On spiders",
+          "He uses them one by one in front of the class, and with Neville the effect is devastating given what happened to his parents."
+        ],
+        [
+          "With a boggart",
+          "Boggarts belong to the third book."
+        ],
+        [
+          "On dummies",
+          "He uses no dummies: what he brings into the room is living creatures, and that is what causes the scandal."
+        ],
+        [
+          "He only describes them",
+          "He goes far beyond that, and there lies the scandal."
+        ]
+      ]
+    },
+    {
+      "era": "The tournament",
+      "q": "Which schools take part alongside Hogwarts?",
+      "a": 1,
+      "why": "Beauxbatons and Durmstrang take part: Madame Maxime arrives in a carriage drawn by winged horses and Karkaroff in a ship that surfaces from the lake. There are three schools in total, which rules out the single-guest option. The other academies exist in the wider universe but not in this tournament.",
+      "opts": [
+        [
+          "Ilvermorny and Mahoutokoro",
+          "They exist in the wider universe, but not in this tournament."
+        ],
+        [
+          "Beauxbatons and Durmstrang",
+          "Madame Maxime arrives in a carriage drawn by winged horses; Karkaroff in a ship that surfaces from the lake."
+        ],
+        [
+          "Uagadou and Castelobruxo",
+          "They take no part. They are schools of the wider universe, with no place in a tournament of three."
+        ],
+        [
+          "Only Durmstrang",
+          "There are three schools in total."
+        ]
+      ]
+    },
+    {
+      "era": "The tournament",
+      "q": "Who is the Hogwarts champion chosen by the goblet?",
+      "a": 2,
+      "why": "The Hogwarts champion is Cedric Diggory, a Hufflepuff prefect and Seeker, and the choice matters because it leaves Harry playing the intruder against a legitimate, well-liked champion. Harry turns up afterwards as an impossible fourth name, attributed to a school that does not exist, and that is the mystery of the book. Angelina Johnson enters but is not chosen.",
+      "opts": [
+        [
+          "Harry Potter",
+          "Harry comes out afterwards, as an impossible fourth name, and for a school that does not exist."
+        ],
+        [
+          "Angelina Johnson",
+          "She enters, but she is not chosen."
+        ],
+        [
+          "Cedric Diggory",
+          "A Hufflepuff prefect and Seeker. Harry is left looking like an intruder beside him."
+        ],
+        [
+          "Roger Davies",
+          "He is the Ravenclaw captain, with no further part."
+        ]
+      ]
+    },
+    {
+      "era": "First task",
+      "q": "Which dragon does Harry draw?",
+      "a": 3,
+      "why": "He draws the Hungarian Horntail, the worst of the lot, and it comes out of the bag when he already knew there would be dragons; he solves it by summoning his broom with an Accio and flying. The Norwegian Ridgeback is Norbert's species from the first book, which makes it familiar and therefore tempting. The Swedish Short-Snout and the Welsh Green go to other champions.",
+      "opts": [
+        [
+          "A Norwegian Ridgeback",
+          "That is Norbert's species, from the first book."
+        ],
+        [
+          "A Swedish Short-Snout",
+          "That one goes to another champion."
+        ],
+        [
+          "A Common Welsh Green",
+          "The Welsh Green goes to another champion; the draw gives each one a different species."
+        ],
+        [
+          "A Hungarian Horntail",
+          "The worst of the lot, and he draws it. He solves it by summoning his broom with an Accio."
+        ]
+      ]
+    },
+    {
+      "era": "The golden egg",
+      "q": "How is the egg's clue deciphered?",
+      "a": 0,
+      "why": "It has to be opened under water: out of the water it only shrieks, and submerged it sings the merpeople's clue. Cedric suggests it to return the favour of the dragon tip-off, and that exchange of information is what builds the relationship between the two. Breaking it would destroy the clue, and the Marauder's Map serves another purpose that night.",
+      "opts": [
+        [
+          "By opening it under water",
+          "Out of the water it only shrieks. Cedric suggests it to return the favour of the dragon tip-off."
+        ],
+        [
+          "With a translation spell",
+          "There are no translation spells in the series. What the clue needs is a change of medium, not of language."
+        ],
+        [
+          "By breaking it",
+          "Breaking it would destroy the clue, and the egg is the only copy each champion has."
+        ],
+        [
+          "By reading it with the Marauder's Map",
+          "The map serves another purpose that night."
+        ]
+      ]
+    },
+    {
+      "era": "Second task",
+      "q": "Who gets Harry the gillyweed?",
+      "a": 1,
+      "why": "Dobby gets it for him, stealing the gillyweed from Snape's office and waking Harry at dawn, frantic. Neville is the correct answer in the film, not in the book, and that difference is the trap of the question: in the book Neville knows the plant but is not the one who hands it over. Hermione could give him nothing because she was at the bottom of the lake as Krum's hostage.",
+      "opts": [
+        [
+          "Neville",
+          "That is the change the film introduces. In the book Neville knows about it but is not the one who gives it to him."
+        ],
+        [
+          "Dobby",
+          "He steals it from Snape's office and wakes him at dawn, frantic."
+        ],
+        [
+          "Moody",
+          "He pushes events along from the shadows, but he does not turn up with the weed."
+        ],
+        [
+          "Hermione",
+          "She was at the bottom of the lake, as another champion's hostage."
+        ]
+      ]
+    },
+    {
+      "era": "Second task",
+      "q": "Who does Harry go down to rescue from the lake?",
+      "a": 2,
+      "why": "He goes down for Ron, and then stays longer to bring up Gabrielle, Fleur's little sister, when he sees nobody is coming for her. That delay costs him first place on time but earns him points for moral fibre, and it is what levels the task. The other names are real hostages from the scene, but of other champions: Hermione for Krum and Cho for Cedric.",
+      "opts": [
+        [
+          "Hermione",
+          "She was Krum's hostage."
+        ],
+        [
+          "Ginny",
+          "Ginny is nobody's hostage. The four hostages are Ron, Hermione, Cho and Gabrielle."
+        ],
+        [
+          "Ron",
+          "And he also stays behind to bring up Gabrielle, Fleur's little sister, which costs him first place and earns him points for honour."
+        ],
+        [
+          "Cho Chang",
+          "She was Cedric's hostage."
+        ]
+      ]
+    },
+    {
+      "era": "The Yule Ball",
+      "q": "Who does Harry take to the ball?",
+      "a": 3,
+      "why": "He goes with Parvati Patil, and Ron with her sister Padma, whom he ignores all night because he is furious watching Hermione with Krum. Cho is the emotionally correct option and that is why it misleads: Harry asks her, but she had already said yes to Cedric. Ginny ends up going with Neville, which rules her out.",
+      "opts": [
+        [
+          "Cho Chang",
+          "He asks her, but she had already said yes to Cedric."
+        ],
+        [
+          "Hermione",
+          "She goes with Krum, to the astonishment of the whole school."
+        ],
+        [
+          "Ginny",
+          "She ends up going with Neville."
+        ],
+        [
+          "Parvati Patil",
+          "And Ron with her sister Padma, whom he ignores all night."
+        ]
+      ]
+    },
+    {
+      "era": "The press",
+      "q": "What is Rita Skeeter's secret?",
+      "a": 0,
+      "why": "Rita Skeeter is an unregistered Animagus who turns into a beetle, which is how she listened to private conversations inside the castle; Hermione catches her and traps her in a jar to blackmail her. The Quick-Quotes Quill exists and distorts everything it is told, but it does not read minds, which makes that option a half-truth.",
+      "opts": [
+        [
+          "She is an unregistered Animagus who turns into a beetle",
+          "That is how she spied on private conversations. Hermione catches her and traps her in a jar."
+        ],
+        [
+          "She uses a quill that reads minds",
+          "Her Quick-Quotes Quill exaggerates, but it does not read minds."
+        ],
+        [
+          "She works for Voldemort",
+          "She does not work for Voldemort: her business is selling copies, and for that spying is enough."
+        ],
+        [
+          "She is Bagman's sister",
+          "There is no relation to Bagman, even if the two move in the same circuit of favours."
+        ]
+      ]
+    },
+    {
+      "era": "The elves",
+      "q": "Which organisation does Hermione found that year?",
+      "a": 1,
+      "why": "She founds S.P.E.W., the Society for the Promotion of Elfish Welfare, sells badges at two sickles each and almost nobody takes it seriously. The other organisations are real within the series but belong to other moments: the Order of the Phoenix predates her and is not hers, Dumbledore's Army belongs to the next book and the Slug Club is Slughorn's, two books later.",
+      "opts": [
+        [
+          "The Order of the Phoenix",
+          "It predates her by a long way and is not hers."
+        ],
+        [
+          "S.P.E.W.",
+          "The Society for the Promotion of Elfish Welfare. She sells badges at two sickles and almost nobody takes it seriously."
+        ],
+        [
+          "Dumbledore's Army",
+          "That arrives in the next book."
+        ],
+        [
+          "The Slug Club",
+          "That is Slughorn's, two books later."
+        ]
+      ]
+    },
+    {
+      "era": "Third task",
+      "q": "What does the cup at the centre of the maze turn out to be?",
+      "a": 2,
+      "why": "The cup is a Portkey that takes Harry and Cedric to the graveyard at Little Hangleton. They both touch it at the same time because they decide to win together, and that generous decision is what turns the ending into tragedy. Hufflepuff's cup, which really is a Horcrux, is an entirely different object and turns up later in the series.",
+      "opts": [
+        [
+          "A Horcrux",
+          "That would be Hufflepuff's cup, an entirely different object."
+        ],
+        [
+          "A replica",
+          "It is the real tournament cup."
+        ],
+        [
+          "A Portkey",
+          "It takes them to the graveyard at Little Hangleton. Harry and Cedric touch it together because they decide to win together."
+        ],
+        [
+          "A mirror",
+          "There is no mirror in the maze. What is at the centre is the cup, and the cup is enchanted."
+        ]
+      ]
+    },
+    {
+      "era": "The graveyard",
+      "q": "Which three ingredients does Voldemort's ritual take?",
+      "a": 3,
+      "why": "The ritual calls for bone of the father, flesh of the servant and blood of the enemy: the bone comes from the grave of Voldemort's father, the flesh is given by Wormtail cutting off his hand, and the blood is Harry's. That Voldemort chooses Harry's blood rather than any other enemy's is the decision that turns against him two books later. None of the other combinations appears in the book.",
+      "opts": [
+        [
+          "Unicorn blood, venom and ash",
+          "None of those three is part of the ritual. Unicorn blood kept him alive earlier, it did not give him a body."
+        ],
+        [
+          "Three hairs from his enemies",
+          "It is not Polyjuice: the ritual is not trying to imitate anyone, it is trying to give him a body of his own."
+        ],
+        [
+          "Phoenix tears, gold and bone",
+          "Phoenix tears heal; they do not resurrect like this."
+        ],
+        [
+          "Bone of the father, flesh of the servant, blood of the enemy",
+          "The bone comes from his own father's grave, the flesh from Wormtail cutting off his hand, and the blood is Harry's."
+        ]
+      ]
+    },
+    {
+      "era": "The graveyard",
+      "q": "Who kills Cedric Diggory?",
+      "a": 1,
+      "why": "Wormtail kills Cedric: Voldemort orders him to kill the spare and he casts the spell without hesitating. The distinction between ordering and executing is precisely the point, which is why Voldemort is listed as an option. Barty Crouch junior is at Hogwarts impersonating Moody, and Bellatrix is still in Azkaban at that moment.",
+      "opts": [
+        [
+          "Voldemort",
+          "He gives the order, but he does not cast the spell."
+        ],
+        [
+          "Wormtail",
+          "Voldemort tells him to kill the spare and he does it without hesitating."
+        ],
+        [
+          "Barty Crouch junior",
+          "He is at Hogwarts, impersonating Moody."
+        ],
+        [
+          "Bellatrix",
+          "She is still in Azkaban at that point."
+        ]
+      ]
+    },
+    {
+      "era": "The duel",
+      "q": "What happens when Harry's and Voldemort's wands meet?",
+      "a": 0,
+      "why": "On meeting, the wands connect because they share a core: both carry a feather from the same phoenix. Priori Incantatem forces Voldemort's wand to give back shadows of its last victims, which distract him and give Harry just enough time to reach the Portkey. Neither wand breaks or absorbs the other.",
+      "opts": [
+        [
+          "They connect, being brother wands",
+          "Priori Incantatem forces Voldemort's wand to give back shadows of its last victims, which buy Harry time to escape."
+        ],
+        [
+          "Both break",
+          "Neither wand breaks. What happens is that they recognise each other: they share a core."
+        ],
+        [
+          "Harry's absorbs the other",
+          "There is no absorption. The two jets meet halfway and the weaker one is pushed back."
+        ],
+        [
+          "Nothing strange happens",
+          "The strangest thing in the book happens: Voldemort's wand starts giving back its own victims."
+        ]
+      ]
+    },
+    {
+      "era": "The return",
+      "q": "What happens to Barty Crouch junior at the end?",
+      "a": 2,
+      "why": "He receives a dementor's kiss: Fudge brings one into the castle and it takes his soul before he can testify to anyone else. The political consequence is what matters: with no witness, the Ministry can keep denying Voldemort's return all through the next book. The real Moody is dehydrated inside the trunk and kills nobody.",
+      "opts": [
+        [
+          "He goes back to Azkaban",
+          "He never makes it back to Azkaban: what is done to him in the castle is final."
+        ],
+        [
+          "He escapes with Voldemort",
+          "They never meet again. Voldemort writes off anyone who can no longer be of use."
+        ],
+        [
+          "He receives a dementor's kiss",
+          "Fudge brings one into the castle and it takes his soul before he can testify. That is how the Ministry keeps denying the return."
+        ],
+        [
+          "Moody kills him",
+          "The real Moody is dehydrated inside the trunk."
+        ]
+      ]
+    },
+    {
+      "era": "The prize",
+      "q": "What does Harry do with the thousand galleons of prize money?",
+      "a": 1,
+      "why": "He gives the thousand galleons to Fred and George so they can open their joke shop, and asks them to use part of it to buy Ron some decent dress robes. Trying to give it to the Diggorys is the first thing he does, but Cedric's father refuses it, which makes that option a half-truth. Keeping it in Gringotts is exactly what he does not want: the money weighs on him.",
+      "opts": [
+        [
+          "He gives it to the Diggorys",
+          "He tries to give it to Cedric's father, who refuses it."
+        ],
+        [
+          "He gives it to Fred and George",
+          "So they can open their joke shop. He asks them to buy Ron some decent dress robes."
+        ],
+        [
+          "He donates it to S.P.E.W.",
+          "He does not donate it to S.P.E.W., though Hermione would have celebrated more than anyone."
+        ],
+        [
+          "He keeps it in Gringotts",
+          "He does not keep the money: he wants it off his hands because of how he won it."
+        ]
+      ]
+    },
+    {
+      "era": "The entry",
+      "q": "How did Barty Crouch junior get the goblet to choose Harry?",
+      "a": 1,
+      "why": "Crouch junior, disguised as Moody, confunded the goblet into believing four schools were competing and entered Harry's name as the only candidate from the fourth. That way the goblet did not cheat: it chose the best from each school, and in the school that did not exist there was a single entrant. Dumbledore's Age Line stayed intact, which is why nobody could explain how a fourth-year had beaten the charm.",
+      "opts": [
+        [
+          "He crossed the Age Line with an Ageing Potion",
+          "That is what Fred and George tried, and it gave them white beards."
+        ],
+        [
+          "He confunded the goblet into thinking there was a fourth school",
+          "With Harry's name as the only entrant from that invented school, being chosen was inevitable."
+        ],
+        [
+          "He forged Dumbledore's signature",
+          "The goblet asks nobody for authorisation."
+        ],
+        [
+          "He bribed a member of the panel",
+          "The panel plays no part in the choosing: the goblet does it alone."
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "slug": "prisionero-de-azkaban",
+  "name": "The Prisoner of Azkaban",
+  "title": "The Prisoner of Azkaban · Exam",
+  "intro": "20 questions on The Prisoner of Azkaban. Several change in the film: here the book wins.",
+  "perfectNote": "Twenty out of twenty. Mischief managed.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "Recommendation: read it again, starting with the boggart chapter." },
+    { "min": 7, "label": "Dreadful", "note": "You remember the scenes, not the facts." },
+    { "min": 11, "label": "Acceptable", "note": "A pass, but only on the broad plot." },
+    { "min": 15, "label": "Exceeds Expectations", "note": "Very solid. Background details get away from you." },
+    { "min": 18, "label": "Outstanding", "note": "Marauder level. You know the book, not the film." }
+  ],
+  "questions": [
+    {
+      "era": "Privet Drive",
+      "q": "What does Harry do to Aunt Marge by accident?",
+      "a": 2,
+      "why": "Harry inflates her like a balloon until she floats out above the garden, and the Ministry has to send a squad to deflate her and wipe her memory. The confusion with the pig is understandable because something similar happens in the first book, but there it is Hagrid trying to transform Dudley and only managing a tail. What matters about the scene is that Harry runs from the house convinced he is about to be expelled.",
+      "opts": [
+        ["He turns her into a pig", "Hagrid tried that on Dudley in the first book, and only managed a tail."],
+        ["He makes her hair grow", "Hair does not come into it. What gets away from Harry is an inflating charm."],
+        ["He inflates her like a balloon", "She swells until she floats out over the garden. The Ministry sends a squad to deflate her."],
+        ["He leaves her mute", "Aunt Marge keeps talking to the last moment; the problem is her size, not her voice."]
+      ]
+    },
+    {
+      "era": "The Knight Bus",
+      "q": "What false name does Harry give when he boards?",
+      "a": 1,
+      "why": "He gives the name Neville Longbottom, blurted out in a hurry, and the misfortune is that Stan repeats it out loud in front of the whole bus. Ernie Prang is a trap answer because the name does exist in the scene: he is the driver. Roonil Wazlib comes much later and belongs to Ron, the product of a magical spellcheck.",
+      "opts": [
+        ["Ernie Prang", "That is the name of the bus driver."],
+        ["Neville Longbottom", "Blurted out in a hurry, and to his misfortune Stan repeats it in front of everyone."],
+        ["Godric Gryffindor", "Too obvious even for Harry."],
+        ["Roonil Wazlib", "That alias appears much later, and it belongs to Ron."]
+      ]
+    },
+    {
+      "era": "The Knight Bus",
+      "q": "Who is the bus conductor?",
+      "a": 0,
+      "why": "The conductor is Stan Shunpike, the spotty young man who recites the fares and sells him the hot chocolate. Ernie Prang is in the same scene but behind the wheel, and that closeness is what makes them easy to confuse. Tom is the barman at the Leaky Cauldron, where Harry ends up that night, so he also appears but in another job.",
+      "opts": [
+        ["Stan Shunpike", "The spotty young man who recites the fares and sells him the hot chocolate."],
+        ["Ernie Prang", "He is the driver, a very old wizard with thick glasses."],
+        ["Tom", "He is the barman at the Leaky Cauldron."],
+        ["Dedalus Diggle", "He turns up at other moments of the series, not on the bus."]
+      ]
+    },
+    {
+      "era": "Divination",
+      "q": "What does Trelawney see at the bottom of Harry's cup?",
+      "a": 3,
+      "why": "Trelawney sees the Grim, the black dog that announces death, and with that she installs the threat hanging over the whole book. The clever part is that the prophecy turns out true and false at once: the black dog is real, but it is Sirius in his Animagus form and not an omen of death. The other figures are never mentioned in the reading.",
+      "opts": [
+        ["A skull", "The skull is not in the cup. Trelawney names a figure in the shape of an animal."],
+        ["A raven", "The raven does not appear. The omens in the chapter are the hawk, the club and the black dog."],
+        ["A snake", "There is no snake in the reading, and that symbol belongs more to Slytherin than to divination."],
+        ["The Grim", "The black dog that announces death. It turns out to be Sirius in his Animagus form."]
+      ]
+    },
+    {
+      "era": "Defence Against the Dark Arts",
+      "q": "What shape does Lupin's boggart take?",
+      "a": 2,
+      "why": "Lupin's boggart turns into a silvery orb the students take for a crystal ball: it is the full moon. It is the clue to his lycanthropy hidden in plain sight, and the reader only understands it at the end. The wolf is the intuitive answer and that is why it is there, but a werewolf does not fear the wolf, he fears what transforms him.",
+      "opts": [
+        ["A dementor", "That is Harry's."],
+        ["A wolf", "It would be the expected answer, but a werewolf does not fear the wolf: he fears what forces the change."],
+        ["A silvery orb: the full moon", "The students think it is a crystal ball. It is the clue to his lycanthropy, in plain sight."],
+        ["Voldemort", "Voldemort is not his greatest fear. Lupin fears the day of the month when he stops being himself."]
+      ]
+    },
+    {
+      "era": "Defence Against the Dark Arts",
+      "q": "And Harry's boggart?",
+      "a": 1,
+      "why": "His boggart is a dementor, meaning what he fears most is fear itself, and Lupin tells him that speaks very well of him. Voldemort is the answer everyone expects, Lupin included at first, which is exactly why the scene exists. The basilisk belongs to the previous book and his uncle Vernon means nothing to him any more.",
+      "opts": [
+        ["Voldemort", "That is what everyone expected, Lupin included at first."],
+        ["A dementor", "He fears fear itself. Lupin tells him that speaks very well of him."],
+        ["His uncle Vernon", "Vernon does not frighten him any more: in this book Harry stands up to him and walks out."],
+        ["A basilisk", "That belongs to the previous book."]
+      ]
+    },
+    {
+      "era": "The Marauder's Map",
+      "q": "What phrase activates the map?",
+      "a": 0,
+      "why": "The map activates with “I solemnly swear that I am up to no good” and wipes with “mischief managed”, so the first two options are the same formula at opposite moments. Dissendium is tempting because it is also a password in the book, but it opens the one-eyed witch's hump, not the parchment.",
+      "opts": [
+        ["“I solemnly swear that I am up to no good”", "And to wipe it you have to say “mischief managed”."],
+        ["“Mischief managed”", "The other way round: that is the one that switches it off."],
+        ["“Open sesame”", "Not a formula of the wizarding world; the map answers to a phrase the Marauders chose on purpose."],
+        ["“Dissendium”", "That opens the one-eyed witch's hump, not the map."]
+      ]
+    },
+    {
+      "era": "The Marauder's Map",
+      "q": "How does the map reach Harry?",
+      "a": 3,
+      "why": "Fred and George give it to him, having stolen it from Filch's office in their first year, so he can slip off to Hogsmeade without permission. Lupin does recognise it the moment he sees it, but he confiscates it rather than handing it over, which makes that option a half-truth. The Room of Requirement appears two books later.",
+      "opts": [
+        ["He finds it in the Room of Requirement", "That room appears two books later."],
+        ["Lupin gives it to him", "Lupin recognises it at once, but he takes it away, he does not hand it over."],
+        ["He inherits it from his father's will", "James died when Harry was one and left no will of objects; the map took another route."],
+        ["Fred and George give it to him", "They had stolen it from Filch's office in first year and pass it on so he can get to Hogsmeade."]
+      ]
+    },
+    {
+      "era": "The Marauders",
+      "q": "What is Sirius's nickname and what does he turn into?",
+      "a": 1,
+      "why": "Sirius is Padfoot and he turns into an enormous black dog, which is precisely the animal everyone takes for the Grim. The other options are the other three Marauders, and there lies the difficulty: Moony is Lupin, Prongs was James, and Wormtail is Peter Pettigrew as a rat. The nicknames describe each one's form.",
+      "opts": [
+        ["Moony, and he turns into a wolf", "Moony is Lupin, and his transformation is not voluntary."],
+        ["Padfoot, and he turns into a dog", "An enormous black dog, which everyone mistakes for the Grim."],
+        ["Prongs, and he turns into a stag", "Prongs was James, Harry's father."],
+        ["Wormtail, and he turns into a rat", "That is Peter Pettigrew."]
+      ]
+    },
+    {
+      "era": "Gryffindor tower",
+      "q": "How did Sirius get into the dormitory on his second attempt?",
+      "a": 2,
+      "why": "He got in with the list of passwords Neville had written down because he never remembered them, and then lost. That detail is planted from the start of the year as a comic trait and it collects its price at the key moment. The other routes fail for concrete reasons: Sirius has no invisibility cloak and the tower is far too high and protected to enter through a window.",
+      "opts": [
+        ["He stole an invisibility cloak", "Sirius has no cloak: he enters the castle as a dog and goes up the stairs."],
+        ["An Imperius on a prefect", "That curse does not appear until later in the series."],
+        ["With the list of passwords Neville wrote down and lost", "Neville wrote them because he never remembered them. The paper ended up in the wrong hands."],
+        ["He came in through a window", "The tower is far too high and protected."]
+      ]
+    },
+    {
+      "era": "Portraits",
+      "q": "Who replaces the Fat Lady after Sirius's attack?",
+      "a": 0,
+      "why": "Sir Cadogan replaces her, the knight with the fat pony, who changes the password daily and challenges everyone who passes to a duel. The Fat Friar is a reasonable confusion because of the name, but he is a Hufflepuff ghost and not a portrait. Leaving the tower unguarded is impossible right after an attempted break-in.",
+      "opts": [
+        ["Sir Cadogan", "The knight with the fat pony, who changes the password daily and challenges everyone to a duel."],
+        ["The Fat Friar", "He is the Hufflepuff ghost, not a portrait."],
+        ["Violet", "She is a friend of the Fat Lady, but she does not replace her."],
+        ["Nobody: the door is left open", "They would never leave the tower unguarded."]
+      ]
+    },
+    {
+      "era": "Hermione",
+      "q": "Which subject does Hermione drop that year?",
+      "a": 1,
+      "why": "She drops Divination: she loses patience with Trelawney, tells her she is a fraud and walks out slamming the door, in one of the few scenes where Hermione loses her temper in public. The other subjects are the ones she keeps, and there is the trap: she stays with Ancient Runes and Arithmancy, and keeps Muggle Studies even though she is muggle-born.",
+      "opts": [
+        ["Muggle Studies", "She keeps it, even though she is muggle-born."],
+        ["Divination", "She loses patience with Trelawney, tells her she is a fraud and walks out slamming the door."],
+        ["Ancient Runes", "Ancient Runes is one of her favourites and she keeps it all year."],
+        ["Arithmancy", "She keeps Arithmancy too; there is only one subject she drops that year."]
+      ]
+    },
+    {
+      "era": "Hermione",
+      "q": "How does she manage to attend classes taught at the same hour?",
+      "a": 2,
+      "why": "She uses a Time-Turner authorised by McGonagall, who had to get special permission from the Ministry for a third-year student. The object is not a piece of colour: it is what saves two lives in the climax, and that is why the book hides it until the end. The invisibility cloak would not help because being invisible does not duplicate her, and no duplication spell exists in the story.",
+      "opts": [
+        ["With a duplication charm", "No duplication spell exists in the series. The solution is an object, not an incantation."],
+        ["With Harry's invisibility cloak", "Being invisible does not duplicate her."],
+        ["With a Time-Turner authorised by McGonagall", "The professor had to ask the Ministry. That same object saves two lives at the end."],
+        ["The teachers give her private lessons", "There are no private lessons: what McGonagall obtains is Ministry clearance for a restricted object."]
+      ]
+    },
+    {
+      "era": "Lupin and Snape",
+      "q": "Which potion does Snape brew for Lupin every month?",
+      "a": 3,
+      "why": "Snape brews the Wolfsbane Potion, which lets him keep a human mind through the transformation and is very difficult to make. That dependence is what makes it so serious when Lupin forgets to take it on the night of the Whomping Willow. The other potions belong to other books: Polyjuice to the previous one and Felix Felicis to the sixth.",
+      "opts": [
+        ["Polyjuice Potion", "That belongs to the previous book."],
+        ["Felix Felicis", "That only turns up in the sixth book."],
+        ["Veritaserum", "Veritaserum is a truth serum; Snape threatens to use it in other books, not to cure him."],
+        ["The Wolfsbane Potion", "It lets him keep a human mind through the transformation. It is very difficult to brew."]
+      ]
+    },
+    {
+      "era": "End of year",
+      "q": "Why does Lupin resign?",
+      "a": 0,
+      "why": "He resigns because Snape let it be known that he is a werewolf in front of the Slytherin students, and by the next morning the whole school knew; Lupin assumes no parent would want him teaching. Dumbledore does the opposite of firing him: he asks him to stay. Sirius flees alone, on Buckbeak, and the Order of the Phoenix reactivates two books later.",
+      "opts": [
+        ["Snape let it be known that he is a werewolf", "He let it slip to the Slytherin students and by the next morning the whole school knew."],
+        ["Dumbledore fires him", "Quite the opposite: he asks him to stay."],
+        ["The Order of the Phoenix calls him back", "That organisation returns two books later."],
+        ["He leaves with Sirius", "Sirius flees alone, on Buckbeak."]
+      ]
+    },
+    {
+      "era": "Christmas",
+      "q": "Which broom does Harry receive, and who sends it?",
+      "a": 2,
+      "why": "He receives a Firebolt with no sender, McGonagall confiscates it to check it in case it was jinxed, and only at the end does it come out that Sirius sent it. The other brooms are all in the series but at other moments: the Nimbus 2000 was the first-year present and the Whomping Willow destroys it in this book, and the Nimbus 2001s are the ones Lucius bought for the Slytherin team.",
+      "opts": [
+        ["A Nimbus 2001, from Malfoy's father", "Lucius bought those for the Slytherin team in the previous book."],
+        ["A Nimbus 2000, from McGonagall", "That was in first year, and the Whomping Willow destroys it in this one."],
+        ["A Firebolt, with no sender", "It arrives anonymously, McGonagall confiscates it for safety, and only at the end is Sirius revealed as the sender."],
+        ["A Cleansweep 7, from the Weasleys", "That is the team's old broom; nobody gives him one."]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "Which team was Harry playing when he fell off his broom because of the dementors?",
+      "a": 1,
+      "why": "The fall happens in the match against Hufflepuff, under a ferocious storm, and Cedric Diggory catches the snitch without realising Harry had dropped. The Slytherin match is the expected confusion, but it is precisely the one postponed for weather and played later; against Ravenclaw he plays afterwards, already on the Firebolt.",
+      "opts": [
+        ["Slytherin", "The Slytherin match is postponed for weather and played later."],
+        ["Hufflepuff", "Under a ferocious storm, and Cedric Diggory catches the snitch without noticing the fall."],
+        ["Ravenclaw", "They play them afterwards, already with the Firebolt."],
+        ["He was not playing", "He was playing, and the fall happens mid-flight: Dumbledore breaks it before he hits the ground."]
+      ]
+    },
+    {
+      "era": "By the lake",
+      "q": "Who casts the Patronus that saves Harry and Sirius?",
+      "a": 3,
+      "why": "Harry casts it himself, from the other bank and from later in the same night, thanks to the Time-Turner. The key to the chapter is that he can do it because he has already seen himself do it: first he believes it was his father, because the Patronus is a stag, and that belief is what gives him the certainty to manage it afterwards. Sirius was too weak from the dementors and Dumbledore was not at the lake.",
+      "opts": [
+        ["James Potter", "That is what Harry believes at the time, because the Patronus takes the shape of a stag."],
+        ["Dumbledore", "Dumbledore is not at the lake that night: he is in the castle, buying time on purpose."],
+        ["Sirius", "He is far too weak from the dementors."],
+        ["Harry himself, travelling through time", "He can do it because he has already seen himself do it. That is the knot of the whole chapter."]
+      ]
+    },
+    {
+      "era": "Hogsmeade",
+      "q": "How does Harry get into the village without permission?",
+      "a": 0,
+      "why": "He goes through the hump of the one-eyed witch statue, which opens with “dissendium” and comes out in the cellar of Honeydukes, exactly as the map shows. The Whomping Willow passage exists but leads to the Shrieking Shack, which is in the village though boarded up from inside. Thestrals only appear in the fifth book.",
+      "opts": [
+        ["Through the hump of the one-eyed witch statue", "It opens with “dissendium” and comes out in the cellar of Honeydukes."],
+        ["Through the Whomping Willow", "That passage leads to the Shrieking Shack, not the village."],
+        ["Through the kitchens", "The elves have no way out to the grounds."],
+        ["In the thestral carriages", "Those only appear in the fifth book."]
+      ]
+    },
+    {
+      "era": "Last pages",
+      "q": "What does Sirius send Ron to make up for Scabbers?",
+      "a": 2,
+      "why": "Sirius sends him a tiny owl that Ginny names Pigwidgeon; Ron hates the name but it sticks, and he shortens it to Pig. The compensation makes sense because Scabbers, the rat he lost, turned out to be Peter Pettigrew. The other pets already exist and belong to other people: Errol is the family's old owl, Trevor is Neville's toad and Crookshanks is Hermione's cat.",
+      "opts": [
+        ["A brown owl Ron names Errol", "Errol is the Weasleys' old owl, and they already had him."],
+        ["A toad", "That is Trevor, and he belongs to Neville."],
+        ["A tiny owl, which Ginny names Pigwidgeon", "Ron hates the name but it sticks. He shortens it to Pig."],
+        ["A cat", "Crookshanks already fills that role, and he is Hermione's."]
+      ]
+    }
+  ]
+}

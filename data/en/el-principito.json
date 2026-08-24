@@ -1,0 +1,276 @@
+{
+  "slug": "el-principito",
+  "name": "The Little Prince",
+  "title": "The Little Prince · Ten questions",
+  "intro": "Ten questions on the book. One shot at each of them.",
+  "perfectNote": "Ten out of ten. Nothing to review.",
+  "ranks": [
+    {
+      "min": 0,
+      "label": "Grown-up",
+      "note": "You only saw the hat. There is a boa inside."
+    },
+    {
+      "min": 3,
+      "label": "The geographer",
+      "note": "You know the book exists and little else. Worth going to look."
+    },
+    {
+      "min": 5,
+      "label": "The explorer",
+      "note": "You have the big map; the details of the road are missing."
+    },
+    {
+      "min": 8,
+      "label": "Tamed",
+      "note": "You remember even the minor planets. Very solid."
+    },
+    {
+      "min": 10,
+      "label": "You see with the heart",
+      "note": "Ten out of ten. You have read this book more than once, and not as a child."
+    }
+  ],
+  "questions": [
+    {
+      "era": "Drawing number one",
+      "q": "What did the narrator's first childhood drawing show?",
+      "a": 2,
+      "why": "The book opens with that drawing precisely to state its thesis: grown-ups see a hat where there is a boa digesting an elephant. The narrator had to make a second sketch, this time with the elephant visible inside, because nobody understood the first. The plane and the mountain are impossible answers: the plane only arrives with his job as a pilot, many years later.",
+      "opts": [
+        [
+          "A hat",
+          "That is what every grown-up saw, and why he gave up painting."
+        ],
+        [
+          "A plane",
+          "His trade came later, not his first drawing."
+        ],
+        [
+          "A boa that had swallowed an elephant",
+          "He drew it from the outside and nobody understood. He had to make a second drawing with the elephant inside."
+        ],
+        [
+          "A mountain at sunset",
+          "It does not appear in the story. The first drawing showed an animal, and seen from the outside."
+        ]
+      ]
+    },
+    {
+      "era": "The meeting",
+      "q": "What does the little prince ask the pilot for the moment he sees him?",
+      "a": 1,
+      "why": "It is the first thing he says on appearing, before any greeting, and he repeats it until the pilot gives in. Water is a real request but a much later one, near the well. And neither the broken plane nor a ride home ever interests him: the plane means nothing to him, and he plans to return to his planet another way.",
+      "opts": [
+        [
+          "Water",
+          "The water comes much later, with the well."
+        ],
+        [
+          "To draw him a sheep",
+          "He repeats it until the pilot gives in. The first three attempts are rejected."
+        ],
+        [
+          "To fix his plane",
+          "The broken plane never interests him."
+        ],
+        [
+          "To take him to his planet",
+          "He never asks for that."
+        ]
+      ]
+    },
+    {
+      "era": "The meeting",
+      "q": "Which drawing of a sheep does he finally accept?",
+      "a": 3,
+      "why": "The pilot draws three sheep and the little prince rejects all three: one looks sickly, another turns out to be a ram with horns, the third too old. Worn out, he draws a box with three holes and says the sheep is inside; that is what delights him. The answer is not a sheep because the scene exists to show that he completes with imagination what the drawing does not show.",
+      "opts": [
+        [
+          "A sleeping sheep",
+          "He never draws one."
+        ],
+        [
+          "A very young sheep",
+          "Rejected: he says it looks ill."
+        ],
+        [
+          "A ram with horns",
+          "Rejected too, because it is not what he asked for."
+        ],
+        [
+          "A box with three holes",
+          "The pilot gives up and draws the box. The little prince is delighted: the sheep he wanted is inside."
+        ]
+      ]
+    },
+    {
+      "era": "The planet",
+      "q": "What is the name of the asteroid the little prince comes from?",
+      "a": 0,
+      "why": "The asteroid is B 612, and the book dwells on the detail that a Turkish astronomer discovered it and nobody believed him until he turned up dressed in European clothes. The other numbers do not appear in the story; B 325 is only the first of the planets he visits afterwards, not his own.",
+      "opts": [
+        [
+          "B 612",
+          "Discovered by a Turkish astronomer nobody believed until he dressed in European clothes."
+        ],
+        [
+          "B 325",
+          "That is the first of the planets he visits later, not his own."
+        ],
+        [
+          "A 774",
+          "That code does not exist in the book; the little prince's asteroid starts with a different letter."
+        ],
+        [
+          "C 108",
+          "It does not appear either. Every asteroid the book numbers carries the same initial letter."
+        ]
+      ]
+    },
+    {
+      "era": "The planet",
+      "q": "What is the great danger on his planet?",
+      "a": 2,
+      "why": "The danger is the baobabs: if a sprout is not pulled in time, the roots grow until they split the planet apart. The volcanoes exist, three of them, but he sweeps them out every morning, so they are housework rather than a threat. The loose sheep worries him because of the flower, not the planet, and sandstorms belong to the earthly desert, not his asteroid.",
+      "opts": [
+        [
+          "The volcanoes",
+          "He has three, and he cleans them every morning. More a chore than a threat."
+        ],
+        [
+          "The loose sheep",
+          "That worries him because of the flower, not the planet."
+        ],
+        [
+          "The baobabs",
+          "If the sprouts are not pulled in time, the roots end up bursting the whole planet."
+        ],
+        [
+          "The sandstorms",
+          "There are no storms: sand belongs to the desert on Earth."
+        ]
+      ]
+    },
+    {
+      "era": "The journey",
+      "q": "How many planets does he visit before reaching Earth?",
+      "a": 1,
+      "why": "He visits six before Earth, in this order: the king, the conceited man, the drunkard, the businessman, the lamplighter and the geographer. Seven is the number if you count Earth, and that is the trap in the question: Earth is the seventh stop, not the sixth.",
+      "opts": [
+        [
+          "Four",
+          "Two short."
+        ],
+        [
+          "Six",
+          "The king, the conceited man, the drunkard, the businessman, the lamplighter and the geographer. Earth is the seventh."
+        ],
+        [
+          "Seven",
+          "That would be the count including Earth."
+        ],
+        [
+          "Nine",
+          "He never gets that far."
+        ]
+      ]
+    },
+    {
+      "era": "The journey",
+      "q": "Which of the inhabitants strikes him as the only one who is not ridiculous?",
+      "a": 3,
+      "why": "The lamplighter is the only one he respects, because his work serves something other than himself, and the little prince thinks he could have been his friend. The other three fail for the opposite reason: the king only orders what was going to happen anyway, the businessman counts stars to declare them his, and the geographer writes about places he never set foot in.",
+      "opts": [
+        [
+          "The king",
+          "He rules over everything, but only gives orders that were going to be obeyed anyway."
+        ],
+        [
+          "The geographer",
+          "He writes about places he never saw, because travelling is for explorers."
+        ],
+        [
+          "The businessman",
+          "He spends his life counting stars so he can say they are his."
+        ],
+        [
+          "The lamplighter",
+          "The only one who tends to something other than himself. The little prince thinks he could have been his friend."
+        ]
+      ]
+    },
+    {
+      "era": "Earth",
+      "q": "Who does he meet first when he arrives in the desert?",
+      "a": 0,
+      "why": "Landing in the desert, the first he meets is the snake, who tells him it can return anyone to the land they came from. That line is the one that comes back at the end of the book, which is why the encounter has to be the first. The fox arrives much later, near the rose garden, and he only crosses paths with the pilot a year afterwards.",
+      "opts": [
+        [
+          "A snake",
+          "It tells him it can return anyone to the land they came from. That line comes back at the end."
+        ],
+        [
+          "The fox",
+          "He appears later, near the rose garden."
+        ],
+        [
+          "The pilot",
+          "He only meets the pilot a year later."
+        ],
+        [
+          "A three-petalled flower",
+          "He does find her, but she is not the first encounter."
+        ]
+      ]
+    },
+    {
+      "era": "The fox",
+      "q": "What is the secret the fox gives him?",
+      "a": 2,
+      "why": "The secret the fox confides is that what is essential is invisible to the eye and that one sees well only with the heart; the little prince repeats it so as not to forget. Taming and creating ties is what the fox teaches him before that, but it is not the line he calls his secret. And on time he tells him almost the opposite of the option offered: the time given to his rose is exactly what makes her matter.",
+      "opts": [
+        [
+          "That you must tame everyone",
+          "Taming is creating ties, but that is not the secret he confides."
+        ],
+        [
+          "That lost time never comes back",
+          "He says almost the opposite: the time lost on his rose is what makes her important."
+        ],
+        [
+          "That what is essential is invisible to the eye",
+          "One sees well only with the heart. It is the line the little prince repeats so as not to forget it."
+        ],
+        [
+          "That goodbyes always hurt",
+          "He cries at the parting, but he does not frame it as a secret."
+        ]
+      ]
+    },
+    {
+      "era": "The garden",
+      "q": "How many roses does he find in the garden that makes him cry?",
+      "a": 1,
+      "why": "There are five thousand roses, all identical to his own, and that is why he cries: he believed his flower was unique in the universe. The blow matters because of what follows, when the fox explains that his rose is unique after all — not for being different, but for the time he gave her. Smaller figures are not enough to produce that effect, and fifty thousand overshoots by a good margin.",
+      "opts": [
+        [
+          "A hundred",
+          "Many more than that."
+        ],
+        [
+          "Five thousand",
+          "All identical to his own. That is when he understands his flower was not unique in the universe."
+        ],
+        [
+          "A thousand",
+          "Falls short."
+        ],
+        [
+          "Fifty thousand",
+          "Overshoots by a good margin."
+        ]
+      ]
+    }
+  ]
+}

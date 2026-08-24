@@ -1,0 +1,256 @@
+{
+  "slug": "piedra-filosofal",
+  "name": "The Philosopher's Stone",
+  "title": "The Philosopher's Stone · Exam",
+  "intro": "20 questions. Where the book and the film disagree, the book wins.",
+  "perfectNote": "Twenty out of twenty. The house cup is yours.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "Ten points to Neville, and back to the book for you." },
+    { "min": 7, "label": "Dreadful", "note": "You stopped at the film, which cuts a good part of the book." },
+    { "min": 11, "label": "Acceptable", "note": "A pass: you have the main plot, not the details." },
+    { "min": 15, "label": "Exceeds Expectations", "note": "Very good year. A couple of numbers get away from you." },
+    { "min": 18, "label": "Outstanding", "note": "Vault 713, holly and phoenix feather. You know this book by heart." }
+  ],
+  "questions": [
+    {
+      "era": "The Dursleys",
+      "q": "What is the address of the Dursleys' house?",
+      "a": 1,
+      "why": "The house is number 4 Privet Drive, in Little Whinging, Surrey, and Harry sleeps in the cupboard under the stairs until the letters start arriving. The other addresses are real within the series but belong to other moments: 12 Grimmauld Place is the Order's headquarters in the fifth book, Spinner's End is Snape's house, and Magnolia Crescent is a street in the same neighbourhood Harry walks through, not where he lives.",
+      "opts": [
+        ["12 Grimmauld Place", "That one only turns up in the fifth book."],
+        ["4 Privet Drive", "In Little Whinging, Surrey. Harry sleeps in the cupboard under the stairs."],
+        ["Spinner's End", "That is Snape's house, and it comes up much later."],
+        ["Magnolia Crescent", "It exists in the neighbourhood, but it is not his house."]
+      ]
+    },
+    {
+      "era": "Diagon Alley",
+      "q": "What does Hagrid give Harry for his eleventh birthday?",
+      "a": 2,
+      "why": "Hagrid buys him Hedwig, a snowy owl, and says so himself: toads have gone out of fashion and cats make him sneeze. The other purchases from that day are real but they are not presents: the cauldron is required school equipment and the wand is chosen by Ollivander and paid for out of Harry's own vault. The broom is ruled out by the rules, because first years are not allowed one.",
+      "opts": [
+        ["A cauldron", "It does get bought, but as school equipment."],
+        ["His first wand", "Ollivander picks the wand, and Harry pays for it with his own money."],
+        ["A snowy owl", "Hedwig. Hagrid buys her because toads are out of fashion and cats make him sneeze."],
+        ["A broom", "First years are forbidden from owning a broom."]
+      ]
+    },
+    {
+      "era": "Gringotts",
+      "q": "Which vault does Hagrid take the mysterious package from?",
+      "a": 3,
+      "why": "The package comes out of vault 713, wrapped in brown paper, and Hagrid makes clear that nobody should ask what it is. The detail matters because that same vault is the one someone empties hours later, and the news turns up in the paper Harry reads later on. Vault 687 is Harry's own, the one holding what his parents left him.",
+      "opts": [
+        ["687", "That is Harry's vault, holding the fortune his parents left him."],
+        ["12", "Gringotts numbers its vaults, but that one never appears: the ones named in the book are 687 and 713."],
+        ["1000", "The deep vaults are not identified by round figures; the package comes out of a specific three-digit one."],
+        ["713", "A small package wrapped in brown paper. That same vault is emptied hours later, and it makes the paper."]
+      ]
+    },
+    {
+      "era": "Ollivander's",
+      "q": "What is Harry's wand made of?",
+      "a": 0,
+      "why": "Harry's wand is holly with a phoenix feather core, and Ollivander adds the detail that holds up the whole series: that phoenix gave only one other feather, and it sits in the wand that gave him his scar. That is why yew is tempting but wrong: yew is the wood of Voldemort's wand. Willow with unicorn is Hermione's, and dragon heartstring turns up in Ron's wand years later.",
+      "opts": [
+        ["Holly and phoenix feather", "The phoenix that gave that feather gave only one more, and it is in the wand that gave him his scar."],
+        ["Oak and unicorn hair", "Oak is not his wood. Unicorn hair is a real core, but it belongs to other wands, such as Hermione's."],
+        ["Willow and dragon heartstring", "Willow with unicorn is Hermione's; the dragon belongs to Ron's, later on."],
+        ["Yew and phoenix feather", "Yew is the wood of Voldemort's wand, not Harry's."]
+      ]
+    },
+    {
+      "era": "The Sorting",
+      "q": "Which house was the hat about to send him to?",
+      "a": 1,
+      "why": "The hat seriously considers Slytherin and tells him so: there he could become great. Harry begs it not to, and that plea is what settles the house, which is exactly the point Dumbledore reminds him of two books later. The option that he did not hesitate is the most wrong of all: he hesitates so long that the school nicknames him after it.",
+      "opts": [
+        ["Ravenclaw", "The hat does not even consider it: its whole doubt is between Gryffindor and Slytherin."],
+        ["Slytherin", "It tells him he could be great there. Harry begs it not to, and that weighs on the decision."],
+        ["Hufflepuff", "Also out of the discussion. The hat only weighs the two houses pulling Harry in opposite directions."],
+        ["It did not hesitate for a second", "Quite the opposite: it takes so long that he is later called the Hatstall."]
+      ]
+    },
+    {
+      "era": "Halloween",
+      "q": "Where do they find the mountain troll?",
+      "a": 2,
+      "why": "The troll turns up in the girls' bathroom, where Hermione was crying over what Ron had said about her, and the friendship of the three comes out of that. The dungeons are in the question because that is where Quirrell claimed to have seen it, a warning that turns out to be a manoeuvre to empty the castle. The Great Hall is cleared before the troll gets there, and the forest is out because the troll never leaves the building.",
+      "opts": [
+        ["In the dungeons", "That is where Quirrell saw it, or so he said."],
+        ["In the Great Hall", "The hall is cleared before it arrives."],
+        ["In the girls' bathroom", "Hermione was in there crying over what Ron had said about her. The three come out as friends."],
+        ["In the Forbidden Forest", "The troll never leaves the castle: it comes in through the dungeons and ends up in a first-floor bathroom."]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "What position does Harry play on the team?",
+      "a": 3,
+      "why": "Harry plays Seeker, the youngest in a century, and McGonagall signs him after watching him dive after Neville's Remembrall. The other positions exist on the same team, which is what makes them tempting: Fred and George are the Beaters, and Ron will be Keeper years later. Chaser is never his position.",
+      "opts": [
+        ["Keeper", "Ron will take that position, years later."],
+        ["Chaser", "Gryffindor's Chasers that year are Angelina Johnson, Katie Bell and Alicia Spinnet."],
+        ["Beater", "That would be Fred and George."],
+        ["Seeker", "The youngest in a century. McGonagall signs him after seeing him chase Neville's Remembrall."]
+      ]
+    },
+    {
+      "era": "Christmas",
+      "q": "What does Harry receive with no sender?",
+      "a": 0,
+      "why": "He receives his father's invisibility cloak, unsigned, with a note that only says to use it well; only much later does it come out that the sender was Dumbledore. The knitted jumper is a good distractor because he also gets one that Christmas, but from Mrs Weasley and with an obvious sender. The photo album is given to him by Hagrid at the end of the year, and the two-way mirror belongs to the fifth book.",
+      "opts": [
+        ["His father's invisibility cloak", "Dumbledore sends it with a note that only says to use it well."],
+        ["A photo album", "Hagrid gives him that one at the end of the year."],
+        ["A two-way mirror", "That turns up much later, in the fifth book."],
+        ["A knitted jumper", "He does get one, but from Mrs Weasley and with a very clear sender."]
+      ]
+    },
+    {
+      "era": "The mirror",
+      "q": "What does the Mirror of Erised show?",
+      "a": 2,
+      "why": "The Mirror of Erised shows the deepest desire of the heart, and the name gives it away: it is desire written backwards. Dumbledore makes clear that it shows nothing of the future and no objective truths, and that is where two of the options fall apart. Harry sees his dead family, but as a consequence of his own longing, not because the mirror summons the dead.",
+      "opts": [
+        ["The future", "Dumbledore makes clear it shows nothing of the future."],
+        ["The truth about whoever looks into it", "The mirror reveals no truths and judges nobody: it gives back what you want, even when it is impossible."],
+        ["The deepest desire of the heart", "And that is why it is dangerous: some have wasted away in front of it. Erised is desire spelled backwards."],
+        ["The dead of your family", "Harry sees his, but because that is what he wants most, not because the mirror calls up the dead."]
+      ]
+    },
+    {
+      "era": "The mirror",
+      "q": "What does Ron see when he looks into it?",
+      "a": 1,
+      "why": "Ron sees himself holding the cup, as Head Boy and Quidditch captain. The scene is built as an exact mirror of Harry's: one longs for the family he lost, the other longs to stand out above five older brothers. His family whole cannot appear because he already has it, and the mirror only shows what is missing.",
+      "opts": [
+        ["His whole family", "He has it, so he cannot long for it."],
+        ["Himself as Head Boy and captain, holding the cup", "The exact opposite of Harry: he wants to stand out above his brothers."],
+        ["A mountain of gold", "Money does matter to him, but that is not what shows up."],
+        ["Hermione", "That comes several books later. In first year Ron and Hermione barely tolerate each other."]
+      ]
+    },
+    {
+      "era": "The Forbidden Forest",
+      "q": "Why is Harry given detention in the forest at night?",
+      "a": 3,
+      "why": "The detention comes from smuggling out Hagrid's dragon: they are caught at dawn on the highest tower, and Draco ends up in detention too for spying on them. Flying without permission, which sounds like the graver offence, had in fact earned him a place on the Quidditch team. And they are never caught in the forbidden corridor at that point.",
+      "opts": [
+        ["For flying without permission", "That actually got him onto the Quidditch team."],
+        ["For going into the forbidden corridor", "They are never caught in there at that point."],
+        ["For fighting with Malfoy", "They do argue, but that is not the reason for the detention."],
+        ["For smuggling out Hagrid's dragon", "They are caught at dawn on the tower. Draco lands in detention too, for spying."]
+      ]
+    },
+    {
+      "era": "The Forbidden Forest",
+      "q": "Which centaur saves Harry from the hooded figure?",
+      "a": 0,
+      "why": "The centaur is Firenze, who carries him on his back out of the forest, a gesture that enrages the rest of the herd, who see it as lowering himself to being a horse. Bane is precisely the one who objects most, which is what makes him work as a false answer. Ronan is in the scene but only talks about the planets, and Magorian enters the series in later books.",
+      "opts": [
+        ["Firenze", "He carries him on his back, which enrages the other centaurs as lowering himself to a common horse."],
+        ["Bane", "He is the one who objects most to Firenze helping him."],
+        ["Ronan", "He appears, but limits himself to talking about the planets."],
+        ["Magorian", "That centaur comes on stage in later books."]
+      ]
+    },
+    {
+      "era": "The dragon",
+      "q": "What happens to Norbert?",
+      "a": 1,
+      "why": "Norbert is sent to Romania, to the dragon reserve where Charlie Weasley works, and the handover happens at night from the highest tower of the castle. Hiding him in the forest was never an option because he was growing far too fast and Hagrid lives in a wooden hut. The Ministry never gets involved, and escaping on his own contradicts the entire night operation the three of them put together.",
+      "opts": [
+        ["Hagrid hides him in the forest", "He grows far too fast for that."],
+        ["He is sent to Romania, to Charlie Weasley", "Charlie works at a dragon reserve there. They take him off the highest tower of the castle."],
+        ["Dumbledore hands him to the Ministry", "The Ministry never gets involved."],
+        ["He escapes on his own", "No: there is a whole night operation to get him out."]
+      ]
+    },
+    {
+      "era": "The tasks",
+      "q": "How do they get past the three-headed dog?",
+      "a": 2,
+      "why": "Fluffy is got past with music: he falls asleep the moment any tune plays. The detail matters twice over because Hagrid let it slip in conversation, and that is how Quirrell knew it too, which is how he gets there ahead of them. There is no food bait and no side passage, because the trapdoor is directly under the dog.",
+      "opts": [
+        ["With a stunning spell", "In first year they command no spell capable of dropping a dog that size."],
+        ["By feeding him", "Food does not distract Fluffy. Hagrid had already let slip that music is what puts him to sleep."],
+        ["With music", "Fluffy drops off as soon as anything plays. Hagrid let it slip, which is how Quirrell knew too."],
+        ["Through a side passage", "There is no alternative route: the trapdoor sits right under the three heads."]
+      ]
+    },
+    {
+      "era": "The tasks",
+      "q": "Who solves the potions riddle?",
+      "a": 3,
+      "why": "Hermione solves it, and the book underlines that it is not magic but pure logic, something she says most wizards are incapable of. Harry gets through the task, but he only drinks what she works out. Ron had already been left behind at the chess board, and smashing the bottles leads nowhere because the riddle requires drinking.",
+      "opts": [
+        ["Harry", "He gets through the task, but he does not crack it."],
+        ["Ron", "Ron had already been left behind, at the chess board."],
+        ["Nobody: they smash the bottles", "The bottles have to be drunk, not broken."],
+        ["Hermione", "It is not magic but pure logic, and she notes most wizards cannot manage it."]
+      ]
+    },
+    {
+      "era": "The tasks",
+      "q": "Who sacrifices themselves in the giant chess game?",
+      "a": 0,
+      "why": "Ron sacrifices himself: he takes the place of a knight and lets the queen strike him down so Harry can give checkmate. It is the only way to win the game, which makes finishing without losing a piece impossible. Hermione stays behind deliberately to look after Ron, and Harry has to go on because he is the one who must reach the mirror.",
+      "opts": [
+        ["Ron", "He puts himself in as a knight and lets the queen take him so Harry can give checkmate."],
+        ["Hermione", "She stays behind to look after Ron afterwards."],
+        ["Harry", "He is the one who has to go on."],
+        ["Nobody: they win without losing a piece", "It is a real game, with pieces that shatter the ones they take. There is no crossing that board without losing someone."]
+      ]
+    },
+    {
+      "era": "The final chamber",
+      "q": "Where was Voldemort hiding?",
+      "a": 1,
+      "why": "Voldemort was on the back of Quirrell's head, under the turban, and that explains two details the book had been planting: the smell of garlic and the fact that Quirrell never uncovered his head. It also explains why Harry's scar hurt whenever they stood back to back. That it was Snape is the trap the whole novel spends its time building.",
+      "opts": [
+        ["In the mirror", "The mirror only held the stone."],
+        ["On the back of Quirrell's head, under the turban", "Hence the garlic and the permanently wrapped head. Harry's scar hurt when they stood back to back."],
+        ["In the castle cellars", "The castle hides nothing of the kind. Voldemort was not hidden in a place but inside a person."],
+        ["Possessing Snape", "The whole novel pushes you towards that, and there is the trap."]
+      ]
+    },
+    {
+      "era": "The final chamber",
+      "q": "Why can Quirrell not touch Harry without burning?",
+      "a": 2,
+      "why": "Quirrell burns on touching him because of the protection Lily left by dying to save him: a sacrifice like that leaves a mark on Harry's skin, and Dumbledore explains it to him in the hospital wing. The scar is the visible sign of that night, not the cause of the protection. He is not wearing the cloak at that moment, and the stone defends nobody on its own.",
+      "opts": [
+        ["Because of the scar", "The scar is a consequence, not a cause."],
+        ["Because of the invisibility cloak", "He is not wearing it at that moment."],
+        ["Because of the protection his mother left by dying for him", "Love like that leaves a mark on the skin. Dumbledore explains it in the hospital wing."],
+        ["Because of the stone in his pocket", "The stone lengthens life, it does not protect against a touch. And Quirrell burns before Harry even has it."]
+      ]
+    },
+    {
+      "era": "The final chamber",
+      "q": "How does Harry get the stone out of the mirror?",
+      "a": 3,
+      "why": "The stone drops into his pocket because he wanted to find it, not use it: that was the enchantment Dumbledore put on the mirror, which only gives it to whoever has no intention of using it. That is why Quirrell could see it in the reflection but never reach it. The mirror never breaks, there is no password, and Dumbledore arrives once the confrontation is already over.",
+      "opts": [
+        ["By breaking the glass", "The mirror is left intact."],
+        ["By saying a password", "There is no password. The mirror's protection depends on the intent of whoever looks, not on a word."],
+        ["Dumbledore hands it to him", "Dumbledore arrives afterwards, when it is all over."],
+        ["Because he wanted to find it, not use it", "That was Dumbledore's enchantment: only someone with no intention of using it can get it. It drops into his pocket."]
+      ]
+    },
+    {
+      "era": "The final feast",
+      "q": "How many points does Dumbledore give Neville, and why do they weigh so much?",
+      "a": 0,
+      "why": "It is ten points, and those ten win Gryffindor the cup: Dumbledore gives them for standing up to his friends, which according to him takes more courage than standing up to an enemy. The figure of fifty belongs to Ron and Hermione, which makes the confusion reasonable, but the whole point of the scene is that the cup is decided by the smallest award of the night.",
+      "opts": [
+        ["Ten, and those ten win Gryffindor the cup", "For standing up to his friends, which he says is harder than standing up to an enemy."],
+        ["Fifty, tying with Slytherin", "Fifty go to Ron and Hermione; his are fewer and they decide everything."],
+        ["Five, changing nothing", "They change everything, and there are ten of them."],
+        ["None: Neville gets no points", "He does get them, and it is the most celebrated moment of the feast."]
+      ]
+    }
+  ]
+}
