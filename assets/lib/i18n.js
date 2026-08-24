@@ -37,8 +37,6 @@ const STRINGS = {
     "quiz.next": "Siguiente pregunta",
     "quiz.finish": "Ver mi resultado",
     "quiz.oneShot": "Una sola oportunidad · sin volver atrás",
-    "quiz.true": "Verdadero",
-    "quiz.false": "Falso",
     "quiz.untranslated": "Esta trivia todavía no está traducida: las preguntas siguen en español.",
     "quiz.score": "{n} aciertos",
     "quiz.streak": "racha de {n}",
@@ -96,6 +94,16 @@ const STRINGS = {
     "unit.seconds": "{n} s",
     "unit.minutes": "{n} min",
     "unit.minutesSeconds": "{m} min {s} s",
+
+    "foot.note": "Un proyecto abierto y sin fines de lucro.",
+    "foot.credits": "Créditos de imágenes",
+    "foot.source": "Código en GitHub",
+
+    "credits.title": "Créditos de imágenes",
+    "credits.lede": "Las portadas son el arte de cada obra, reproducido en baja resolución y solo para identificarla. Los derechos pertenecen a quien figura en cada línea; este sitio no reclama ninguno. Si representas a un titular y quieres que retiremos una imagen, escríbenos y se retira.",
+    "credits.author": "Derechos",
+    "credits.license": "Uso",
+    "credits.view": "Ver el original",
   },
 
   en: {
@@ -136,8 +144,6 @@ const STRINGS = {
     "quiz.next": "Next question",
     "quiz.finish": "See my result",
     "quiz.oneShot": "One shot only · no going back",
-    "quiz.true": "True",
-    "quiz.false": "False",
     "quiz.untranslated": "This quiz is not translated yet: the questions are still in Spanish.",
     "quiz.score": "{n} correct",
     "quiz.streak": "{n} in a row",
@@ -195,6 +201,16 @@ const STRINGS = {
     "unit.seconds": "{n}s",
     "unit.minutes": "{n} min",
     "unit.minutesSeconds": "{m}m {s}s",
+
+    "foot.note": "An open, non-commercial project.",
+    "foot.credits": "Image credits",
+    "foot.source": "Source on GitHub",
+
+    "credits.title": "Image credits",
+    "credits.lede": "The covers are each work\u2019s own artwork, reproduced at low resolution for identification only. Rights belong to the holder named on each line; this site claims none. If you represent a rights holder and want an image taken down, write to us and it comes down.",
+    "credits.author": "Rights",
+    "credits.license": "Use",
+    "credits.view": "View the original",
   },
 };
 

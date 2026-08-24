@@ -3,26 +3,15 @@ import { t } from "../lib/prefs.js";
 import { state, questionAt, questionCount, displayOrder, isLastQuestion } from "./state.js";
 
 const LETTERS = ["A", "B", "C", "D", "E", "F"];
-const LAYOUTS = { single: "opts", boolean: "opts pair", pair: "opts pair" };
 
 export function optionLabel(item, index) {
-  const given = item.opts?.[index]?.[0];
-  if (given) return given;
-  if (item.type === "boolean") return t(index === 0 ? "quiz.true" : "quiz.false");
-  return "";
+  return item.opts?.[index]?.[0] || "";
 }
 
 function prompt(item) {
-  const ask = h("div", { class: "ask" },
+  return h("div", { class: "ask" },
     h("p", { class: "chip anim-fade" }, icon("book", { size: 14 }), h("span", { text: item.era })),
     h("h1", { class: "question anim-rise", text: item.q }));
-
-  if (item.image) {
-    ask.append(h("figure", { class: "qfigure anim-fade" },
-      h("img", { src: `../${item.image.src}`, alt: item.image.alt || "", loading: "lazy" }),
-      item.image.credit && h("figcaption", { class: "qcredit", text: item.image.credit })));
-  }
-  return ask;
 }
 
 function optionButton(item, dataIndex, slot, onPick) {
@@ -43,7 +32,7 @@ export function renderQuestion(host, { onPick }) {
   const item = questionAt(state.index);
 
   const options = h("div", {
-    class: `${LAYOUTS[item.type] || LAYOUTS.single} stagger`,
+    class: "opts stagger",
     role: "group",
     "aria-label": t("quiz.progress", { done: state.index + 1, total: questionCount() }),
   }, displayOrder(state.index).map((dataIndex, slot) => optionButton(item, dataIndex, slot, onPick)));
@@ -51,7 +40,7 @@ export function renderQuestion(host, { onPick }) {
   const answers = h("div", { class: "answers" }, options,
     h("p", { class: "foot", text: t("quiz.oneShot") }));
 
-  replace(host, h("div", { class: `qa${item.image ? " has-media" : ""}` }, prompt(item), answers));
+  replace(host, h("div", { class: "qa" }, prompt(item), answers));
 }
 
 export function revealAnswer(host, chosen, { onAdvance }) {

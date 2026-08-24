@@ -134,10 +134,24 @@ tools/gen_themes.py     # add "<slug>": "#RRGGBB" to BRANDS
 # 3. Register the catalogue entry
 tools/gen_catalog.py     # add the bilingual name and blurb to ENTRIES
 
-# 4. Regenerate
+# 4. Drop the cover artwork in, and credit it
+assets/img/covers/<slug>.jpg
+data/credits.json        # what it is, who holds the rights, the basis, the source
+
+# 5. Regenerate
 python3 tools/gen_themes.py
 python3 tools/gen_catalog.py
 ```
+
+The cover is picked up by filename, so no code change registers it. It is shown
+whole rather than cropped, so a portrait book cover and a square album sleeve
+both work. `gen_catalog.py` refuses to build a cover with no entry in
+`data/credits.json`.
+
+**A cover must not answer a question.** It is seen on the home page before the
+round starts, so a photograph of the city the band formed in gives away the
+question that asks it. Check the cover against the question list, not just
+against the subject.
 
 The hue can be any colour with character: `gen_themes.py` pushes it darker or
 lighter until it clears 4.5:1 against the background it will sit on, once for the
@@ -147,7 +161,8 @@ ship.
 ## 6. Check before shipping
 
 ```bash
-python3 tools/check_quizzes.py <slug>  # exits non-zero if anything is wrong
+python3 tools/check_quizzes.py <slug>  # the content
+python3 tools/check_assets.py          # the front-end, including the cover
 python3 tools/weak_notes.py <slug>     # notes too short to teach anything
 python3 -m http.server 4173            # then play the whole thing once
 ```
@@ -183,11 +198,9 @@ It cannot read meaning, so play it end to end and look for:
   "questions": [
     {
       "era": "Section or chapter",
-      "type": "single",
       "q": "The question?",
       "a": 2,
       "why": "Why the correct one is correct, why the tempting one is tempting, and what it leads to.",
-      "image": { "src": "assets/img/example.jpg", "alt": "…", "credit": "…" },
       "opts": [
         ["Option A", "What it actually is, and why it is not the answer here."],
         ["Option B", "What it actually is, and why it is not the answer here."],
@@ -199,5 +212,4 @@ It cannot read meaning, so play it end to end and look for:
 }
 ```
 
-`a` is the index of the correct option in this array, before shuffling. `type`
-(`single`, `pair`, `boolean`) and `image` are optional.
+`a` is the index of the correct option in this array, before shuffling.
