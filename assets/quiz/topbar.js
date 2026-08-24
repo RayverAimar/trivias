@@ -46,3 +46,12 @@ export function paintClock() {
   const node = document.getElementById("timer-value");
   if (node) node.textContent = clock(elapsedMs());
 }
+
+export function bumpScore(good) {
+  const chip = document.querySelector(good ? ".score-chip" : ".step");
+  if (!chip) return;
+  chip.classList.remove("anim-pop");
+  // Reading the offset forces the restart of an animation that is already applied.
+  void chip.offsetWidth;
+  chip.classList.add("anim-pop");
+}

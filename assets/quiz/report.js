@@ -1,4 +1,4 @@
-import { h, icon, replace } from "../lib/dom.js";
+import { h, icon, replace, stagger } from "../lib/dom.js";
 import { t } from "../lib/prefs.js";
 import { clock, percent, seconds, pad2 } from "../lib/format.js";
 import { recordAttempt, historyFor } from "../lib/history.js";
@@ -50,18 +50,18 @@ function reviewCard({ index, picked }) {
 
 function resultCard(count, scoreNode, perfect) {
   const tier = tierFor(state.hits);
-  return h("section", { class: `result panel anim-rise${perfect ? " is-perfect" : ""}` },
+  return h("section", { class: `result panel${perfect ? " is-perfect" : ""}` },
     h("div", { class: "result-main" },
       h("p", { class: "score" }, scoreNode, h("span", { class: "score-total", text: `/ ${pad2(count)}` })),
       h("div", { class: "rank" },
         h("h1", { class: "rank-label", text: tier.label }),
         h("p", { class: "rank-note", text: tier.note })),
       shareTrigger()),
-    h("div", { class: "stats" },
+    stagger(h("div", { class: "stats stagger" },
       statTile("clock", t("report.time"), clock(state.elapsed)),
       statTile("percent", t("report.accuracy"), percent(state.hits, count)),
       statTile("bars", t("report.perQuestion"), seconds(state.elapsed / 1000 / count)),
-      statTile("bolt", t("report.streak"), String(bestStreak()))));
+      statTile("bolt", t("report.streak"), String(bestStreak())))));
 }
 
 function answerStrip() {
@@ -90,7 +90,7 @@ export function renderReport(host, slug, { onRestart }) {
   if (state.attempt === null) state.attempt = recordAttempt(slug, state.hits, count);
 
   const scoreNode = h("span", { class: "score-hit", text: pad2(0) });
-  const report = h("div", { class: "report" }, resultCard(count, scoreNode, perfect), answerStrip());
+  const report = h("div", { class: "report stagger" }, resultCard(count, scoreNode, perfect), answerStrip());
 
   if (perfect) {
     report.append(h("p", { class: "perfect" },
@@ -112,7 +112,7 @@ export function renderReport(host, slug, { onRestart }) {
         icon("replay", { size: 17 }), h("span", { text: t("report.again") })),
       h("a", { class: "btn btn-ghost", href: "../", text: t("report.others") })));
 
-  replace(host, report);
+  replace(host, stagger(report));
   countUp(scoreNode, state.hits);
   return perfect;
 }

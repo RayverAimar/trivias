@@ -25,7 +25,7 @@ export function markAnswered(index, good) {
   const seg = segments[index];
   if (!seg) return;
   seg.classList.remove("now");
-  seg.classList.add(good ? "hit" : "miss");
+  seg.classList.add(good ? "hit" : "miss", "just");
 }
 
 export function markCurrent() {

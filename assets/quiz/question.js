@@ -1,4 +1,4 @@
-import { h, icon, replace } from "../lib/dom.js";
+import { h, icon, replace, stagger } from "../lib/dom.js";
 import { t } from "../lib/prefs.js";
 import { state, questionAt, questionCount, displayOrder, isLastQuestion } from "./state.js";
 

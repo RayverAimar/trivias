@@ -87,3 +87,22 @@ export function replace(node, ...children) {
 export function toTop() {
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
+
+export function reducedMotion() {
+  return matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+// Crossfades the outgoing screen where the browser supports it; everywhere else
+// the swap is instant and the incoming content animates on its own.
+export function transition(update) {
+  if (!document.startViewTransition || reducedMotion()) {
+    update();
+    return;
+  }
+  document.startViewTransition(update);
+}
+
+export function stagger(node) {
+  [...node.children].forEach((child, i) => child.style.setProperty("--i", i));
+  return node;
+}

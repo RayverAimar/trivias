@@ -215,6 +215,8 @@ img{max-width:100%;display:block}
 .seg.now{background:var(--accent)}
 .seg.hit{background:var(--right)}
 .seg.miss{background:var(--wrong)}
+.seg.just{animation:seg-pop var(--dur) var(--ease-spring) both}
+@keyframes seg-pop{0%{transform:scaleY(1)}45%{transform:scaleY(2.6)}100%{transform:scaleY(1)}}
 .track-tall .seg{height:26px;border-radius:5px}
 
 .stat{display:flex;flex-direction:column;gap:.25rem;padding:1rem;background:var(--bg-alt);border-radius:var(--r-md)}
@@ -257,6 +259,13 @@ img{max-width:100%;display:block}
   /* Touch devices get no hover state; the pressed state carries the feedback. */
   .option:hover:not(:disabled),.card:hover{background:var(--surface);border-color:var(--line-strong);transform:none;box-shadow:none}
 }
+
+/* The stage owns the crossfade so the sticky top bar does not fade with it. */
+.stage{view-transition-name:stage}
+::view-transition-old(root),::view-transition-new(root){animation:none}
+::view-transition-group(stage){animation-duration:var(--dur-enter)}
+::view-transition-old(stage){animation:fade var(--dur) var(--ease-snap) reverse both}
+::view-transition-new(stage){animation:fade var(--dur-enter) var(--ease-out) both}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

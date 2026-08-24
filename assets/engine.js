@@ -1,4 +1,4 @@
-import { h, icon, replace, toTop } from "./lib/dom.js";
+import { h, icon, replace, toTop, transition } from "./lib/dom.js";
 import { prefs, t, onPrefsChange } from "./lib/prefs.js";
 import { FALLBACK } from "./lib/i18n.js";
 import { renderChrome, homeLink, toolbar } from "./lib/chrome.js";
@@ -9,7 +9,7 @@ import {
   inProgress, resetRun, restoreRun, scoreAnswer,
 } from "./quiz/state.js";
 import { buildTrack, clearTrack, markAnswered, markCurrent } from "./quiz/progress.js";
-import { renderTopbar, paintClock } from "./quiz/topbar.js";
+import { renderTopbar, paintClock, bumpScore } from "./quiz/topbar.js";
 import { renderQuestion, revealAnswer } from "./quiz/question.js";
 import { renderReport } from "./quiz/report.js";
 
@@ -60,13 +60,15 @@ function chrome() {
 }
 
 function showQuestion() {
-  state.view = "question";
-  state.answered = null;
-  renderQuestion(stage, { onPick: answer });
-  chrome();
-  markCurrent();
-  languageNotice();
-  startClock();
+  transition(() => {
+    state.view = "question";
+    state.answered = null;
+    renderQuestion(stage, { onPick: answer });
+    chrome();
+    markCurrent();
+    languageNotice();
+    startClock();
+  });
 }
 
 function answer(chosen) {
@@ -75,6 +77,7 @@ function answer(chosen) {
   buzz(good ? BUZZ_RIGHT : BUZZ_WRONG);
   markAnswered(state.index, good);
   showAnswer(chosen);
+  bumpScore(good);
   persist();
 }
 
@@ -96,17 +99,19 @@ function advance() {
 }
 
 function showReport() {
-  state.view = "report";
   stopClock();
   clear(slug);
-  const perfect = renderReport(stage, slug, { onRestart: confirmRestart });
-  chrome();
-  markCurrent();
-  buzz(perfect ? BUZZ_PERFECT : BUZZ_DONE);
-  document.title = t("report.title", {
-    hits: String(state.hits).padStart(2, "0"),
-    total: String(questionCount()).padStart(2, "0"),
-    name: state.data.name,
+  transition(() => {
+    state.view = "report";
+    const perfect = renderReport(stage, slug, { onRestart: confirmRestart });
+    chrome();
+    markCurrent();
+    buzz(perfect ? BUZZ_PERFECT : BUZZ_DONE);
+    document.title = t("report.title", {
+      hits: String(state.hits).padStart(2, "0"),
+      total: String(questionCount()).padStart(2, "0"),
+      name: state.data.name,
+    });
   });
   toTop();
 }
