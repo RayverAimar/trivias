@@ -20,6 +20,26 @@ MIN_CONTRAST = 4.5
 # Classes the stylesheet defines for markup the browser or an author supplies.
 EXTERNAL_CLASSES = {"stagger", "anim-fade", "anim-rise", "anim-pop", "just", "hit", "miss"}
 
+# Every pair of tokens that ends up as text on a background, with what it is, so
+# a palette edit cannot quietly drop a note below the readable floor.
+TEXT_PAIRS = [
+    ("nota de una opción correcta", "--right-fg", "--right-soft"),
+    ("nota de una opción errada", "--wrong-fg", "--wrong-soft"),
+    ("veredicto de acierto", "--right", "--right-soft"),
+    ("veredicto de error", "--wrong", "--wrong-soft"),
+    ("letra de una opción acertada", "--bg", "--right"),
+    ("letra de una opción errada", "--bg", "--wrong"),
+    ("nota de una opción sin responder", "--fg-soft", "--surface"),
+    ("nota de una opción descartada", "--fg-dim", "--surface"),
+    ("texto de una opción descartada", "--fg-mid", "--surface"),
+    ("texto de una opción", "--fg", "--surface"),
+    ("explicación del porqué", "--fg-mid", "--surface"),
+    ("meta de una tarjeta", "--fg-dim", "--surface"),
+    ("numeración del repaso", "--fg-faint", "--surface"),
+    ("nota de rango", "--fg-soft", "--bg"),
+    ("cuerpo sobre el fondo", "--fg", "--bg"),
+]
+
 
 def read(paths):
     return {path: path.read_text(encoding="utf-8") for path in paths}
@@ -175,6 +195,27 @@ def check_links(problems):
                 problems.append(f"{path.relative_to(ROOT)}: {href} no existe")
 
 
+def palettes():
+    text = (ROOT / "assets/tokens.css").read_text(encoding="utf-8")
+    dark_at = text.index(''':root[data-theme="dark"]''')
+    def values(block):
+        return dict(re.findall(r"(--[\w-]+)\s*:\s*(#[0-9A-Fa-f]{6})", block))
+    light = values(text[text.index(":root{"):dark_at])
+    return {"claro": light, "oscuro": {**light, **values(text[dark_at:])}}
+
+
+def check_text_contrast(problems):
+    for theme, palette in palettes().items():
+        for label, ink, ground in TEXT_PAIRS:
+            if ink not in palette or ground not in palette:
+                problems.append(f"tema {theme}: falta {ink if ink not in palette else ground}")
+                continue
+            ratio = contrast(palette[ink], palette[ground])
+            if ratio < MIN_CONTRAST:
+                problems.append(
+                    f"tema {theme}: {label} queda en {ratio:.2f}:1 ({ink} sobre {ground})")
+
+
 def check_covers(problems):
     catalog = json.loads((ROOT / "data/catalog.json").read_text(encoding="utf-8"))
     credits = json.loads((ROOT / "data/credits.json").read_text(encoding="utf-8"))
@@ -191,16 +232,15 @@ def check_covers(problems):
         for field in ("subject", "author", "license", "source"):
             if not credit.get(field):
                 problems.append(f"{item['slug']}: la atribución no dice {field}")
-        # The title sits on a solid --cover-bg plate, so this pair is the contrast
-        # the reader actually gets, whatever the photograph does behind it.
         ratio = contrast(item["coverInk"], item["coverBg"])
         if ratio < MIN_CONTRAST:
-            problems.append(f"{item['slug']}: el título queda en {ratio:.2f}:1 sobre su portada")
+            problems.append(f"{item['slug']}: la etiqueta queda en {ratio:.2f}:1 sobre su portada")
 
 
 def main():
     problems = []
-    for check in (check_classes, check_icons, check_strings, check_links, check_covers):
+    for check in (check_classes, check_icons, check_strings, check_links,
+                  check_text_contrast, check_covers):
         check(problems)
     print(f"{len(CSS) + len(JS) + len(HTML)} archivos revisados, {len(problems)} problemas")
     for problem in problems:

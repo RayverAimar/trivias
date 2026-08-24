@@ -73,6 +73,7 @@ img{max-width:100%;display:block}
   background:color-mix(in oklab,var(--fg) 42%,transparent);
   animation:fade var(--dur) var(--ease-out) both;
 }
+.dialog-card:focus{outline:none}
 .dialog-card{
   width:100%;max-width:26rem;max-height:calc(100dvh - 2 * var(--gutter));overflow-y:auto;
   display:flex;flex-direction:column;gap:1rem;
@@ -208,7 +209,9 @@ img{max-width:100%;display:block}
 .option.wrong .option-key{background:var(--wrong);color:var(--bg)}
 .option.wrong .verdict{color:var(--wrong)}
 .option.wrong .option-note{color:var(--wrong-fg)}
-.option.muted{opacity:.55}
+.option.muted{border-color:var(--line-soft)}
+.option.muted .option-text{color:var(--fg-mid)}
+.option.muted .option-note{color:var(--fg-dim)}
 
 .callout{display:flex;flex-direction:column;gap:.5625rem;padding:1.125rem 1.25rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md)}
 .callout-head{display:flex;align-items:center;gap:.5rem;color:var(--accent);font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase}
@@ -247,7 +250,8 @@ img{max-width:100%;display:block}
   .home-label{display:inline}
   .step{display:inline}
   .topbar-right{gap:.875rem}
-  .dialog-card{padding:1.5rem}
+  .dialog-card:focus{outline:none}
+.dialog-card{padding:1.5rem}
   .dialog-veil{align-items:center}
   .dialog-actions,.resume-actions{flex-direction:row;justify-content:flex-end}
   .dialog-actions .btn,.resume-actions .btn{width:auto}
@@ -285,3 +289,8 @@ img{max-width:100%;display:block}
 .footlinks{display:flex;gap:1.25rem;font-size:var(--step--1);font-weight:500}
 .footlinks a{color:var(--fg-soft);text-decoration:none;border-bottom:1px solid var(--line)}
 .footlinks a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+
+.sr-only{
+  position:absolute;width:1px;height:1px;overflow:hidden;
+  clip-path:inset(50%);white-space:nowrap;
+}
