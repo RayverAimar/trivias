@@ -104,6 +104,10 @@ const STRINGS = {
     "credits.author": "Derechos",
     "credits.license": "Uso",
     "credits.view": "Ver el original",
+
+    "a11y.right": "Correcto. {answer}.",
+    "a11y.wrong": "Incorrecto. Elegiste {chosen}. La respuesta era {answer}.",
+    "a11y.done": "Examen terminado. {hits} de {total}.",
   },
 
   en: {
@@ -211,6 +215,10 @@ const STRINGS = {
     "credits.author": "Rights",
     "credits.license": "Use",
     "credits.view": "View the original",
+
+    "a11y.right": "Correct. {answer}.",
+    "a11y.wrong": "Wrong. You picked {chosen}. The answer was {answer}.",
+    "a11y.done": "Exam over. {hits} out of {total}.",
   },
 };
 

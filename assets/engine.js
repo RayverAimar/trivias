@@ -10,7 +10,7 @@ import {
 } from "./quiz/state.js";
 import { buildTrack, clearTrack, markAnswered, markCurrent } from "./quiz/progress.js";
 import { renderTopbar, paintClock, bumpScore } from "./quiz/topbar.js";
-import { renderQuestion, revealAnswer } from "./quiz/question.js";
+import { optionLabel, renderQuestion, revealAnswer } from "./quiz/question.js";
 import { renderReport } from "./quiz/report.js";
 
 const OPTION_KEYS = new Map(
@@ -24,6 +24,7 @@ const BUZZ_PERFECT = [20, 60, 20, 60, 30];
 const topbar = document.getElementById("topbar");
 const progress = document.getElementById("progress");
 const stage = document.getElementById("stage");
+const say = document.getElementById("say");
 
 const slug = new URLSearchParams(location.search).get("t") || "";
 const validSlug = /^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug);
@@ -34,6 +35,12 @@ let leaving = false;
 
 function buzz(pattern) {
   if (navigator.vibrate) navigator.vibrate(pattern);
+}
+
+// The outcome is announced on its own, because a live region around the whole
+// screen would read the question and all four options back on every change.
+function announce(message) {
+  say.textContent = message;
 }
 
 function startClock() {
@@ -71,11 +78,13 @@ function showQuestion() {
   transition(() => {
     state.view = "question";
     state.answered = null;
+    announce("");
     renderQuestion(stage, { onPick: answer });
     chrome();
     markCurrent();
     languageNotice();
     startClock();
+    stage.querySelector(".question")?.focus({ preventScroll: true });
   });
 }
 
@@ -86,6 +95,10 @@ function answer(chosen) {
   markAnswered(state.index, good);
   showAnswer(chosen);
   bumpScore(good);
+  const item = questionAt(state.index);
+  announce(good
+    ? t("a11y.right", { answer: optionLabel(item, item.a) })
+    : t("a11y.wrong", { chosen: optionLabel(item, chosen), answer: optionLabel(item, item.a) }));
   persist();
 }
 
@@ -115,6 +128,7 @@ function showReport() {
     chrome();
     markCurrent();
     buzz(perfect ? BUZZ_PERFECT : BUZZ_DONE);
+    announce(t("a11y.done", { hits: state.hits, total: questionCount() }));
     document.title = t("report.title", {
       hits: String(state.hits).padStart(2, "0"),
       total: String(questionCount()).padStart(2, "0"),

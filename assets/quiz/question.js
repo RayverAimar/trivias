@@ -11,7 +11,7 @@ export function optionLabel(item, index) {
 function prompt(item) {
   return h("div", { class: "ask" },
     h("p", { class: "chip anim-fade" }, icon("book", { size: 14 }), h("span", { text: item.era })),
-    h("h1", { class: "question anim-rise", text: item.q }));
+    h("h1", { class: "question anim-rise", text: item.q, tabindex: "-1" }));
 }
 
 function optionButton(item, dataIndex, slot, onPick) {
