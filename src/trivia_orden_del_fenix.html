@@ -1,0 +1,356 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Orden del Fénix · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --deep:#1a1420;
+    --deep-2:#150f1a;
+    --ink:#e8e0ea;
+    --dim:#968a9e;
+    --pink:#e08bb4;
+    --pink-ink:#2c0f1d;
+    --blood:#c9525f;
+    --line:rgba(232,224,234,.14);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--deep);
+    background-image:
+      radial-gradient(90% 55% at 15% -8%, rgba(224,139,180,.14), transparent 62%),
+      radial-gradient(110% 65% at 95% 105%, rgba(201,82,95,.10), transparent 62%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);margin:0 0 10px}
+  h1{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(29px,7.8vw,42px);line-height:1.02;margin:0}
+  h1 em{font-style:italic;font-weight:400;color:var(--pink)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+  .marks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .mark{width:14px;height:14px;border-radius:50%;border:1px solid rgba(232,224,234,.25);background:transparent;transition:background .3s ease,box-shadow .3s ease}
+  .mark.hit{background:var(--pink);border-color:var(--pink);box-shadow:0 0 9px rgba(224,139,180,.45)}
+  .mark.miss{background:transparent;border-color:var(--blood)}
+  .mark.now{border-color:var(--ink);animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.4}}
+  .counter{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between}
+  .q-era{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .q-text{font-family:'Spectral',Georgia,serif;font-weight:600;font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px}
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{display:block;width:100%;text-align:left;cursor:pointer;background:var(--deep-2);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:13px 14px;font:inherit;font-size:15px;transition:border-color .15s ease,background .15s ease}
+  .opt:hover:not(:disabled){border-color:rgba(224,139,180,.55)}
+  .opt:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:var(--dim);margin-right:9px}
+  .opt.correct{border-color:var(--pink);background:rgba(224,139,180,.12)}
+  .opt.correct .letter{color:var(--pink)}
+  .opt.wrong{border-color:var(--blood);background:rgba(201,82,95,.10)}
+  .opt.wrong .letter{color:var(--blood)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#f2ccdf}
+  .verdict{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:5px}
+  .opt.correct .verdict{color:var(--pink)}
+  .opt.wrong .verdict{color:var(--blood)}
+  .next{margin-top:20px;width:100%;cursor:pointer;background:var(--pink);color:var(--pink-ink);border:0;border-radius:2px;padding:14px;font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px}
+  .next:hover{background:#eba2c3}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--pink)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--blood);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--pink)}
+  .all-good{color:var(--pink);font-size:14px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Quinto curso · basado en el libro</p>
+    <h1>Harry Potter y la<br><em>Orden del Fénix</em></h1>
+    <p class="sub">20 preguntas. El libro más largo de la saga, y el que más recortó el cine.</p>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "Little Whinging",
+    q: "¿Qué obliga a Harry a usar magia frente a un muggle en verano?",
+    a: 2,
+    opts: [
+      ["Un mortífago", "No aparece ninguno en el callejón."],
+      ["Un boggart", "No hay boggarts ese verano."],
+      ["Dos dementores que atacan a Dudley", "Conjura un patronus para salvarlo, y el Ministerio lo usa como excusa para expulsarlo."],
+      ["Un inferi", "Esas criaturas llegan un libro más tarde."]
+    ]
+  },
+  {
+    era: "Little Whinging",
+    q: "¿Qué resulta ser la señora Figg, la vecina de los gatos?",
+    a: 0,
+    opts: [
+      ["Una squib que vigilaba a Harry", "Nació en familia mágica pero sin poderes. Dumbledore la puso ahí desde el principio, y declara en el juicio."],
+      ["Una bruja del Ministerio", "No trabaja para el Ministerio."],
+      ["Una animaga", "No lo es."],
+      ["Una muggle común", "Eso creía Harry desde chico, y ahí está la sorpresa."]
+    ]
+  },
+  {
+    era: "La sede",
+    q: "¿Dónde está el cuartel general de la Orden?",
+    a: 1,
+    opts: [
+      ["En La Madriguera", "Es la casa de los Weasley, no la sede."],
+      ["En Grimmauld Place número 12", "La casa familiar de los Black, que Sirius odia y hereda. Está oculta por el encantamiento fidelio."],
+      ["En Hogsmeade", "No hay sede allí."],
+      ["Bajo el Ministerio", "Sería el peor escondite posible."]
+    ]
+  },
+  {
+    era: "Hogwarts",
+    q: "¿Qué castigo le impone Umbridge a Harry?",
+    a: 3,
+    opts: [
+      ["Limpiar calderos", "Ese es el estilo de Snape."],
+      ["Ir al bosque prohibido", "No lo manda ahí."],
+      ["Copiar líneas en un pergamino común", "Casi, pero el detalle importa."],
+      ["Escribir con una pluma que graba en su piel", "«No debo decir mentiras», escrito con su propia sangre. La cicatriz le queda en el dorso de la mano."]
+    ]
+  },
+  {
+    era: "La resistencia",
+    q: "¿Quién propone el nombre «Ejército de Dumbledore»?",
+    a: 2,
+    opts: [
+      ["Hermione", "Ella organiza todo y hechiza la lista, pero el nombre no es suyo."],
+      ["Harry", "Se resiste bastante a que lleve ese aire."],
+      ["Ginny", "Dice que es justo lo que más teme el Ministerio, así que mejor usarlo."],
+      ["Neville", "Se suma con entusiasmo, pero no lo bautiza."]
+    ]
+  },
+  {
+    era: "La resistencia",
+    q: "¿Cómo se enteran de las reuniones los miembros del ED?",
+    a: 1,
+    opts: [
+      ["Por lechuza", "Demasiado fácil de interceptar."],
+      ["Con galeones falsos encantados", "Hermione les aplica un encantamiento protaico: al cambiar el suyo, cambian todos con la fecha."],
+      ["Por el mapa del merodeador", "El mapa sirve para otras cosas."],
+      ["Con patronus", "Esa técnica se usa después, entre miembros de la Orden."]
+    ]
+  },
+  {
+    era: "La resistencia",
+    q: "¿Quién delata al Ejército de Dumbledore?",
+    a: 0,
+    opts: [
+      ["Marietta Edgecombe", "La amiga de Cho. El maleficio de Hermione le deja escrita la palabra en la cara durante meses."],
+      ["Cho Chang", "Harry sospecha de ella y eso destroza lo que había entre los dos, pero no fue ella."],
+      ["Zacharias Smith", "Desconfía todo el tiempo, sin llegar a delatar."],
+      ["Nadie: los descubren por casualidad", "Hubo delación, y con nombre propio."]
+    ]
+  },
+  {
+    era: "Criaturas",
+    q: "¿Quiénes pueden ver a los thestrals?",
+    a: 3,
+    opts: [
+      ["Solo los magos oscuros", "Nada que ver con la magia oscura."],
+      ["Los que tienen sangre mágica pura", "El linaje no interviene."],
+      ["Solo los adultos", "La edad tampoco."],
+      ["Quienes vieron morir a alguien y lo asimilaron", "Harry empieza a verlos por Cedric. Luna los ve desde chica, por su madre."]
+    ]
+  },
+  {
+    era: "La prensa",
+    q: "¿Dónde se publica la entrevista donde Harry cuenta lo que pasó de verdad?",
+    a: 1,
+    opts: [
+      ["En El Profeta", "El Profeta se dedica todo el año a desacreditarlo."],
+      ["En El Quisquilloso", "La revista del padre de Luna. La escribe Rita Skeeter gratis, presionada por Hermione."],
+      ["En Corazón de Bruja", "Publica chismes sobre él, no la entrevista."],
+      ["En un panfleto del ED", "No imprimen nada."]
+    ]
+  },
+  {
+    era: "El pasado",
+    q: "¿Qué ve Harry en el peor recuerdo de Snape?",
+    a: 2,
+    opts: [
+      ["A Snape torturando a un compañero", "Es el humillado, no el que humilla."],
+      ["A Lily besando a James", "Lily aparece, pero defendiendo a Snape."],
+      ["A su padre humillando a Snape junto al lago", "James lo cuelga cabeza abajo delante de todos, y Snape llama sangre sucia a Lily. Harry queda destrozado."],
+      ["A Voldemort reclutándolo", "Eso no está en ese recuerdo."]
+    ]
+  },
+  {
+    era: "Ocluir la mente",
+    q: "¿Qué le enseña Snape a Harry en clases privadas?",
+    a: 0,
+    opts: [
+      ["Oclumancia", "El arte de cerrar la mente a las intrusiones. Las clases terminan pésimo cuando Harry espía el pensadero."],
+      ["Legeremancia", "Es lo contrario, y es lo que Snape practica sobre él."],
+      ["A conjurar un patronus", "Eso se lo enseñó Lupin en tercer año."],
+      ["Aparición", "Las clases de aparición son en sexto año."]
+    ]
+  },
+  {
+    era: "Los gemelos",
+    q: "¿Cómo se van Fred y George del colegio?",
+    a: 1,
+    opts: [
+      ["Con el Ford Anglia", "El coche vive en el bosque desde segundo año."],
+      ["Volando en escoba tras dejar un pantano portátil", "Salen por el vestíbulo delante de todos, invitando a la escuela a visitar su nueva tienda del callejón Diagon."],
+      ["Los expulsa Umbridge", "Se van ellos, y eso es justamente lo humillante para ella."],
+      ["En el expreso, sin más", "Sería una despedida muy poco Weasley."]
+    ]
+  },
+  {
+    era: "Hagrid",
+    q: "¿Qué esconde Hagrid en el bosque prohibido?",
+    a: 3,
+    opts: [
+      ["Un dragón", "Norberto es cosa del primer libro."],
+      ["Un centauro herido", "No hay tal."],
+      ["Una acromántula joven", "Aragog y su familia viven ahí, pero no es lo que oculta."],
+      ["A Grawp, su hermano gigante", "Lo trajo de las montañas y trata de enseñarle a hablar. Se lo confía a Harry y Hermione antes de irse."]
+    ]
+  },
+  {
+    era: "Quidditch",
+    q: "¿Qué canción inventan los de Slytherin para desestabilizar a Ron?",
+    a: 2,
+    opts: [
+      ["«Weasley no vale nada»", "No es el título."],
+      ["«El guardián del agujero»", "Tampoco."],
+      ["«Weasley es nuestro rey»", "La corean en las gradas para hundirlo, y al final del curso los de Gryffindor la cantan en serio, cuando gana."],
+      ["«El pobre Ronald»", "No existe."]
+    ]
+  },
+  {
+    era: "Adivinación",
+    q: "¿Quién ocupa el puesto cuando Umbridge despide a Trelawney?",
+    a: 0,
+    opts: [
+      ["El centauro Firenze", "Dumbledore lo contrata, lo que le cuesta el exilio de su manada. Da clases en un aula convertida en claro de bosque."],
+      ["La propia Umbridge", "Ella dicta Defensa."],
+      ["Nadie: se cancela la materia", "Sigue dictándose."],
+      ["Slughorn", "Aparece un año después, y para Pociones."]
+    ]
+  },
+  {
+    era: "La profecía",
+    q: "¿Qué dice la parte clave de la profecía sobre Harry y Voldemort?",
+    a: 1,
+    opts: [
+      ["Que Harry morirá joven", "No afirma eso."],
+      ["Que ninguno de los dos puede vivir mientras el otro siga con vida", "Y que el señor tenebroso marcaría a su igual. Snape escuchó solo la primera mitad y se la llevó a Voldemort."],
+      ["Que Neville es el elegido", "Podría haberlo sido, y eso es lo perturbador, pero la profecía no lo nombra."],
+      ["Que Dumbledore lo derrotará", "Dumbledore no figura."]
+    ]
+  },
+  {
+    era: "El Departamento de Misterios",
+    q: "¿Cómo muere Sirius?",
+    a: 3,
+    opts: [
+      ["Con un avada kedavra de Voldemort", "Voldemort llega después."],
+      ["Lo mata Colagusano", "No está presente."],
+      ["Cae de una escalera", "No es una caída común."],
+      ["Bellatrix lo alcanza y cae detrás del velo", "El arco del velo funciona como una frontera. Nadie vuelve de ahí, por más que Harry lo intente."]
+    ]
+  },
+  {
+    era: "El Ministerio",
+    q: "¿Por qué el Ministerio deja por fin de negar el regreso de Voldemort?",
+    a: 2,
+    opts: [
+      ["Por el testimonio de Harry", "Llevaba un año declarando sin que nadie le creyera."],
+      ["Por un artículo de El Profeta", "El diario cambia después, no antes."],
+      ["Porque Fudge lo ve con sus propios ojos en el atrio", "Aparece un instante tras el duelo con Dumbledore, delante de una docena de funcionarios."],
+      ["Por la fuga de Azkaban", "La fuga la explicaron culpando a Sirius."]
+    ]
+  },
+  {
+    era: "El bosque",
+    q: "¿Qué le pasa a Umbridge al final del curso?",
+    a: 1,
+    opts: [
+      ["La despide el Ministerio", "El Ministerio la habría sostenido."],
+      ["Se la llevan los centauros al bosque", "Los insulta llamándolos híbridos y se la cargan entre los árboles. Vuelve muda y aterrada por los ruidos de cascos."],
+      ["La expulsa Dumbledore", "Dumbledore estaba prófugo hasta ese momento."],
+      ["Renuncia", "Jamás renunciaría."]
+    ]
+  },
+  {
+    era: "El regalo",
+    q: "¿Qué le regala Sirius a Harry para poder comunicarse, y que él no abre a tiempo?",
+    a: 0,
+    opts: [
+      ["Un espejo de dos caras", "El par del que usaba con James en los castigos. Harry lo guarda sin mirar y lo descubre cuando ya no sirve de nada."],
+      ["Una lechuza", "Ya tiene a Hedwig."],
+      ["Un cuchillo mágico", "Ese se lo dio en Navidad y se derrite en una puerta del Ministerio."],
+      ["Un traslador", "Nunca le da uno."]
+    ]
+  }
+];
+const LETTERS=["A","B","C","D"];let i=0,hits=0;const wrongOnes=[];
+const marksEl=document.getElementById("marks"),counterEl=document.getElementById("counter"),runningEl=document.getElementById("running"),stage=document.getElementById("stage");
+Q.forEach(()=>{const m=document.createElement("span");m.className="mark";marksEl.appendChild(m);});
+const marks=[...marksEl.children];
+function pad(n){return String(n).padStart(2,"0");}
+function paintHeader(done){if(done){counterEl.textContent="EXAMEN COMPLETO";runningEl.textContent=pad(hits)+" / 20";return;}marks.forEach((m,idx)=>m.classList.toggle("now",idx===i));counterEl.textContent="PREGUNTA "+pad(i+1)+" / 20";runningEl.textContent="ACIERTOS "+pad(hits);}
+function render(){const item=Q[i];paintHeader(false);stage.innerHTML="";
+const era=document.createElement("p");era.className="q-era";era.textContent=item.era;
+const q=document.createElement("h2");q.className="q-text";q.textContent=item.q;
+const box=document.createElement("div");box.className="opts";
+item.opts.forEach((o,idx)=>{const b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<span class="letter">'+LETTERS[idx]+'</span>'+o[0];b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+stage.append(era,q,box);}
+function answer(picked){const item=Q[i];const good=picked===item.a;
+if(good)hits++;else wrongOnes.push({q:item.q,right:item.opts[item.a][0],why:item.opts[item.a][1]});
+marks[i].classList.remove("now");marks[i].classList.add(good?"hit":"miss");runningEl.textContent="ACIERTOS "+pad(hits);
+[...stage.querySelectorAll(".opt")].forEach((b,idx)=>{b.disabled=true;const isRight=idx===item.a;
+if(isRight)b.classList.add("correct");else if(idx===picked)b.classList.add("wrong");else b.classList.add("faded");
+const note=document.createElement("span");note.className="note";
+const tag=document.createElement("span");tag.className="verdict";
+if(isRight)tag.textContent="Correcta";else if(idx===picked)tag.textContent="Tu respuesta";
+if(tag.textContent)note.appendChild(tag);note.append(item.opts[idx][1]);b.appendChild(note);});
+const next=document.createElement("button");next.className="next";next.type="button";
+next.textContent=i===Q.length-1?"Ver mi calificación":"Siguiente pregunta";
+next.addEventListener("click",()=>{i++;if(i<Q.length){render();window.scrollTo({top:0,behavior:"smooth"});}else finish();});
+stage.appendChild(next);next.focus();}
+function rankFor(n){
+if(n>=18)return["Extraordinario","Nivel Ejército de Dumbledore. Leíste las novecientas páginas."];
+if(n>=15)return["Supera las expectativas","Buen curso, con algún hueco en el Departamento de Misterios."];
+if(n>=11)return["Aceptable","Tenés lo central: Umbridge, el ED y el final."];
+if(n>=7)return["Insatisfactorio","Este es el libro que más pierde en la adaptación, y se nota."];
+return["Trol","No debo responder al azar. No debo responder al azar."];}
+function finish(){paintHeader(true);const [rank,note]=rankFor(hits);
+const card=document.createElement("div");card.className="card";
+card.innerHTML='<div class="score">'+pad(hits)+'<span>/20</span></div><h2 class="rank">'+rank+'</h2><p class="rank-note">'+note+'</p>';
+const title=document.createElement("p");title.className="review-title";title.textContent=wrongOnes.length?"Para repasar":"Sin errores";
+stage.innerHTML="";stage.append(card,title);
+if(!wrongOnes.length){const p=document.createElement("p");p.className="all-good";p.textContent="Veinte de veinte. Ni una mentira.";stage.appendChild(p);}
+else{const ul=document.createElement("ul");ul.className="review";
+wrongOnes.forEach(w=>{const li=document.createElement("li");li.innerHTML="<b>"+w.q+"</b><i>"+w.right+"</i> — "+w.why;ul.appendChild(li);});
+stage.appendChild(ul);}
+const again=document.createElement("button");again.className="next";again.type="button";again.textContent="Rendir de nuevo";
+again.addEventListener("click",()=>{i=0;hits=0;wrongOnes.length=0;marks.forEach(m=>m.className="mark");render();window.scrollTo({top:0,behavior:"smooth"});});
+stage.appendChild(again);window.scrollTo({top:0,behavior:"smooth"});}
+render();
+</script>

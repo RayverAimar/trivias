@@ -1,0 +1,531 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coraline · Examen de la puerta pequeña</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Yeseva+One&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --dusk:#191324;
+    --dusk-2:#14101e;
+    --bone:#e6dfd4;
+    --dim:#948aa5;
+    --marigold:#e0ac3c;
+    --marigold-ink:#2b1f08;
+    --thread:#cf4a63;
+    --line:rgba(230,223,212,.15);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--dusk);
+    background-image:
+      radial-gradient(85% 50% at 20% -5%, rgba(224,172,60,.12), transparent 60%),
+      radial-gradient(100% 65% at 95% 100%, rgba(207,74,99,.10), transparent 62%);
+    color:var(--bone);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--marigold);margin:0 0 10px
+  }
+  h1{
+    font-family:'Yeseva One',Georgia,serif;font-weight:400;
+    font-size:clamp(30px,8.4vw,44px);line-height:1.02;margin:0;
+  }
+  h1 em{font-style:normal;color:var(--marigold)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+
+  /* Botones cosidos: uno por pregunta */
+  .buttons{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .btn-dot{
+    width:15px;height:15px;border-radius:50%;
+    background:
+      radial-gradient(circle at 35% 50%, var(--dusk) 0 1.7px, transparent 1.8px),
+      radial-gradient(circle at 65% 50%, var(--dusk) 0 1.7px, transparent 1.8px),
+      rgba(230,223,212,.16);
+    transition:background .3s ease,box-shadow .3s ease;
+  }
+  .btn-dot.hit{
+    background:
+      radial-gradient(circle at 35% 50%, var(--marigold-ink) 0 1.7px, transparent 1.8px),
+      radial-gradient(circle at 65% 50%, var(--marigold-ink) 0 1.7px, transparent 1.8px),
+      var(--marigold);
+    box-shadow:0 0 8px rgba(224,172,60,.45);
+  }
+  .btn-dot.miss{
+    background:
+      radial-gradient(circle at 35% 50%, var(--dusk) 0 1.7px, transparent 1.8px),
+      radial-gradient(circle at 65% 50%, var(--dusk) 0 1.7px, transparent 1.8px),
+      var(--thread);
+    opacity:.55;
+  }
+  .btn-dot.now{box-shadow:0 0 0 2px rgba(230,223,212,.35);animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.45}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;
+    color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between
+  }
+
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--dim);margin:28px 0 10px
+  }
+  .q-text{
+    font-family:'Yeseva One',Georgia,serif;font-weight:400;
+    font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px;
+  }
+
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--dusk-2);color:var(--bone);
+    border:1px solid var(--line);border-radius:2px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(224,172,60,.6)}
+  .opt:focus-visible{outline:2px solid var(--marigold);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--marigold);background:rgba(224,172,60,.12)}
+  .opt.correct .letter{color:var(--marigold)}
+  .opt.wrong{border-color:var(--thread);background:rgba(207,74,99,.10)}
+  .opt.wrong .letter{color:var(--thread)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#f0d9a4}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--marigold)}
+  .opt.wrong .verdict{color:var(--thread)}
+
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--marigold);color:var(--marigold-ink);
+    border:0;border-radius:2px;padding:14px;
+    font-family:'Yeseva One',Georgia,serif;font-size:17px;letter-spacing:.02em;
+  }
+  .next:hover{background:#eeba51}
+  .next:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Yeseva One',Georgia,serif;font-size:60px;line-height:.95;color:var(--marigold)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Yeseva One',Georgia,serif;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--thread);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--marigold)}
+  .all-good{color:var(--marigold);font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Veinte preguntas · una puerta pequeña</p>
+    <h1>Coraline<br><em>y el otro mundo</em></h1>
+    <p class="sub">Basado sobre todo en la película de 2009, con algunas trampas sacadas del libro de Neil Gaiman.</p>
+    <div class="buttons" id="buttons" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "La mudanza",
+    q: "¿Cuál es el apellido de Coraline?",
+    a: 1,
+    opts: [
+      ["Lovat", "Ese es el apellido de Wybie y su abuela, los dueños del edificio."],
+      ["Jones", "Coraline Jones. Y todo el mundo le dice Caroline, cosa que la saca de quicio."],
+      ["Spink", "Es una de las vecinas del piso de abajo."],
+      ["Bobinsky", "Ese es el vecino de arriba."]
+    ]
+  },
+  {
+    era: "La mudanza",
+    q: "¿Cómo se llama el edificio al que se mudan?",
+    a: 2,
+    opts: [
+      ["La Casa Torcida", "No es el nombre del lugar."],
+      ["Villa Botón", "Suena bien, pero es invención."],
+      ["El Palacio Rosa", "Una casona vieja dividida en departamentos, pintada de rosa desvaído."],
+      ["Los Jardines Sombríos", "Tampoco existe en la historia."]
+    ]
+  },
+  {
+    era: "Los padres",
+    q: "¿De qué trabajan los padres de Coraline?",
+    a: 3,
+    opts: [
+      ["Son botánicos en un invernadero", "Trabajan con plantas, pero no así."],
+      ["Tienen una tienda de antigüedades", "No aparece nada semejante."],
+      ["Son profesores universitarios", "No es su oficio."],
+      ["Escriben un catálogo de jardinería", "Están contra reloj con la entrega, y por eso ninguno de los dos le presta atención. Lo irónico es que ni siquiera les gusta la tierra."]
+    ]
+  },
+  {
+    era: "El vecino",
+    q: "¿Cuál es el nombre completo de Wybie?",
+    a: 0,
+    opts: [
+      ["Wyborne Lovat", "Él mismo admite que es un nombre horrible y por eso lo acorta."],
+      ["Wyatt Bobinsky", "Mezcla de dos personajes distintos."],
+      ["William Byrne", "No corresponde."],
+      ["Wybourne Spink", "El apellido pertenece a otra vecina."]
+    ]
+  },
+  {
+    era: "El vecino",
+    q: "¿Por qué la abuela de Wybie no alquila a familias con niños?",
+    a: 2,
+    opts: [
+      ["Porque los niños rompen todo", "Es lo que Wybie le dice al principio, pero no es la razón real."],
+      ["Por una cláusula del seguro", "Nada tan burocrático."],
+      ["Porque su hermana gemela desapareció en esa casa", "Fue una de las víctimas de la Otra Madre. Coraline le devuelve el recuerdo al final, con la fotografía."],
+      ["Porque el pozo es peligroso", "El pozo importa, pero no es el motivo."]
+    ]
+  },
+  {
+    era: "Piso de arriba",
+    q: "¿Qué asegura tener el señor Bobinsky en su departamento?",
+    a: 1,
+    opts: [
+      ["Una colección de relojes", "No aparece."],
+      ["Un circo de ratones saltarines", "Nunca actúan porque, según él, todavía no están listos. En el otro mundo el número sí sucede."],
+      ["Un observatorio", "Está en el ático, pero no es eso."],
+      ["Un taller de acordeones", "Toca uno, pero no es lo que guarda."]
+    ]
+  },
+  {
+    era: "Piso de abajo",
+    q: "¿A qué se dedicaban Miss Spink y Miss Forcible?",
+    a: 3,
+    opts: [
+      ["Eran maestras", "No hay indicios de eso."],
+      ["Eran costureras", "La costura la maneja otro personaje, y no con buenas intenciones."],
+      ["Eran veterinarias", "Tienen muchos perros, pero no es su oficio."],
+      ["Eran actrices de teatro", "Viven rodeadas de afiches de sus años de gloria, y en el otro mundo vuelven a actuar jóvenes."]
+    ]
+  },
+  {
+    era: "Un regalo",
+    q: "¿Qué le dan Spink y Forcible que después resulta clave?",
+    a: 0,
+    opts: [
+      ["Una piedra con un agujero en el medio", "Sirve para ver cosas perdidas. Con ella encuentra los tres ojos escondidos."],
+      ["Un dedal de plata", "No forma parte de la historia."],
+      ["Una llave negra", "La llave la encuentra su madre en un cajón de la casa."],
+      ["Un espejo de mano", "El espejo aparece, pero no como regalo suyo."]
+    ]
+  },
+  {
+    era: "El gato",
+    q: "¿Cómo se llama el gato negro?",
+    a: 2,
+    opts: [
+      ["Sombra", "No tiene ese nombre."],
+      ["Bigotes", "Tampoco."],
+      ["No tiene nombre", "Explica que los gatos no necesitan nombre porque ya saben quiénes son. Los que necesitan nombres son los perros y la gente."],
+      ["Malachai", "Nombre inventado que circula, pero no aparece en la historia."]
+    ]
+  },
+  {
+    era: "La Otra Madre",
+    q: "¿Qué le pide la Otra Madre a Coraline para que se quede para siempre?",
+    a: 1,
+    opts: [
+      ["Que le entregue su nombre", "No hay ningún trato con nombres."],
+      ["Que le deje coserle botones en los ojos", "Saca la caja con la aguja, el hilo negro y dos botones. Es el precio de quedarse."],
+      ["Que corte el lazo con sus padres", "Nunca lo plantea en esos términos."],
+      ["Que le dé la piedra", "La piedra le molesta, pero no la pide como condición."]
+    ]
+  },
+  {
+    era: "Detrás del espejo",
+    q: "¿Cuántos niños fantasma encuentra Coraline?",
+    a: 2,
+    opts: [
+      ["Dos", "Falta uno."],
+      ["Cuatro", "Uno de más."],
+      ["Tres", "Todos víctimas anteriores de la Otra Madre, atrapados tras el espejo sin sus ojos ni sus recuerdos."],
+      ["Cinco", "No, son menos."]
+    ]
+  },
+  {
+    era: "El desafío",
+    q: "¿Qué tiene que encontrar Coraline para liberar a los fantasmas?",
+    a: 3,
+    opts: [
+      ["Sus tres nombres", "Los nombres los han olvidado, y no son el objeto de la búsqueda."],
+      ["Tres llaves escondidas", "Solo existe una llave, y es la de la puerta."],
+      ["Sus tres retratos", "No hay retratos que buscar."],
+      ["Sus tres ojos, escondidos en el otro mundo", "Uno por cada fantasma, disimulados en el jardín, en el teatro y en el ático."]
+    ]
+  },
+  {
+    era: "El desafío",
+    q: "¿Dónde tiene la Otra Madre encerrados a los padres de Coraline?",
+    a: 0,
+    opts: [
+      ["Dentro de la bola de nieve", "La que estaba sobre la chimenea. Se los ve diminutos, golpeando el vidrio."],
+      ["En el pozo del jardín", "El pozo cumple otra función, al final."],
+      ["Detrás del espejo del pasillo", "Ahí encierra a Coraline un rato, junto a los fantasmas, pero no a ellos."],
+      ["En el sótano", "El sótano aparece, pero no como prisión."]
+    ]
+  },
+  {
+    era: "El otro jardín",
+    q: "Visto desde arriba, ¿qué forma tiene el jardín del otro mundo?",
+    a: 1,
+    opts: [
+      ["Una telaraña", "La telaraña llega después, cuando el mundo se descompone."],
+      ["La cara de Coraline", "Se ve desde la mantis mecánica del Otro Padre. Todo ese mundo está hecho para ella y solo para ella."],
+      ["Un botón gigante", "Los botones están en otros lugares, no en el trazado."],
+      ["Un laberinto", "No hay laberinto."]
+    ]
+  },
+  {
+    era: "El otro mundo",
+    q: "¿Qué le pasa al Otro Wybie?",
+    a: 2,
+    opts: [
+      ["Habla sin parar", "Al revés: es su versión silenciosa."],
+      ["Es idéntico al original", "Cambia bastante, y ese es el punto."],
+      ["Tiene la boca cosida en una sonrisa permanente", "La Otra Madre lo hizo callar porque a Coraline le molestaba que hablara tanto."],
+      ["No existe", "Sí existe en la película. En el libro, en cambio, Wybie no aparece en absoluto."]
+    ]
+  },
+  {
+    era: "El circo",
+    q: "¿Qué son en realidad los ratones del otro señor Bobinsky?",
+    a: 3,
+    opts: [
+      ["Muñecos de cuerda", "Están vivos, y eso los hace peores."],
+      ["Fantasmas", "Los fantasmas son los tres niños."],
+      ["Ilusiones", "Son bien materiales."],
+      ["Ratas", "Cuando el encanto se cae, el circo se revela como una plaga de ratas al servicio de la Otra Madre."]
+    ]
+  },
+  {
+    era: "El desenlace",
+    q: "¿Qué aspecto toma la Otra Madre cuando cae la fachada?",
+    a: 0,
+    opts: [
+      ["Una araña alargada hecha de agujas y metal", "Cuerpo de alfileres, dedos como agujas de tejer. El disfraz de madre se desarma por completo."],
+      ["Una serpiente", "No hay transformación reptil."],
+      ["Un espejo roto", "El espejo es un escenario, no su forma."],
+      ["Una muñeca de trapo gigante", "La muñeca es su espía, no su cuerpo."]
+    ]
+  },
+  {
+    era: "El desenlace",
+    q: "¿Qué hace Coraline con la llave al final?",
+    a: 1,
+    opts: [
+      ["La funde", "No dispone de nada para hacerlo."],
+      ["La tira al fondo del pozo", "Con la mano de la Otra Madre todavía aferrada a ella, y con la ayuda de Wybie. Después tapan el pozo."],
+      ["Se la da a la abuela de Wybie", "Nunca llega a sus manos."],
+      ["La esconde bajo la almohada", "Sería el peor final posible."]
+    ]
+  },
+  {
+    era: "Libro contra película",
+    q: "¿Qué personaje de la película no existe en el libro de Neil Gaiman?",
+    a: 2,
+    opts: [
+      ["El gato", "Está en los dos, y en el libro habla igual."],
+      ["El señor Bobinsky", "En el libro es el viejo loco de arriba con su circo de ratones, sin nombre ruso pero presente."],
+      ["Wybie", "Lo creó la película para que Coraline tuviera con quién hablar; en el libro está mucho más sola."],
+      ["Los tres niños fantasma", "Aparecen en el libro, y sus almas son tres canicas que Coraline guarda."]
+    ]
+  },
+  {
+    era: "Detrás de cámara",
+    q: "¿Quién dirigió la película de 2009?",
+    a: 3,
+    opts: [
+      ["Tim Burton", "El error más común. No tuvo nada que ver con esta película."],
+      ["Neil Gaiman", "Escribió la novela, no la dirigió."],
+      ["Guillermo del Toro", "Elogió mucho el film, pero no lo dirigió."],
+      ["Henry Selick", "El mismo de El extraño mundo de Jack, y primer largometraje del estudio Laika."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const buttonsEl = document.getElementById("buttons");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const b = document.createElement("span");
+  b.className = "btn-dot";
+  buttonsEl.appendChild(b);
+});
+const dots = [...buttonsEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done){
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 20";
+    return;
+  }
+  dots.forEach((d,idx) => d.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 20";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  dots[i].classList.remove("now");
+  dots[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi resultado" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length){ render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n >= 18) return ["Tenés la piedra", "Ves lo que los demás no. Nivel relectura anual."];
+  if (n >= 15) return ["Buena vista", "Te fijaste en los detalles del fondo, que es donde vive esta historia."];
+  if (n >= 11) return ["Pasás la puerta", "Conocés la trama, se te escapan las esquinas."];
+  if (n >= 7)  return ["Te falta un ojo", "Te acordás de las escenas grandes y de casi nada más."];
+  return ["Botones para vos", "La Otra Madre ya está enhebrando la aguja. Volvé a verla."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/20</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Veinte de veinte. Ni un botón de más.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    dots.forEach(d => d.className = "btn-dot");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>

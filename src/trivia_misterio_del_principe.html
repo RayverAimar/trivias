@@ -1,0 +1,356 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El misterio del príncipe · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --deep:#0f1a1e;
+    --deep-2:#0b1417;
+    --ink:#dde8e8;
+    --dim:#7c9297;
+    --teal:#4fbcae;
+    --teal-ink:#052220;
+    --blood:#c8596a;
+    --line:rgba(221,232,232,.14);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--deep);
+    background-image:
+      radial-gradient(90% 55% at 75% -8%, rgba(79,188,174,.14), transparent 62%),
+      radial-gradient(110% 65% at 0% 105%, rgba(200,89,106,.10), transparent 62%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--teal);margin:0 0 10px}
+  h1{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(29px,7.8vw,42px);line-height:1.02;margin:0}
+  h1 em{font-style:italic;font-weight:400;color:var(--teal)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+  .marks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .mark{width:12px;height:16px;background:rgba(221,232,232,.16);border-radius:50% 50% 50% 50% / 32% 32% 68% 68%;transition:background .3s ease,box-shadow .3s ease}
+  .mark.hit{background:var(--teal);box-shadow:0 0 9px rgba(79,188,174,.45)}
+  .mark.miss{background:rgba(200,89,106,.45)}
+  .mark.now{background:rgba(221,232,232,.4);animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.4}}
+  .counter{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between}
+  .q-era{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .q-text{font-family:'Spectral',Georgia,serif;font-weight:600;font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px}
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{display:block;width:100%;text-align:left;cursor:pointer;background:var(--deep-2);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:13px 14px;font:inherit;font-size:15px;transition:border-color .15s ease,background .15s ease}
+  .opt:hover:not(:disabled){border-color:rgba(79,188,174,.55)}
+  .opt:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:var(--dim);margin-right:9px}
+  .opt.correct{border-color:var(--teal);background:rgba(79,188,174,.12)}
+  .opt.correct .letter{color:var(--teal)}
+  .opt.wrong{border-color:var(--blood);background:rgba(200,89,106,.10)}
+  .opt.wrong .letter{color:var(--blood)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#b8e6df}
+  .verdict{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:5px}
+  .opt.correct .verdict{color:var(--teal)}
+  .opt.wrong .verdict{color:var(--blood)}
+  .next{margin-top:20px;width:100%;cursor:pointer;background:var(--teal);color:var(--teal-ink);border:0;border-radius:2px;padding:14px;font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px}
+  .next:hover{background:#68ccbe}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--teal)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--blood);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--teal)}
+  .all-good{color:var(--teal);font-size:14px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Sexto curso · basado en el libro</p>
+    <h1>Harry Potter y el<br><em>misterio del príncipe</em></h1>
+    <p class="sub">20 preguntas. El año de los recuerdos, los horrocruxes y la torre.</p>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "El título",
+    q: "¿Quién es el príncipe mestizo?",
+    a: 3,
+    opts: [
+      ["Voldemort", "También es mestizo, y esa es la trampa de la pregunta durante todo el libro."],
+      ["Regulus Black", "Su firma aparece en otro objeto, y es de sangre pura."],
+      ["Draco Malfoy", "Es de sangre pura por los dos lados."],
+      ["Severus Snape", "Su madre era Eileen Prince, bruja, y su padre un muggle. El apodo es un juego con el apellido materno."]
+    ]
+  },
+  {
+    era: "Los profesores",
+    q: "¿Qué cátedra consigue Snape por fin, y quién ocupa la suya?",
+    a: 1,
+    opts: [
+      ["Transformaciones, y Slughorn queda con Defensa", "Al revés."],
+      ["Defensa Contra las Artes Oscuras, y Slughorn toma Pociones", "Dumbledore saca a Slughorn del retiro justamente para poder mover a Snape de cátedra."],
+      ["Sigue en Pociones", "Cambia de puesto ese año, y es un hecho central."],
+      ["Herbología", "Sprout sigue en su lugar."]
+    ]
+  },
+  {
+    era: "Pociones",
+    q: "¿Cuál es el premio de la primera clase de Slughorn?",
+    a: 2,
+    opts: [
+      ["Un caldero de oro", "No hay caldero de premio."],
+      ["Veritaserum", "Se menciona como ejemplo, no como premio."],
+      ["Un frasco de Felix Felicis", "Suerte líquida para doce horas. Harry lo gana usando el libro anotado, y lo termina usando para sacarle un recuerdo al propio Slughorn."],
+      ["Amortentia", "También la muestra en clase, pero no la regala."]
+    ]
+  },
+  {
+    era: "El libro anotado",
+    q: "¿Qué hechizo del libro usa Harry contra Draco en el baño?",
+    a: 0,
+    opts: [
+      ["Sectumsempra", "Lo lanza sin saber qué hace y lo deja sangrando en el suelo. Snape aparece y lo salva."],
+      ["Levicorpus", "Ese lo prueba antes, y solo cuelga a Ron cabeza abajo."],
+      ["Muffliato", "Sirve para que nadie escuche la conversación."],
+      ["Petrificus totalus", "No es del libro del príncipe."]
+    ]
+  },
+  {
+    era: "El pasado de Voldemort",
+    q: "¿Quién es Merope Gaunt?",
+    a: 1,
+    opts: [
+      ["La abuela de Voldemort", "Es de la generación anterior a la suya, pero no la abuela."],
+      ["Su madre", "Descendiente de Slytherin, hechizó al muggle Tom Ryddle para que se casara con ella y murió al dar a luz en un orfanato."],
+      ["Una profesora de Hogwarts", "Nunca pisó el colegio."],
+      ["La dueña del guardapelo", "Lo tuvo y lo vendió por diez galeones, pero no es lo que la define."]
+    ]
+  },
+  {
+    era: "El recuerdo clave",
+    q: "¿Qué recuerdo necesita Harry, y cómo lo consigue?",
+    a: 2,
+    opts: [
+      ["El de Snape, con legeremancia", "Los recuerdos de Snape llegan en el último libro."],
+      ["El de Dumbledore, pidiéndoselo", "Dumbledore ya le mostró todos los suyos."],
+      ["El verdadero de Slughorn, bajo los efectos del Felix Felicis", "Slughorn lo había falsificado por vergüenza: le explicó a Ryddle adolescente qué era un horrocrux y cuántos se podían hacer."],
+      ["El de Aragog", "Va al funeral de Aragog, pero por otro motivo."]
+    ]
+  },
+  {
+    era: "Horrocruxes",
+    q: "¿En cuántos fragmentos quiso dividir su alma Voldemort?",
+    a: 3,
+    opts: [
+      ["Tres", "Se queda muy corto."],
+      ["Cinco", "Tampoco."],
+      ["Doce", "No: el número tiene un motivo mágico preciso."],
+      ["Siete", "Seis horrocruxes más el fragmento que llevaba en el cuerpo, porque el siete le parecía el número mágico más poderoso."]
+    ]
+  },
+  {
+    era: "Horrocruxes",
+    q: "¿Qué horrocrux destruyó Dumbledore antes de que empezara el curso?",
+    a: 0,
+    opts: [
+      ["El anillo de los Gaunt", "La maldición del anillo le dejó la mano ennegrecida y le costó la vida a mediano plazo."],
+      ["El guardapelo", "Ese resulta ser falso al final del libro."],
+      ["La copa de Hufflepuff", "Sigue escondida en Gringotts."],
+      ["La diadema", "Nadie sabe dónde está todavía."]
+    ]
+  },
+  {
+    era: "La cueva",
+    q: "¿Qué protege la poción del cuenco en la cueva?",
+    a: 1,
+    opts: [
+      ["El anillo", "El anillo ya estaba destruido."],
+      ["Un guardapelo, que resulta ser falso", "Dumbledore bebe la poción entera para llegar a él, y adentro hay una nota firmada con las iniciales R.A.B."],
+      ["La copa", "Está en otro lado."],
+      ["La espada", "La espada está en el despacho del director."]
+    ]
+  },
+  {
+    era: "La cueva",
+    q: "¿Qué son los inferi del lago?",
+    a: 2,
+    opts: [
+      ["Fantasmas", "Los fantasmas son transparentes y no atacan."],
+      ["Dementores acuáticos", "No existe tal criatura."],
+      ["Cadáveres reanimados por magia oscura", "Salen del agua en cuanto Harry la toca. Dumbledore los frena con un anillo de fuego."],
+      ["Ilusiones", "Son bien físicos."]
+    ]
+  },
+  {
+    era: "El plan de Draco",
+    q: "¿Cómo mete Draco a los mortífagos en el castillo?",
+    a: 3,
+    opts: [
+      ["Por el pasadizo de la bruja tuerta", "Ese está vigilado y va a Honeydukes."],
+      ["Con trasladores", "Hogwarts los bloquea."],
+      ["Con la capa invisible", "No tiene ninguna."],
+      ["Reparando el armario evanescente", "Su gemelo está en Borgin y Burkes. Pasa el año entero arreglándolo en la Sala de los Menesteres."]
+    ]
+  },
+  {
+    era: "Los intentos fallidos",
+    q: "¿Cuáles son los dos atentados que salen mal antes del final?",
+    a: 0,
+    opts: [
+      ["Un collar maldito y una botella de hidromiel envenenada", "El collar alcanza a Katie Bell y el hidromiel casi mata a Ron. Los dos iban dirigidos a Dumbledore."],
+      ["Un caldero y una escoba", "No hay nada de eso."],
+      ["Una carta explosiva y una poción", "Tampoco."],
+      ["Un ataque en Hogsmeade y un incendio", "No ocurren."]
+    ]
+  },
+  {
+    era: "El voto",
+    q: "¿Qué promete Snape en el Voto Inquebrantable?",
+    a: 1,
+    opts: [
+      ["Proteger a Harry", "No es lo que jura ahí."],
+      ["Proteger a Draco y terminar la misión si él no puede", "Se lo hace jurar Narcissa, con Bellatrix como testigo. Ese voto explica el final entero."],
+      ["Guardar el secreto de la profecía", "No es objeto del voto."],
+      ["No revelar el paradero de Voldemort", "Tampoco."]
+    ]
+  },
+  {
+    era: "La torre",
+    q: "¿Qué es lo primero que hace Draco al desarmar a Dumbledore?",
+    a: 2,
+    opts: [
+      ["Matarlo", "No llega a hacerlo, y eso es lo importante del capítulo."],
+      ["Huir", "Se queda paralizado."],
+      ["Bajar la varita mientras hablan", "Dumbledore le ofrece protección y él duda. Ahí queda claro que no es un asesino, aunque el desarme tenga consecuencias enormes para la varita."],
+      ["Llamar a Voldemort", "No lo llama."]
+    ]
+  },
+  {
+    era: "La torre",
+    q: "¿Quién mata a Dumbledore?",
+    a: 0,
+    opts: [
+      ["Snape", "Con un avada kedavra, delante de Harry, que está paralizado bajo la capa por orden del propio Dumbledore."],
+      ["Bellatrix", "Está presente, pero no lo hace."],
+      ["Greyback", "Ataca a otros esa noche."],
+      ["Draco", "Baja la varita antes de que lleguen los demás."]
+    ]
+  },
+  {
+    era: "La batalla",
+    q: "¿A quién muerde Fenrir Greyback en el castillo?",
+    a: 3,
+    opts: [
+      ["A Neville", "Sale herido, pero no mordido."],
+      ["A Ron", "Ron pelea sin recibir mordida."],
+      ["A Tonks", "Ella queda ilesa."],
+      ["A Bill Weasley", "Le deja la cara marcada de por vida. No estaba transformado, así que Bill no se vuelve licántropo, pero le quedan rasgos y le gusta la carne poco hecha."]
+    ]
+  },
+  {
+    era: "El deporte",
+    q: "¿Qué cargo asume Harry en el equipo de quidditch?",
+    a: 1,
+    opts: [
+      ["Sigue solo como buscador", "Le dan algo más."],
+      ["Capitán", "Y le toca dirigir las pruebas, incluida la agonía de elegir guardián entre Ron y McLaggen."],
+      ["Guardián", "Ese puesto es de Ron."],
+      ["Queda fuera del equipo", "Al contrario."]
+    ]
+  },
+  {
+    era: "Relaciones",
+    q: "¿Con quién sale Ron durante buena parte del curso?",
+    a: 2,
+    opts: [
+      ["Con Hermione", "Es justamente lo que no pasa, y de ahí viene todo el conflicto."],
+      ["Con Luna", "Van juntos a una fiesta, pero no salen."],
+      ["Con Lavender Brown", "Ella lo llama Won-Won, y él no encuentra la manera de terminar la relación."],
+      ["Con Padma Patil", "Eso quedó en el baile de cuarto año, y muy mal."]
+    ]
+  },
+  {
+    era: "El club",
+    q: "¿Qué es el Club de las Eminencias?",
+    a: 0,
+    opts: [
+      ["El círculo de alumnos prometedores que cultiva Slughorn", "Colecciona estudiantes con futuro o con apellido para tener contactos después. Harry entra por ser quien es, Hermione por talento."],
+      ["Una sociedad secreta de Slytherin", "No es de una sola casa."],
+      ["El nombre nuevo del ED", "El ED no cambia de nombre."],
+      ["Un grupo de mortífagos jóvenes", "No tiene nada de oscuro."]
+    ]
+  },
+  {
+    era: "El final",
+    q: "¿Qué decisión toma Harry en la última página?",
+    a: 2,
+    opts: [
+      ["Volver a Hogwarts a terminar sus estudios", "Justo lo contrario."],
+      ["Entregarse a Voldemort", "Eso llega mucho después."],
+      ["No volver al colegio y salir a buscar los horrocruxes", "Ron y Hermione le avisan que van con él, sin discutirlo. Antes se separa de Ginny para no ponerla en peligro."],
+      ["Entrar al Ministerio como auror", "Nunca lo plantea."]
+    ]
+  }
+];
+const LETTERS=["A","B","C","D"];let i=0,hits=0;const wrongOnes=[];
+const marksEl=document.getElementById("marks"),counterEl=document.getElementById("counter"),runningEl=document.getElementById("running"),stage=document.getElementById("stage");
+Q.forEach(()=>{const m=document.createElement("span");m.className="mark";marksEl.appendChild(m);});
+const marks=[...marksEl.children];
+function pad(n){return String(n).padStart(2,"0");}
+function paintHeader(done){if(done){counterEl.textContent="EXAMEN COMPLETO";runningEl.textContent=pad(hits)+" / 20";return;}marks.forEach((m,idx)=>m.classList.toggle("now",idx===i));counterEl.textContent="PREGUNTA "+pad(i+1)+" / 20";runningEl.textContent="ACIERTOS "+pad(hits);}
+function render(){const item=Q[i];paintHeader(false);stage.innerHTML="";
+const era=document.createElement("p");era.className="q-era";era.textContent=item.era;
+const q=document.createElement("h2");q.className="q-text";q.textContent=item.q;
+const box=document.createElement("div");box.className="opts";
+item.opts.forEach((o,idx)=>{const b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<span class="letter">'+LETTERS[idx]+'</span>'+o[0];b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+stage.append(era,q,box);}
+function answer(picked){const item=Q[i];const good=picked===item.a;
+if(good)hits++;else wrongOnes.push({q:item.q,right:item.opts[item.a][0],why:item.opts[item.a][1]});
+marks[i].classList.remove("now");marks[i].classList.add(good?"hit":"miss");runningEl.textContent="ACIERTOS "+pad(hits);
+[...stage.querySelectorAll(".opt")].forEach((b,idx)=>{b.disabled=true;const isRight=idx===item.a;
+if(isRight)b.classList.add("correct");else if(idx===picked)b.classList.add("wrong");else b.classList.add("faded");
+const note=document.createElement("span");note.className="note";
+const tag=document.createElement("span");tag.className="verdict";
+if(isRight)tag.textContent="Correcta";else if(idx===picked)tag.textContent="Tu respuesta";
+if(tag.textContent)note.appendChild(tag);note.append(item.opts[idx][1]);b.appendChild(note);});
+const next=document.createElement("button");next.className="next";next.type="button";
+next.textContent=i===Q.length-1?"Ver mi calificación":"Siguiente pregunta";
+next.addEventListener("click",()=>{i++;if(i<Q.length){render();window.scrollTo({top:0,behavior:"smooth"});}else finish();});
+stage.appendChild(next);next.focus();}
+function rankFor(n){
+if(n>=18)return["Extraordinario","Nivel pensadero. Te acordás hasta de los apellidos de los Gaunt."];
+if(n>=15)return["Supera las expectativas","Buen curso, con algún hueco en los recuerdos."];
+if(n>=11)return["Aceptable","Tenés la trama de la torre y poco del pasado de Ryddle."];
+if(n>=7)return["Insatisfactorio","La película recorta casi todos los recuerdos, y se nota."];
+return["Trol","Ni con Felix Felicis. A releer."];}
+function finish(){paintHeader(true);const [rank,note]=rankFor(hits);
+const card=document.createElement("div");card.className="card";
+card.innerHTML='<div class="score">'+pad(hits)+'<span>/20</span></div><h2 class="rank">'+rank+'</h2><p class="rank-note">'+note+'</p>';
+const title=document.createElement("p");title.className="review-title";title.textContent=wrongOnes.length?"Para repasar":"Sin errores";
+stage.innerHTML="";stage.append(card,title);
+if(!wrongOnes.length){const p=document.createElement("p");p.className="all-good";p.textContent="Veinte de veinte. Nivel príncipe.";stage.appendChild(p);}
+else{const ul=document.createElement("ul");ul.className="review";
+wrongOnes.forEach(w=>{const li=document.createElement("li");li.innerHTML="<b>"+w.q+"</b><i>"+w.right+"</i> — "+w.why;ul.appendChild(li);});
+stage.appendChild(ul);}
+const again=document.createElement("button");again.className="next";again.type="button";again.textContent="Rendir de nuevo";
+again.addEventListener("click",()=>{i=0;hits=0;wrongOnes.length=0;marks.forEach(m=>m.className="mark");render();window.scrollTo({top:0,behavior:"smooth"});});
+stage.appendChild(again);window.scrollTo({top:0,behavior:"smooth"});}
+render();
+</script>

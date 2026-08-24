@@ -1,0 +1,516 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La piedra filosofal · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --dark:#1c1216;
+    --dark-2:#160e12;
+    --ink:#efe4d6;
+    --dim:#a08e88;
+    --gold:#d9ac48;
+    --gold-ink:#2c1f07;
+    --crimson:#c2515d;
+    --line:rgba(239,228,214,.15);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--dark);
+    background-image:
+      radial-gradient(95% 55% at 50% -8%, rgba(217,172,72,.16), transparent 62%),
+      radial-gradient(110% 65% at 10% 105%, rgba(194,81,93,.10), transparent 62%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);margin:0 0 10px
+  }
+  h1{
+    font-family:'Spectral',Georgia,serif;font-weight:700;
+    font-size:clamp(29px,7.8vw,42px);line-height:1.02;margin:0;
+  }
+  h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+
+  /* Velas flotantes: una por pregunta */
+  .flames{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .flame{
+    width:11px;height:17px;background:rgba(239,228,214,.16);
+    border-radius:50% 50% 50% 50% / 68% 68% 32% 32%;
+    transition:background .3s ease,box-shadow .3s ease;
+  }
+  .flame.hit{background:var(--gold);box-shadow:0 0 10px rgba(217,172,72,.55)}
+  .flame.miss{background:rgba(194,81,93,.45)}
+  .flame.now{background:rgba(239,228,214,.42);animation:flicker 1.4s ease-in-out infinite}
+  @keyframes flicker{50%{opacity:.4}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;
+    color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between
+  }
+
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--dim);margin:28px 0 10px
+  }
+  .q-text{
+    font-family:'Spectral',Georgia,serif;font-weight:600;
+    font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px;
+  }
+
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--dark-2);color:var(--ink);
+    border:1px solid var(--line);border-radius:2px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(217,172,72,.6)}
+  .opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--gold);background:rgba(217,172,72,.13)}
+  .opt.correct .letter{color:var(--gold)}
+  .opt.wrong{border-color:var(--crimson);background:rgba(194,81,93,.10)}
+  .opt.wrong .letter{color:var(--crimson)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#f0d9a8}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--gold)}
+  .opt.wrong .verdict{color:var(--crimson)}
+
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--gold);color:var(--gold-ink);
+    border:0;border-radius:2px;padding:14px;
+    font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px;
+  }
+  .next:hover{background:#e6bd5f}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--gold)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--crimson);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--gold)}
+  .all-good{color:var(--gold);font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Primer curso · basado en el libro</p>
+    <h1>Harry Potter y la<br><em>piedra filosofal</em></h1>
+    <p class="sub">20 preguntas. Donde el libro y la película no coinciden, manda el libro.</p>
+    <div class="flames" id="flames" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "Los Dursley",
+    q: "¿Cuál es la dirección de la casa de los Dursley?",
+    a: 1,
+    opts: [
+      ["Grimmauld Place, número 12", "Esa aparece recién en el quinto libro."],
+      ["Privet Drive, número 4", "En Little Whinging, condado de Surrey. Harry duerme en la alacena de debajo de la escalera."],
+      ["Spinner's End", "Es la casa de Snape, y se menciona mucho después."],
+      ["Magnolia Crescent", "Existe en el barrio, pero no es su casa."]
+    ]
+  },
+  {
+    era: "El callejón Diagon",
+    q: "¿Qué le regala Hagrid a Harry por su cumpleaños número once?",
+    a: 2,
+    opts: [
+      ["Un caldero", "Se lo compran, pero como material escolar."],
+      ["Su primera varita", "La varita la elige Ollivander, y la paga Harry con su propio dinero."],
+      ["Una lechuza blanca", "Hedwig. Hagrid se la compra porque los sapos ya no se usan y los gatos le dan alergia."],
+      ["Una escoba", "Los de primer año tienen prohibido tener escoba."]
+    ]
+  },
+  {
+    era: "Gringotts",
+    q: "¿De qué cámara acorazada saca Hagrid el paquete misterioso?",
+    a: 3,
+    opts: [
+      ["La 687", "Esa es la cámara de Harry, con la fortuna que le dejaron sus padres."],
+      ["La 12", "No existe en la historia."],
+      ["La 1000", "Tampoco aparece."],
+      ["La 713", "Un paquetito envuelto en papel marrón. Esa misma cámara la vacían horas después, y sale en el diario."]
+    ]
+  },
+  {
+    era: "Ollivander",
+    q: "¿De qué está hecha la varita de Harry?",
+    a: 0,
+    opts: [
+      ["Acebo y pluma de fénix", "El fénix que dio esa pluma dio solo una más, y está en la varita que le hizo la cicatriz."],
+      ["Roble y pelo de unicornio", "No corresponde a su varita."],
+      ["Sauce y fibra de dragón", "Sauce y unicornio es la de Hermione; el dragón, la de Ron más adelante."],
+      ["Tejo y pluma de fénix", "El tejo es la madera de la varita de Voldemort, no la de Harry."]
+    ]
+  },
+  {
+    era: "La selección",
+    q: "¿A qué casa estuvo el sombrero a punto de mandarlo?",
+    a: 1,
+    opts: [
+      ["Ravenclaw", "Ni la menciona en su caso."],
+      ["Slytherin", "Le dice que ahí podría llegar a ser grande. Harry suplica que no, y eso pesa en su decisión."],
+      ["Hufflepuff", "Tampoco entra en la discusión."],
+      ["No dudó ni un segundo", "Al contrario: tarda tanto que después lo llaman «el que dudó»."]
+    ]
+  },
+  {
+    era: "Halloween",
+    q: "¿Dónde encuentran al trol de las montañas?",
+    a: 2,
+    opts: [
+      ["En las mazmorras", "Ahí lo vio Quirrell, o eso dijo él."],
+      ["En el Gran Comedor", "El comedor se desaloja antes de que llegue."],
+      ["En el baño de las chicas", "Hermione estaba ahí llorando por lo que Ron había dicho de ella. Salen los tres siendo amigos."],
+      ["En el bosque prohibido", "No sale del castillo."]
+    ]
+  },
+  {
+    era: "Quidditch",
+    q: "¿Qué puesto ocupa Harry en el equipo?",
+    a: 3,
+    opts: [
+      ["Guardián", "Ese puesto lo ocupará Ron, años más tarde."],
+      ["Cazador", "No es su posición."],
+      ["Golpeador", "Esos son Fred y George."],
+      ["Buscador", "El más joven en un siglo. McGonagall lo ficha después de verlo perseguir la recordadora de Neville."]
+    ]
+  },
+  {
+    era: "Navidad",
+    q: "¿Qué recibe Harry de regalo sin remitente?",
+    a: 0,
+    opts: [
+      ["La capa invisible de su padre", "Se la manda Dumbledore con una nota que solo dice que la use bien."],
+      ["Un álbum de fotos", "Ese se lo da Hagrid al final del curso."],
+      ["Un espejo de dos caras", "Aparece mucho después, en el quinto libro."],
+      ["Un suéter tejido", "Ese sí lo recibe, pero de la señora Weasley y con remitente clarísimo."]
+    ]
+  },
+  {
+    era: "El espejo",
+    q: "¿Qué muestra el espejo de Oesed?",
+    a: 2,
+    opts: [
+      ["El futuro", "Dumbledore aclara que no muestra nada del futuro."],
+      ["La verdad sobre quien se mira", "No es un detector de verdades."],
+      ["El deseo más profundo del corazón", "Y por eso es peligroso: hay quien se consumió mirándolo. «Oesed» es «deseo» escrito al revés."],
+      ["A los muertos de la familia", "Harry ve a los suyos, pero porque es lo que más desea, no porque el espejo invoque muertos."]
+    ]
+  },
+  {
+    era: "El espejo",
+    q: "¿Qué ve Ron cuando se mira en él?",
+    a: 1,
+    opts: [
+      ["A su familia completa", "La tiene, así que no puede desearla."],
+      ["A sí mismo como premio anual y capitán, con la copa en la mano", "Todo lo contrario de Harry: él desea destacar por encima de sus hermanos."],
+      ["Una montaña de oro", "El dinero le importa, pero no es lo que aparece."],
+      ["A Hermione", "Falta bastante para eso."]
+    ]
+  },
+  {
+    era: "El bosque prohibido",
+    q: "¿Por qué castigan a Harry con ir al bosque de noche?",
+    a: 3,
+    opts: [
+      ["Por volar sin permiso", "Eso le valió, en realidad, entrar al equipo de quidditch."],
+      ["Por entrar al pasillo prohibido", "Nunca los descubren allí en ese momento."],
+      ["Por pelear con Malfoy", "Sí discuten, pero no es el motivo del castigo."],
+      ["Por sacar de contrabando al dragón de Hagrid", "Los pescan de madrugada en la torre. Draco también termina castigado, por andar espiando."]
+    ]
+  },
+  {
+    era: "El bosque prohibido",
+    q: "¿Qué centauro salva a Harry de la figura encapuchada?",
+    a: 0,
+    opts: [
+      ["Firenze", "Lo carga sobre su lomo, cosa que enfurece a los demás centauros por rebajarse a hacer de caballo."],
+      ["Bane", "Es el que más se opone a que Firenze lo ayude."],
+      ["Ronan", "Aparece, pero se limita a hablar de los planetas."],
+      ["Magorian", "Ese centauro entra en escena en libros posteriores."]
+    ]
+  },
+  {
+    era: "El dragón",
+    q: "¿Qué pasa con Norberto?",
+    a: 1,
+    opts: [
+      ["Hagrid lo esconde en el bosque", "Crece demasiado rápido para eso."],
+      ["Lo mandan a Rumanía, con Charlie Weasley", "Charlie trabaja allá en una reserva de dragones. Se lo llevan desde la torre más alta del castillo."],
+      ["Dumbledore lo entrega al Ministerio", "Nunca interviene el Ministerio."],
+      ["Se escapa solo", "No: hay toda una operación nocturna para sacarlo."]
+    ]
+  },
+  {
+    era: "Las pruebas",
+    q: "¿Cómo consiguen pasar al perro de tres cabezas?",
+    a: 2,
+    opts: [
+      ["Con un hechizo aturdidor", "No dominan nada semejante en primer año."],
+      ["Dándole comida", "No hay ningún cebo."],
+      ["Con música", "Fluffy se duerme apenas suena algo. Hagrid lo dejó escapar en una charla, y por eso Quirrell también lo supo."],
+      ["Por un pasadizo lateral", "La trampilla está justo debajo del perro."]
+    ]
+  },
+  {
+    era: "Las pruebas",
+    q: "¿Quién resuelve el acertijo de las pociones?",
+    a: 3,
+    opts: [
+      ["Harry", "Él pasa la prueba, pero no la descifra."],
+      ["Ron", "Ron ya había quedado atrás, en el ajedrez."],
+      ["Nadie: rompen las botellas", "Las botellas hay que beberlas, no romperlas."],
+      ["Hermione", "No es magia sino lógica pura, y ella comenta que la mayoría de los magos son incapaces de resolverla."]
+    ]
+  },
+  {
+    era: "Las pruebas",
+    q: "¿Quién se sacrifica en la partida de ajedrez gigante?",
+    a: 0,
+    opts: [
+      ["Ron", "Se pone él mismo como caballo y deja que la reina lo derribe para que Harry pueda dar jaque mate."],
+      ["Hermione", "Ella queda para atender a Ron después."],
+      ["Harry", "Es quien debe seguir adelante."],
+      ["Nadie: ganan sin perder piezas", "Imposible: es una partida real."]
+    ]
+  },
+  {
+    era: "La cámara final",
+    q: "¿Dónde estaba escondido Voldemort?",
+    a: 1,
+    opts: [
+      ["En el espejo", "El espejo solo guardaba la piedra."],
+      ["En la nuca de Quirrell, bajo el turbante", "Por eso Quirrell olía a ajo y llevaba siempre la cabeza envuelta. La cicatriz le dolía a Harry cuando estaban de espaldas."],
+      ["En el sótano del castillo", "No hay tal escondite."],
+      ["Poseyendo a Snape", "Toda la novela empuja a pensar eso, y ahí está la trampa."]
+    ]
+  },
+  {
+    era: "La cámara final",
+    q: "¿Por qué Quirrell no puede tocar a Harry sin quemarse?",
+    a: 2,
+    opts: [
+      ["Por la cicatriz", "La cicatriz es consecuencia, no causa."],
+      ["Por la capa invisible", "No la lleva puesta en ese momento."],
+      ["Por la protección que dejó su madre al morir por él", "Un amor así deja una marca en la piel. Dumbledore se lo explica en la enfermería."],
+      ["Por la piedra que llevaba en el bolsillo", "La piedra no protege de nada por sí sola."]
+    ]
+  },
+  {
+    era: "La cámara final",
+    q: "¿Cómo logra Harry sacar la piedra del espejo?",
+    a: 3,
+    opts: [
+      ["Rompiendo el cristal", "El espejo queda intacto."],
+      ["Diciendo una contraseña", "No hay ninguna."],
+      ["Se la entrega Dumbledore", "Dumbledore llega después, cuando ya todo pasó."],
+      ["Porque quería encontrarla, no usarla", "Ese fue el encantamiento de Dumbledore: solo la obtiene quien no piensa aprovecharla. La piedra le cae en el bolsillo."]
+    ]
+  },
+  {
+    era: "El banquete final",
+    q: "¿Cuántos puntos le da Dumbledore a Neville, y por qué pesan tanto?",
+    a: 0,
+    opts: [
+      ["Diez, y con esos diez Gryffindor gana la copa", "Se los da por enfrentarse a sus amigos, que según él cuesta más que enfrentarse a un enemigo."],
+      ["Cincuenta, empatando con Slytherin", "Cincuenta reciben Ron y Hermione; a él le corresponden menos y deciden todo."],
+      ["Cinco, sin cambiar nada", "Cambian todo, y son diez."],
+      ["Ninguno: Neville no recibe puntos", "Sí los recibe, y es el momento más celebrado del banquete."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const flamesEl = document.getElementById("flames");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const f = document.createElement("span");
+  f.className = "flame";
+  flamesEl.appendChild(f);
+});
+const flames = [...flamesEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done){
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 20";
+    return;
+  }
+  flames.forEach((f,idx) => f.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 20";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  flames[i].classList.remove("now");
+  flames[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi calificación" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length){ render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n >= 18) return ["Extraordinario", "Cámara 713, acebo y pluma de fénix. Te sabés el libro de memoria."];
+  if (n >= 15) return ["Supera las expectativas", "Muy buen curso. Se te escapan un par de números."];
+  if (n >= 11) return ["Aceptable", "Aprobás con la trama principal."];
+  if (n >= 7)  return ["Insatisfactorio", "Viste la película y te fiaste de eso."];
+  return ["Trol", "Diez puntos para Neville y a repasar."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/20</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Veinte de veinte. Copa de la casa asegurada.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    flames.forEach(f => f.className = "flame");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>

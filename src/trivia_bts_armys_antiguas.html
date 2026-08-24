@@ -1,0 +1,543 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen de admisión ARMY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --board:#1b2a24;
+    --board-2:#16221d;
+    --chalk:#e9e5d8;
+    --chalk-dim:#9aa79f;
+    --purple:#a289f0;
+    --purple-ink:#2a1f4a;
+    --coral:#dd6274;
+    --line:rgba(233,229,216,.16);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--board);
+    background-image:
+      radial-gradient(120% 80% at 15% 0%, rgba(162,137,240,.10), transparent 60%),
+      radial-gradient(100% 60% at 90% 100%, rgba(233,229,216,.05), transparent 60%);
+    color:var(--chalk);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+
+  /* ── Encabezado ───────────────────────── */
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--purple);margin:0 0 8px
+  }
+  h1{
+    font-family:'Anton',Impact,sans-serif;font-weight:400;
+    font-size:clamp(30px,9vw,46px);line-height:.95;letter-spacing:.01em;
+    margin:0;text-transform:uppercase;
+  }
+  h1 em{font-style:normal;color:var(--purple)}
+  .sub{color:var(--chalk-dim);font-size:14px;margin:10px 0 0}
+
+  /* ── Marcas de asistencia (firma) ─────── */
+  .tallies{display:flex;flex-wrap:wrap;gap:5px;margin:16px 0 0}
+  .tally{
+    width:7px;height:22px;border-radius:1px;
+    background:rgba(233,229,216,.13);
+    transform:skewX(-12deg);
+    transition:background .25s ease;
+  }
+  .tally.hit{background:var(--purple)}
+  .tally.miss{background:var(--coral)}
+  .tally.now{
+    background:rgba(233,229,216,.4);
+    animation:blink 1.4s ease-in-out infinite;
+  }
+  @keyframes blink{50%{opacity:.35}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;
+    color:var(--chalk-dim);margin:12px 0 0;display:flex;justify-content:space-between
+  }
+
+  /* ── Pregunta ─────────────────────────── */
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--chalk-dim);margin:26px 0 10px
+  }
+  .q-text{
+    font-family:'Anton',Impact,sans-serif;font-weight:400;
+    font-size:clamp(21px,5.6vw,27px);line-height:1.15;margin:0 0 20px;
+  }
+
+  /* ── Opciones ─────────────────────────── */
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--board-2);color:var(--chalk);
+    border:1px solid var(--line);border-radius:3px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(162,137,240,.55)}
+  .opt:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--chalk-dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--purple);background:rgba(162,137,240,.14)}
+  .opt.correct .letter{color:var(--purple)}
+  .opt.wrong{border-color:var(--coral);background:rgba(221,98,116,.10)}
+  .opt.wrong .letter{color:var(--coral)}
+  .opt.faded{opacity:.5}
+  .note{
+    display:block;margin-top:7px;font-size:13.5px;line-height:1.45;
+    color:var(--chalk-dim);
+  }
+  .opt.correct .note{color:#d9cdfb}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--purple)}
+  .opt.wrong .verdict{color:var(--coral)}
+
+  /* ── Pie ──────────────────────────────── */
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--purple);color:var(--purple-ink);
+    border:0;border-radius:3px;padding:14px;
+    font-family:'Anton',Impact,sans-serif;font-size:17px;
+    letter-spacing:.05em;text-transform:uppercase;
+  }
+  .next:hover{background:#b6a1f5}
+  .next:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+  .hidden{display:none}
+
+  /* ── Boletín final ────────────────────── */
+  .card{border:1px solid var(--line);border-radius:3px;padding:22px 18px;margin-top:8px}
+  .score{
+    font-family:'Anton',Impact,sans-serif;font-size:64px;line-height:.9;color:var(--purple)
+  }
+  .score span{font-size:24px;color:var(--chalk-dim)}
+  .rank{
+    font-family:'Anton',Impact,sans-serif;font-size:clamp(22px,6vw,30px);
+    text-transform:uppercase;line-height:1.05;margin:14px 0 6px
+  }
+  .rank-note{color:var(--chalk-dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--chalk-dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{
+    border-left:2px solid var(--coral);padding-left:12px;font-size:14px
+  }
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--purple)}
+  .all-good{color:var(--purple);font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+  }
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Promoción 2013 · solo para veteranas</p>
+    <h1>Examen de<br>admisión <em>ARMY</em></h1>
+    <p class="sub">20 preguntas de la era escolar en adelante. Una sola oportunidad por pregunta.</p>
+    <div class="tallies" id="tallies" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "13 de junio de 2013",
+    q: "¿En qué programa musical hizo BTS su escenario de debut?",
+    a: 0,
+    opts: [
+      ["M Countdown", "Debutaron el 13 de junio de 2013 en M Countdown de Mnet con «No More Dream»."],
+      ["Music Bank", "Se presentaron ahí en los días siguientes, pero el escenario de debut ya había pasado."],
+      ["Inkigayo", "El de SBS llegó después dentro de la misma promoción."],
+      ["Show Champion", "También vino después; no fue la primera presentación."]
+    ]
+  },
+  {
+    era: "Discografía temprana",
+    q: "¿Cuál fue el primer lanzamiento de BTS?",
+    a: 1,
+    opts: [
+      ["O!RUL8,2?", "Es el primer mini álbum, de septiembre de 2013. Vino segundo."],
+      ["2 Cool 4 Skool", "Single álbum publicado el 12 de junio de 2013, un día antes del debut en televisión."],
+      ["Skool Luv Affair", "Segundo mini álbum, febrero de 2014. Cierra la trilogía escolar."],
+      ["Dark & Wild", "Primer álbum de estudio completo, agosto de 2014."]
+    ]
+  },
+  {
+    era: "9 de julio de 2013",
+    q: "¿Qué significa el acrónimo ARMY?",
+    a: 2,
+    opts: [
+      ["All Right, My Youth", "Suena bien, pero no es el acrónimo oficial."],
+      ["Always Ready, My Youth", "Inventado por el fandom con los años, no es el original."],
+      ["Adorable Representative M.C. for Youth", "Ese es el oficial. La idea es que el ejército y la armadura van juntos: BTS y ARMY."],
+      ["Adorable Real Music Youth", "No corresponde a ninguna versión oficial."]
+    ]
+  },
+  {
+    era: "Fandom",
+    q: "¿Cuándo se anunció oficialmente el nombre del fandom?",
+    a: 1,
+    opts: [
+      ["12 de junio de 2013", "Esa es la fecha de 2 Cool 4 Skool, no la del fandom."],
+      ["9 de julio de 2013", "Menos de un mes después del debut. Por eso el 9 de julio se celebra como el ARMY Day."],
+      ["13 de junio de 2013", "Es el debut en M Countdown, que se celebra aparte."],
+      ["17 de agosto de 2013", "No corresponde a ningún hito del fandom."]
+    ]
+  },
+  {
+    era: "5 de mayo de 2015",
+    q: "¿Con qué canción y en qué programa ganaron su primera victoria?",
+    a: 2,
+    opts: [
+      ["«Boy In Luv» en Music Bank", "Fue un éxito de 2014, pero no les dio el primer trofeo."],
+      ["«Danger» en Inkigayo", "Nunca ganó; de hecho fue el promocional que peor rindió de esa etapa."],
+      ["«I Need U» en The Show", "Primera victoria de su carrera, en The Show de SBS MTV. Jin y Jungkook lloraron en el escenario."],
+      ["«Dope» en Show Champion", "«Dope» tuvo una vida larguísima en YouTube, pero llegó después."]
+    ]
+  },
+  {
+    era: "Nombres",
+    q: "¿De dónde sale el nombre artístico de Suga?",
+    a: 3,
+    opts: [
+      ["De lo dulce que es su personalidad", "Es la explicación que circula, pero no es el origen real."],
+      ["Del nombre de su barrio en Daegu", "Ese dato lo usó para Agust D, no para Suga."],
+      ["De un personaje de anime", "No tiene relación."],
+      ["De «Shooting Guard», su posición en básquet", "Jugaba de escolta y tomó las iniciales SU-GA."]
+    ]
+  },
+  {
+    era: "Pre-debut",
+    q: "¿A qué crew de baile callejero perteneció J-Hope en Gwangju?",
+    a: 0,
+    opts: [
+      ["Neuron", "Ahí bailaba popping antes de entrar a Big Hit, y llegó a ganar competencias regionales."],
+      ["Jinjo Crew", "Crew de b-boys real y muy conocido, pero sin relación con él."],
+      ["Prepix", "Equipo de coreógrafos que trabajó con varios grupos, no era su crew."],
+      ["Morning of Owl", "Otro crew de b-boying coreano famoso, tampoco es el suyo."]
+    ]
+  },
+  {
+    era: "Formación",
+    q: "¿Quién fue el último miembro en entrar a la alineación final antes del debut?",
+    a: 1,
+    opts: [
+      ["V", "Trampa clásica: V fue el último en ser revelado al público, pero llevaba tiempo entrenando."],
+      ["Jimin", "Entró en 2012, el último en sumarse. Venía de Busan y fue recomendado por un profesor de baile."],
+      ["Jungkook", "Fichó en 2011, bastante antes."],
+      ["J-Hope", "Fue de los primeros en entrar como aprendiz."]
+    ]
+  },
+  {
+    era: "Agosto de 2014",
+    q: "¿Cuál fue su primer álbum de estudio completo en coreano?",
+    a: 2,
+    opts: [
+      ["The Most Beautiful Moment in Life, Pt.1", "Es un mini álbum de 2015."],
+      ["Skool Luv Affair", "También mini álbum, de febrero de 2014."],
+      ["Dark & Wild", "Agosto de 2014, con «Danger» y «War of Hormone». El primero de larga duración."],
+      ["Wings", "Es el segundo álbum de estudio, de 2016."]
+    ]
+  },
+  {
+    era: "Wings, 2016",
+    q: "¿Qué novela inspiró el concepto del álbum Wings?",
+    a: 1,
+    opts: [
+      ["Siddhartha", "Es del mismo autor, Hermann Hesse, pero no es la del concepto."],
+      ["Demian", "La cita del huevo y el pájaro abre los cortos de Wings. Big Hit incluso regaló ejemplares."],
+      ["El guardián entre el centeno", "No tiene vínculo con el álbum."],
+      ["El principito", "Aparece en referencias de fans, pero no es la base de Wings."]
+    ]
+  },
+  {
+    era: "Mixtapes",
+    q: "¿Cuál fue el primer mixtape de un miembro de BTS?",
+    a: 0,
+    opts: [
+      ["RM, de RM (2015)", "Publicado gratis en marzo de 2015. El primero del grupo."],
+      ["Agust D, de Suga (2016)", "Salió en agosto de 2016, más de un año después."],
+      ["Hope World, de J-Hope (2018)", "Llegó recién en marzo de 2018."],
+      ["mono, de RM (2018)", "Es su segundo trabajo en solitario, y él mismo lo llamó «playlist»."]
+    ]
+  },
+  {
+    era: "Suga",
+    q: "¿Qué significa «Agust D»?",
+    a: 3,
+    opts: [
+      ["Es «agosto» con una D de Daegu", "El mes no tiene nada que ver."],
+      ["Viene de «August Dream»", "Interpretación popular, pero falsa."],
+      ["Es el nombre de su abuelo", "No, no hay ninguna referencia familiar."],
+      ["Es «DT Suga» al revés, con DT por Daegu Town", "Se lee de atrás hacia adelante y ahí aparece su ciudad."]
+    ]
+  },
+  {
+    era: "Premios",
+    q: "¿Cuál fue el primer daesang de BTS?",
+    a: 1,
+    opts: [
+      ["Artista del Año en los MAMA 2016", "Lo ganaron, pero fue el 2 de diciembre: dos semanas más tarde."],
+      ["Álbum del Año en los MMA 2016, por Wings", "19 de noviembre de 2016. El primero de todos, y el discurso quedó grabado en la memoria del fandom."],
+      ["Mejor Artista Novato en los MAMA 2013", "Fue un premio importante, pero de categoría novato, no un daesang."],
+      ["Canción del Año en los MMA 2017", "Ese vino después, con «Spring Day»."]
+    ]
+  },
+  {
+    era: "Julio de 2017",
+    q: "¿Qué segundo significado adoptaron las siglas BTS junto con el nuevo logo?",
+    a: 2,
+    opts: [
+      ["Bring The Soul", "Es el título de una película del grupo, no del acrónimo."],
+      ["Bulletproof To Success", "No existe como lectura oficial."],
+      ["Beyond The Scene", "Se presentó en julio de 2017 con la identidad visual nueva: jóvenes que van más allá de la realidad que ven."],
+      ["Boys To Stars", "Invención de fans."]
+    ]
+  },
+  {
+    era: "Origen",
+    q: "¿Qué significa 방탄소년단 (Bangtan Sonyeondan)?",
+    a: 0,
+    opts: [
+      ["Escuadrón juvenil a prueba de balas", "La idea original era frenar los prejuicios contra los adolescentes, como un chaleco antibalas."],
+      ["Los siete que resisten", "No tiene relación con el nombre."],
+      ["Jóvenes en flor", "Eso se acerca más a hwayangyeonhwa, que es otra cosa."],
+      ["Guardianes de la juventud", "Suena parecido, pero no es la traducción."]
+    ]
+  },
+  {
+    era: "Pre-debut",
+    q: "¿Cómo llegó Jin a Big Hit?",
+    a: 3,
+    opts: [
+      ["Audicionó en Superstar K", "Ese fue Jungkook, en la temporada rodada en Daegu."],
+      ["Ganó una competencia de rap de la agencia", "Suga entró así, quedando segundo en el concurso Hit It de 2010."],
+      ["Lo recomendó RM", "No hubo tal recomendación."],
+      ["Lo captaron en la calle", "Un empleado de la agencia lo abordó cerca de su universidad, donde estudiaba actuación."]
+    ]
+  },
+  {
+    era: "Love Yourself: Her",
+    q: "¿Cuál es la pista oculta del álbum?",
+    a: 2,
+    opts: [
+      ["«Outro: Her»", "Está en el tracklist normal, a la vista de todos."],
+      ["«Skit: Billboard Music Awards Speech»", "También figura en la lista oficial."],
+      ["«Sea» (바다)", "Pista oculta al final del disco. Habla del desierto y el mar: de los años sin nada."],
+      ["«Magic Shop»", "Pertenece a Love Yourself: Tear y nunca fue oculta."]
+    ]
+  },
+  {
+    era: "2013",
+    q: "¿Cuál fue el primer programa de variedades propio de BTS?",
+    a: 1,
+    opts: [
+      ["American Hustle Life", "Es de 2014, grabado en Los Ángeles."],
+      ["Rookie King: Channel Bangtan", "Se emitió en septiembre de 2013, apenas meses después del debut."],
+      ["Run BTS!", "Empezó en agosto de 2015."],
+      ["Bon Voyage", "El primer viaje, a Escandinavia, fue en 2016."]
+    ]
+  },
+  {
+    era: "Festa 2018",
+    q: "¿Quiénes interpretan «Ddaeng», publicada el 13 de junio de 2018?",
+    a: 0,
+    opts: [
+      ["RM, Suga y J-Hope", "La línea de rap la soltó gratis por el aniversario, y se convirtió en canción de culto del fandom."],
+      ["Suga en solitario", "Aporta el verso más citado, pero no es un tema suyo solo."],
+      ["La línea vocal", "Ellos publicaron otras canciones de Festa, no esta."],
+      ["Los siete miembros", "Aquí solo participan los tres raperos."]
+    ]
+  },
+  {
+    era: "2015–2016",
+    q: "¿Qué significa 화양연화 (hwayangyeonhwa)?",
+    a: 2,
+    opts: [
+      ["Sangre, sudor y lágrimas", "Es el título de un sencillo de Wings, no la expresión."],
+      ["El mapa del alma", "Corresponde a los álbumes de 2019 y 2020."],
+      ["El momento más hermoso de la vida", "La era HYYH gira alrededor de esa idea: la belleza y la fragilidad de la juventud a la vez."],
+      ["Los días de escuela", "Esa fue la trilogía anterior, de 2013 y 2014."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const talliesEl = document.getElementById("tallies");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const t = document.createElement("span");
+  t.className = "tally";
+  talliesEl.appendChild(t);
+});
+const tallies = [...talliesEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done) {
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 20";
+    return;
+  }
+  tallies.forEach((t,idx) => t.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 20";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  tallies[i].classList.remove("now");
+  tallies[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi boletín" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length) { render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n >= 18) return ["Estuviste el 13 de junio", "Esto ya no es fandom, es memoria histórica. No hay nada que enseñarte."];
+  if (n >= 15) return ["Promoción Skool Luv Affair", "Entraste en la era escolar y te quedaste. Se te escapan detalles finos, nada más."];
+  if (n >= 11) return ["Promoción Hwayangyeonhwa", "Llegaste con «I Need U» como media Corea. Base sólida, huecos en el pre-debut."];
+  if (n >= 7)  return ["Promoción Wings", "Te subiste cuando ya volaban. Te falta la parte de abajo del iceberg."];
+  return ["Ingresante", "Hay siete años de archivo esperándote. Empezá por Rookie King."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/20</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Veinte de veinte. Nada que repasar.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    tallies.forEach(t => t.className = "tally");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>

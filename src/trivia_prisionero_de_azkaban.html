@@ -1,0 +1,517 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El prisionero de Azkaban · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --night:#131a24;
+    --night-2:#0f151d;
+    --ink:#e2ddd0;
+    --ink-dim:#8d96a5;
+    --gold:#d0a851;
+    --gold-ink:#2b2110;
+    --grim:#bf5b6a;
+    --line:rgba(226,221,208,.15);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--night);
+    background-image:
+      radial-gradient(90% 55% at 78% -5%, rgba(208,168,81,.13), transparent 62%),
+      radial-gradient(110% 70% at 0% 100%, rgba(191,91,106,.07), transparent 60%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--gold);margin:0 0 10px
+  }
+  h1{
+    font-family:'Spectral',Georgia,serif;font-weight:700;
+    font-size:clamp(28px,7.6vw,40px);line-height:1.02;margin:0;
+  }
+  h1 em{font-style:italic;font-weight:400;color:var(--gold)}
+  .sub{color:var(--ink-dim);font-size:14px;margin:12px 0 0}
+
+  /* Fases lunares: una por pregunta */
+  .moons{display:flex;flex-wrap:wrap;gap:7px;margin:18px 0 0}
+  .moon{
+    width:13px;height:13px;border-radius:50%;
+    border:1px solid rgba(226,221,208,.22);
+    background:transparent;transition:background .3s ease,box-shadow .3s ease;
+  }
+  .moon.hit{background:var(--gold);border-color:var(--gold);box-shadow:0 0 9px rgba(208,168,81,.5)}
+  .moon.miss{background:var(--night-2);border-color:var(--grim)}
+  .moon.now{border-color:var(--ink);animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.4}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;
+    color:var(--ink-dim);margin:14px 0 0;display:flex;justify-content:space-between
+  }
+
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink-dim);margin:28px 0 10px
+  }
+  .q-text{
+    font-family:'Spectral',Georgia,serif;font-weight:600;
+    font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px;
+  }
+
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--night-2);color:var(--ink);
+    border:1px solid var(--line);border-radius:2px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(208,168,81,.6)}
+  .opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--ink-dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--gold);background:rgba(208,168,81,.12)}
+  .opt.correct .letter{color:var(--gold)}
+  .opt.wrong{border-color:var(--grim);background:rgba(191,91,106,.10)}
+  .opt.wrong .letter{color:var(--grim)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--ink-dim)}
+  .opt.correct .note{color:#e8d5a8}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--gold)}
+  .opt.wrong .verdict{color:var(--grim)}
+
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--gold);color:var(--gold-ink);
+    border:0;border-radius:2px;padding:14px;
+    font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px;
+    letter-spacing:.02em;
+  }
+  .next:hover{background:#dfb965}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--gold)}
+  .score span{font-size:23px;color:var(--ink-dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--ink-dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--ink-dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--grim);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--gold)}
+  .all-good{color:var(--gold);font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Tercer curso · basado en el libro</p>
+    <h1>Juro solemnemente<br><em>que mis intenciones<br>no son buenas</em></h1>
+    <p class="sub">20 preguntas sobre El prisionero de Azkaban. Varias cambian en la película: acá vale el libro.</p>
+    <div class="moons" id="moons" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "Privet Drive",
+    q: "¿Qué le hace Harry a tía Marge sin querer?",
+    a: 2,
+    opts: [
+      ["La convierte en cerda", "Eso se lo intentó hacer Hagrid a Dudley en el primer libro, y le salió una cola."],
+      ["Le hace crecer el pelo", "No ocurre nada parecido."],
+      ["La infla como un globo", "Se hincha hasta salir flotando por el techo del jardín. El Ministerio manda un escuadrón a desinflarla."],
+      ["La deja muda", "Ojalá, pero no."]
+    ]
+  },
+  {
+    era: "El Autobús Noctámbulo",
+    q: "¿Con qué nombre falso se presenta Harry al subir?",
+    a: 1,
+    opts: [
+      ["Ernie Prang", "Es el nombre del conductor del autobús."],
+      ["Neville Longbottom", "Lo dice de apuro, y para su desgracia Stan lo repite delante de medio mundo."],
+      ["Godric Gryffindor", "Demasiado obvio incluso para Harry."],
+      ["Roonil Wazlib", "Ese seudónimo aparece mucho después, y es de Ron."]
+    ]
+  },
+  {
+    era: "El Autobús Noctámbulo",
+    q: "¿Quién es el cobrador del autobús?",
+    a: 0,
+    opts: [
+      ["Stan Shunpike", "El joven de granos que le recita las tarifas y le vende el chocolate caliente."],
+      ["Ernie Prang", "Es el conductor, un mago muy mayor con lentes gruesos."],
+      ["Tom", "Es el tabernero del Caldero Chorreante."],
+      ["Dedalus Diggle", "Aparece en otros momentos de la saga, no en el autobús."]
+    ]
+  },
+  {
+    era: "Adivinación",
+    q: "¿Qué ve Trelawney en el fondo de la taza de Harry?",
+    a: 3,
+    opts: [
+      ["Una calavera", "No es la figura que menciona."],
+      ["Un cuervo", "Tampoco aparece."],
+      ["Una serpiente", "No forma parte de la lectura."],
+      ["El Grim", "El perro negro que anuncia la muerte. Termina siendo Sirius en su forma animaga."]
+    ]
+  },
+  {
+    era: "Defensa Contra las Artes Oscuras",
+    q: "¿Qué forma adopta el boggart de Lupin?",
+    a: 2,
+    opts: [
+      ["Un dementor", "Ese es el de Harry."],
+      ["Un lobo", "Sería lo esperable, pero no."],
+      ["Una esfera plateada: la luna llena", "Los alumnos creen que es una bola de cristal. Es la pista de su licantropía escondida a plena vista."],
+      ["Voldemort", "No es lo que más teme."]
+    ]
+  },
+  {
+    era: "Defensa Contra las Artes Oscuras",
+    q: "¿Y el boggart de Harry?",
+    a: 1,
+    opts: [
+      ["Voldemort", "Es lo que todos esperaban, incluido Lupin al principio."],
+      ["Un dementor", "Teme al miedo mismo. Lupin le dice que eso habla muy bien de él."],
+      ["Su tío Vernon", "No representa nada para él a esa altura."],
+      ["Un basilisco", "Pertenece al libro anterior."]
+    ]
+  },
+  {
+    era: "El mapa del merodeador",
+    q: "¿Qué frase activa el mapa?",
+    a: 0,
+    opts: [
+      ["«Juro solemnemente que mis intenciones no son buenas»", "Y para borrarlo hay que decir «travesura realizada»."],
+      ["«Travesura realizada»", "Al revés: esa es la que lo apaga."],
+      ["«Abre sésamo»", "No es un hechizo del libro."],
+      ["«Dissendium»", "Esa abre la joroba de la bruja tuerta, no el mapa."]
+    ]
+  },
+  {
+    era: "El mapa del merodeador",
+    q: "¿Cómo llega el mapa a manos de Harry?",
+    a: 3,
+    opts: [
+      ["Lo encuentra en la Sala de los Menesteres", "Esa sala aparece dos libros después."],
+      ["Se lo entrega Lupin", "Lupin lo reconoce enseguida, pero se lo quita, no se lo da."],
+      ["Lo hereda de su padre en el testamento", "Nada de eso ocurre."],
+      ["Se lo regalan Fred y George", "Lo habían robado del despacho de Filch en primer año y se lo ceden para que pueda ir a Hogsmeade."]
+    ]
+  },
+  {
+    era: "Los merodeadores",
+    q: "¿Cuál es el apodo de Sirius y en qué se transforma?",
+    a: 1,
+    opts: [
+      ["Lunático, y se transforma en lobo", "Lunático es Lupin, y su transformación no es voluntaria."],
+      ["Canuto, y se transforma en perro", "Un perro negro enorme, que todos confunden con el Grim."],
+      ["Cornamenta, y se transforma en ciervo", "Cornamenta era James, el padre de Harry."],
+      ["Colagusano, y se transforma en rata", "Ese es Peter Pettigrew."]
+    ]
+  },
+  {
+    era: "Torre de Gryffindor",
+    q: "¿Cómo consiguió Sirius entrar al dormitorio en su segundo intento?",
+    a: 2,
+    opts: [
+      ["Robó una capa invisible", "No usa ninguna capa."],
+      ["Imperius sobre un prefecto", "Esa maldición no aparece hasta más adelante en la saga."],
+      ["Con la lista de contraseñas que Neville había anotado y perdió", "Neville las escribía porque nunca las recordaba. El papel terminó en manos equivocadas."],
+      ["Entró por una ventana", "La torre está demasiado alta y protegida."]
+    ]
+  },
+  {
+    era: "Retratos",
+    q: "¿Quién reemplaza a la Dama Gorda tras el ataque de Sirius?",
+    a: 0,
+    opts: [
+      ["Sir Cadogan", "El caballero del poni gordo, que cambia la contraseña a diario y desafía a duelo a todo el mundo."],
+      ["El Fraile Gordo", "Es el fantasma de Hufflepuff, no un retrato."],
+      ["Violet", "Es amiga de la Dama Gorda, pero no la reemplaza."],
+      ["Nadie: la puerta queda abierta", "Jamás dejarían la torre sin custodia."]
+    ]
+  },
+  {
+    era: "Hermione",
+    q: "¿Qué asignatura abandona Hermione ese año?",
+    a: 1,
+    opts: [
+      ["Estudios Muggles", "La mantiene, incluso siendo hija de muggles."],
+      ["Adivinación", "Se harta de Trelawney, le grita que es un fraude y se va dando un portazo."],
+      ["Runas Antiguas", "Es de sus favoritas."],
+      ["Aritmancia", "Tampoco: la sigue cursando."]
+    ]
+  },
+  {
+    era: "Hermione",
+    q: "¿Cómo logra asistir a clases que se dictan a la misma hora?",
+    a: 2,
+    opts: [
+      ["Con un encantamiento de desdoblamiento", "No existe tal hechizo en el libro."],
+      ["Con la capa invisible de Harry", "Estar invisible no la duplica."],
+      ["Con un giratiempo autorizado por McGonagall", "La profesora tuvo que pedir permiso al Ministerio. Ese mismo objeto salva dos vidas al final."],
+      ["Los profesores le dan clases privadas", "No hay ningún arreglo semejante."]
+    ]
+  },
+  {
+    era: "Lupin y Snape",
+    q: "¿Qué poción le prepara Snape a Lupin todos los meses?",
+    a: 3,
+    opts: [
+      ["Poción multijugos", "Es la del libro anterior."],
+      ["Felix Felicis", "Aparece recién en el sexto libro."],
+      ["Veritaserum", "Snape la menciona en otros momentos, no acá."],
+      ["La poción matalobos", "Le permite conservar la mente humana durante la transformación. Es muy difícil de elaborar."]
+    ]
+  },
+  {
+    era: "Final de curso",
+    q: "¿Por qué renuncia Lupin a su puesto?",
+    a: 0,
+    opts: [
+      ["Snape dejó saber que es hombre lobo", "Lo soltó ante los alumnos de Slytherin y a la mañana siguiente lo sabía todo el colegio."],
+      ["Dumbledore lo despide", "Al contrario: le pide que se quede."],
+      ["Lo reclama la Orden del Fénix", "Esa organización se retoma dos libros después."],
+      ["Se marcha con Sirius", "Sirius huye solo, en Buckbeak."]
+    ]
+  },
+  {
+    era: "Navidad",
+    q: "¿Qué escoba recibe Harry y quién se la manda?",
+    a: 2,
+    opts: [
+      ["Una Nimbus 2001, de Malfoy padre", "Esas se las compró Lucius al equipo de Slytherin en el libro anterior."],
+      ["Una Nimbus 2000, de McGonagall", "Esa fue en primer año, y el Sauce Boxeador la destroza en este."],
+      ["Una Saeta de Fuego, sin remitente", "Llega anónima, McGonagall la confisca por seguridad, y recién al final se sabe que la mandó Sirius."],
+      ["Una Barredora 7, de los Weasley", "Es la escoba vieja del equipo, nadie se la regala."]
+    ]
+  },
+  {
+    era: "Quidditch",
+    q: "¿Contra qué equipo jugaba Harry cuando cayó de la escoba por los dementores?",
+    a: 1,
+    opts: [
+      ["Slytherin", "El partido con Slytherin se pospone por el clima y se juega más adelante."],
+      ["Hufflepuff", "Bajo una tormenta feroz, y Cedric Diggory atrapa la snitch sin darse cuenta de la caída."],
+      ["Ravenclaw", "Contra ellos juegan después, ya con la Saeta de Fuego."],
+      ["No estaba jugando", "Sí lo estaba: fue en pleno partido."]
+    ]
+  },
+  {
+    era: "A orillas del lago",
+    q: "¿Quién conjura el patronus que salva a Harry y Sirius?",
+    a: 3,
+    opts: [
+      ["James Potter", "Es lo que Harry cree en el momento, porque el patronus tiene forma de ciervo."],
+      ["Dumbledore", "No está en el lago esa noche."],
+      ["Sirius", "Está demasiado débil por los dementores."],
+      ["El propio Harry, viajando en el tiempo", "Puede hacerlo porque ya se vio hacerlo. Ese es el nudo de todo el capítulo."]
+    ]
+  },
+  {
+    era: "Hogsmeade",
+    q: "¿Por dónde entra Harry al pueblo sin permiso?",
+    a: 0,
+    opts: [
+      ["Por la joroba de la estatua de la bruja tuerta", "Se abre con «dissendium» y desemboca en el sótano de Honeydukes."],
+      ["Por el Sauce Boxeador", "Ese pasadizo lleva a la Casa de los Gritos, no al pueblo."],
+      ["Por las cocinas", "Los elfos no tienen salida al exterior."],
+      ["En el carruaje de los thestrals", "Aparecen recién en el quinto libro."]
+    ]
+  },
+  {
+    era: "Últimas páginas",
+    q: "¿Qué le envía Sirius a Ron como compensación por Scabbers?",
+    a: 2,
+    opts: [
+      ["Una lechuza parda que Ron llama Errol", "Errol es la lechuza vieja de la familia Weasley, y ya la tenían."],
+      ["Un sapo", "Ese es Trevor, y es de Neville."],
+      ["Una lechuza diminuta, que Ginny bautiza Pigwidgeon", "Ron detesta el nombre pero le queda. Le dice Pig para abreviar."],
+      ["Un gato", "Crookshanks ya cumple ese papel, y es de Hermione."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const moonsEl = document.getElementById("moons");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const m = document.createElement("span");
+  m.className = "moon";
+  moonsEl.appendChild(m);
+});
+const moons = [...moonsEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done){
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 20";
+    return;
+  }
+  moons.forEach((m,idx) => m.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 20";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  moons[i].classList.remove("now");
+  moons[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi calificación" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length){ render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n >= 18) return ["Extraordinario", "Nivel merodeador. Te sabés el libro, no la película."];
+  if (n >= 15) return ["Supera las expectativas", "Muy sólido. Se te escapan detalles del segundo plano."];
+  if (n >= 11) return ["Aceptable", "Aprobás, pero con la trama gruesa nada más."];
+  if (n >= 7)  return ["Insatisfactorio", "Te acordás de las escenas, no de los datos."];
+  return ["Trol", "Recomendación: releer, empezando por el capítulo del boggart."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/20</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Veinte de veinte. Travesura realizada.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    moons.forEach(m => m.className = "moon");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>

@@ -1,0 +1,356 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las reliquias de la muerte · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --deep:#111113;
+    --deep-2:#0c0c0e;
+    --ink:#e8e5dd;
+    --dim:#8b8880;
+    --bone:#ded7c4;
+    --bone-ink:#17160f;
+    --blood:#b8505f;
+    --line:rgba(232,229,221,.14);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--deep);
+    background-image:
+      radial-gradient(80% 45% at 50% -6%, rgba(222,215,196,.10), transparent 60%),
+      radial-gradient(110% 65% at 10% 105%, rgba(184,80,95,.09), transparent 62%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--bone);margin:0 0 10px}
+  h1{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(29px,7.8vw,42px);line-height:1.02;margin:0}
+  h1 em{font-style:italic;font-weight:400;color:var(--bone)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+  .marks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .mark{width:15px;height:14px;background:rgba(232,229,221,.16);clip-path:polygon(50% 0%,100% 100%,0% 100%);transition:background .3s ease}
+  .mark.hit{background:var(--bone)}
+  .mark.miss{background:rgba(184,80,95,.5)}
+  .mark.now{background:rgba(232,229,221,.45);animation:pulse 1.5s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.35}}
+  .counter{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between}
+  .q-era{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .q-text{font-family:'Spectral',Georgia,serif;font-weight:600;font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px}
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{display:block;width:100%;text-align:left;cursor:pointer;background:var(--deep-2);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:13px 14px;font:inherit;font-size:15px;transition:border-color .15s ease,background .15s ease}
+  .opt:hover:not(:disabled){border-color:rgba(222,215,196,.5)}
+  .opt:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:var(--dim);margin-right:9px}
+  .opt.correct{border-color:var(--bone);background:rgba(222,215,196,.11)}
+  .opt.correct .letter{color:var(--bone)}
+  .opt.wrong{border-color:var(--blood);background:rgba(184,80,95,.10)}
+  .opt.wrong .letter{color:var(--blood)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#ded7c4}
+  .verdict{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:5px}
+  .opt.correct .verdict{color:var(--bone)}
+  .opt.wrong .verdict{color:var(--blood)}
+  .next{margin-top:20px;width:100%;cursor:pointer;background:var(--bone);color:var(--bone-ink);border:0;border-radius:2px;padding:14px;font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px}
+  .next:hover{background:#eae3d2}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--bone)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--blood);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--bone)}
+  .all-good{color:var(--bone);font-size:14px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Séptimo libro · basado en el texto</p>
+    <h1>Harry Potter y las<br><em>reliquias de la muerte</em></h1>
+    <p class="sub">20 preguntas. El único año sin colegio, y el que más cambia respecto de las películas.</p>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "Los siete Potter",
+    q: "¿Quién muere durante el traslado de Harry desde Privet Drive?",
+    a: 2,
+    opts: [
+      ["Kingsley Shacklebolt", "Sobrevive y termina siendo ministro."],
+      ["Bill Weasley", "Sale ileso de esa noche."],
+      ["Ojoloco Moody", "Lo alcanza Voldemort en pleno vuelo. Nunca recuperan el cuerpo, y Mundungus, que iba con él, se desaparece por pánico."],
+      ["Mundungus Fletcher", "Huye, que es peor y también más propio de él."]
+    ]
+  },
+  {
+    era: "Los siete Potter",
+    q: "¿Qué lechuza no llega al final del viaje?",
+    a: 0,
+    opts: [
+      ["Hedwig", "Muere en la jaula, con la moto de Sirius bajo fuego. Es la primera pérdida del libro y marca el fin de la infancia."],
+      ["Errol", "Sigue en La Madriguera."],
+      ["Pigwidgeon", "No participa."],
+      ["Ninguna", "Sí muere una, y no es un detalle menor."]
+    ]
+  },
+  {
+    era: "El testamento",
+    q: "¿Qué le deja Dumbledore a Ron?",
+    a: 1,
+    opts: [
+      ["La espada de Gryffindor", "Se la deja a Harry, y el Ministerio se niega a entregarla."],
+      ["El desiluminador", "Parece un simple apagavelas, pero termina guiándolo de vuelta con sus amigos cuando escucha la voz de Hermione."],
+      ["Los cuentos de Beedle el Bardo", "Ese libro es para Hermione."],
+      ["La snitch de su primer partido", "Esa es para Harry, con la inscripción sobre abrirse al cierre."]
+    ]
+  },
+  {
+    era: "La boda",
+    q: "¿Cómo se interrumpe la boda de Bill y Fleur?",
+    a: 3,
+    opts: [
+      ["Con un ataque de dementores", "No aparecen ahí."],
+      ["Con un vociferador", "No hay correo."],
+      ["Con la Marca Tenebrosa en el cielo", "No la conjuran esa noche."],
+      ["Con el patronus de Kingsley anunciando que cayó el Ministerio", "Un lince plateado atraviesa la carpa y avisa que el ministro murió y que vienen en camino."]
+    ]
+  },
+  {
+    era: "El guardapelo",
+    q: "¿Dónde encuentran el guardapelo de Slytherin?",
+    a: 2,
+    opts: [
+      ["En Gringotts", "Ahí está la copa de Hufflepuff."],
+      ["En Grimmauld Place", "Estuvo, pero Mundungus lo había robado antes."],
+      ["Colgado del cuello de Umbridge, en el Ministerio", "Lo usaba como prueba de un linaje puro inventado. Se lo arrancan disfrazados con multijugos."],
+      ["En la cueva", "El de la cueva era el falso de Regulus."]
+    ]
+  },
+  {
+    era: "Las iniciales",
+    q: "¿Quién era R.A.B., el de la nota del guardapelo falso?",
+    a: 1,
+    opts: [
+      ["Rita A. Skeeter", "No tiene relación con los horrocruxes."],
+      ["Regulus Arcturus Black", "El hermano menor de Sirius. Fue mortífago, se arrepintió, robó el horrocrux con ayuda de Kreacher y murió en la cueva."],
+      ["Rubeus Hagrid", "Las iniciales no coinciden ni el personaje encaja."],
+      ["Remus A. Black", "Ese nombre no existe."]
+    ]
+  },
+  {
+    era: "El bosque de Dean",
+    q: "¿De quién era la cierva plateada que los guía hasta la espada?",
+    a: 0,
+    opts: [
+      ["De Snape", "Su patronus tenía la misma forma que el de Lily. Es la pista definitiva que Harry entiende recién al ver sus recuerdos."],
+      ["De Dumbledore", "El suyo es un fénix."],
+      ["De Lily, desde el más allá", "Los muertos no conjuran patronus."],
+      ["De Tonks", "El de ella cambió de forma por Lupin, y no es una cierva."]
+    ]
+  },
+  {
+    era: "El bosque de Dean",
+    q: "¿Quién destruye el guardapelo, y con qué?",
+    a: 3,
+    opts: [
+      ["Harry, con un colmillo de basilisco", "Así destruyó el diario, cinco años antes."],
+      ["Hermione, con fuego maldito", "El fuego maldito acaba con otro horrocrux, y no lo maneja ella."],
+      ["Ron, con su varita", "Necesita algo mucho más poderoso que un hechizo."],
+      ["Ron, con la espada de Gryffindor", "Harry insiste en que lo haga él, justo después de volver. El horrocrux le muestra sus peores miedos antes de romperse."]
+    ]
+  },
+  {
+    era: "Las reliquias",
+    q: "¿Cuáles son las tres reliquias de la muerte?",
+    a: 2,
+    opts: [
+      ["La espada, la copa y la diadema", "Esos son horrocruxes o herencias de las casas."],
+      ["El pensadero, el giratiempo y el espejo", "Objetos mágicos, pero no reliquias."],
+      ["La varita de Saúco, la piedra de la resurrección y la capa de invisibilidad", "El cuento de los tres hermanos las presenta como regalos de la Muerte. Quien reúna las tres sería su amo."],
+      ["La varita, el anillo y el guardapelo", "Mezcla las dos búsquedas, que es justo el dilema del libro."]
+    ]
+  },
+  {
+    era: "Godric's Hollow",
+    q: "¿Quién resulta ser en realidad Bathilda Bagshot?",
+    a: 1,
+    opts: [
+      ["Una mortífaga disfrazada", "No hay disfraz humano."],
+      ["Nagini, dentro del cadáver", "La serpiente llevaba días esperando ahí. En esa pelea se rompe la varita de Harry."],
+      ["Una inferi", "No es un cadáver reanimado, es algo peor."],
+      ["Rita Skeeter con multijugos", "Rita la entrevistó, pero no la suplantó."]
+    ]
+  },
+  {
+    era: "La mansión Malfoy",
+    q: "¿Cómo escapan de los Malfoy?",
+    a: 0,
+    opts: [
+      ["Los rescata Dobby, que muere en la huida", "Se desaparece con ellos hacia la casa de Bill. Bellatrix le lanza un cuchillo. Harry lo entierra a mano, sin magia."],
+      ["Los libera Draco", "Duda en identificarlos, pero no los libera."],
+      ["Llega la Orden", "Nadie sabe dónde están."],
+      ["Kreacher los saca", "Kreacher pelea después, en Hogwarts."]
+    ]
+  },
+  {
+    era: "Gringotts",
+    q: "¿Cómo salen del banco tras robar la copa?",
+    a: 3,
+    opts: [
+      ["Con un traslador", "Gringotts los bloquea."],
+      ["Desapareciéndose", "Es imposible dentro del banco."],
+      ["Por un pasadizo", "No hay ninguno."],
+      ["Montados en el dragón ciego que custodiaba las cámaras", "Lo liberan y atraviesa el techo del vestíbulo. Se sueltan en un lago, horas después."]
+    ]
+  },
+  {
+    era: "Hogwarts",
+    q: "¿Qué horrocrux estaba escondido en la Sala de los Menesteres?",
+    a: 2,
+    opts: [
+      ["El guardapelo", "Ya estaba destruido para entonces."],
+      ["La copa", "Estaba en Gringotts, en la cámara de los Lestrange."],
+      ["La diadema de Ravenclaw", "Perdida durante siglos entre montañas de trastos. La destruye el fuego maldito que suelta Crabbe sin poder controlarlo."],
+      ["El anillo", "Dumbledore lo destruyó un año antes."]
+    ]
+  },
+  {
+    era: "La batalla",
+    q: "¿Quién mata a Bellatrix Lestrange?",
+    a: 1,
+    opts: [
+      ["Ginny", "Bellatrix la ataca y por eso pasa lo que pasa."],
+      ["Molly Weasley", "Se abre paso a los gritos cuando ve el maleficio que casi alcanza a su hija. Es el duelo más comentado del libro."],
+      ["Neville", "Tenía todos los motivos, pero su papel es otro."],
+      ["Harry", "No se enfrenta a ella al final."]
+    ]
+  },
+  {
+    era: "La batalla",
+    q: "¿Quién mata a Nagini, y con qué?",
+    a: 0,
+    opts: [
+      ["Neville, con la espada de Gryffindor", "Saca la espada del sombrero en llamas que Voldemort acababa de ponerle en la cabeza."],
+      ["Ron, con un colmillo", "Los colmillos sirvieron para la copa."],
+      ["Hermione, con fuego maldito", "No maneja ese fuego."],
+      ["Harry, con la varita de Saúco", "Su duelo final es contra Voldemort, no contra la serpiente."]
+    ]
+  },
+  {
+    era: "Snape",
+    q: "¿Cómo muere Snape y qué le entrega a Harry?",
+    a: 2,
+    opts: [
+      ["Lo mata Voldemort con un avada kedavra, y le da una carta", "El hechizo no es ese, ni el objeto tampoco."],
+      ["Cae de la torre y le deja su varita", "No hay caída."],
+      ["Nagini lo muerde en la Casa de los Gritos, y le da sus recuerdos", "Le pide que los mire a los ojos mientras se desangra. Los recuerdos, en el pensadero, reescriben todo el libro."],
+      ["Se suicida y deja un diario", "Nada de eso ocurre."]
+    ]
+  },
+  {
+    era: "El bosque prohibido",
+    q: "¿Qué usa Harry para que sus muertos lo acompañen antes de entregarse?",
+    a: 3,
+    opts: [
+      ["El espejo de dos caras", "Está roto, y solo le devuelve un ojo azul."],
+      ["El pensadero", "Quedó en el despacho del director."],
+      ["Un patronus", "No convoca personas."],
+      ["La piedra de la resurrección, escondida en la snitch", "La snitch se abre cuando él acepta que va a morir. Aparecen sus padres, Sirius y Lupin, y lo acompañan hasta el claro."]
+    ]
+  },
+  {
+    era: "La varita",
+    q: "¿Por qué la varita de Saúco obedecía a Harry y no a Voldemort?",
+    a: 1,
+    opts: [
+      ["Porque Dumbledore se la legó", "Las varitas no se heredan por testamento."],
+      ["Porque Draco desarmó a Dumbledore, y después Harry desarmó a Draco", "La lealtad pasó a Draco sin que él lo supiera, y de ahí a Harry en la mansión Malfoy. Voldemort mató a Snape para nada."],
+      ["Porque tenía la misma pluma de fénix", "Esa historia es la de su propia varita."],
+      ["Porque era el heredero de Ignotus Peverell", "Eso explica la capa, no la varita."]
+    ]
+  },
+  {
+    era: "El duelo final",
+    q: "¿Con qué hechizo termina Harry el duelo?",
+    a: 0,
+    opts: [
+      ["Con un expelliarmus", "Su hechizo de siempre. El avada kedavra de Voldemort rebota contra la varita que nunca fue suya y lo mata a él."],
+      ["Con un avada kedavra", "Nunca la lanza contra nadie."],
+      ["Con un sectumsempra", "Es un hechizo de Snape que Harry aprendió a temer."],
+      ["Con fuego maldito", "No lo domina."]
+    ]
+  },
+  {
+    era: "Libro contra película",
+    q: "¿Qué hace Harry con la varita de Saúco al final del libro?",
+    a: 2,
+    opts: [
+      ["La parte en dos y la tira", "Ese es el final de la película, y cambia bastante el sentido."],
+      ["Se la queda", "La rechaza justamente por lo que representa."],
+      ["Repara su propia varita y la devuelve a la tumba de Dumbledore", "Si muere de muerte natural, el poder de la varita se rompe con él. Es la última decisión importante que toma."],
+      ["Se la da a McGonagall", "No se la entrega a nadie."]
+    ]
+  }
+];
+const LETTERS=["A","B","C","D"];let i=0,hits=0;const wrongOnes=[];
+const marksEl=document.getElementById("marks"),counterEl=document.getElementById("counter"),runningEl=document.getElementById("running"),stage=document.getElementById("stage");
+Q.forEach(()=>{const m=document.createElement("span");m.className="mark";marksEl.appendChild(m);});
+const marks=[...marksEl.children];
+function pad(n){return String(n).padStart(2,"0");}
+function paintHeader(done){if(done){counterEl.textContent="EXAMEN COMPLETO";runningEl.textContent=pad(hits)+" / 20";return;}marks.forEach((m,idx)=>m.classList.toggle("now",idx===i));counterEl.textContent="PREGUNTA "+pad(i+1)+" / 20";runningEl.textContent="ACIERTOS "+pad(hits);}
+function render(){const item=Q[i];paintHeader(false);stage.innerHTML="";
+const era=document.createElement("p");era.className="q-era";era.textContent=item.era;
+const q=document.createElement("h2");q.className="q-text";q.textContent=item.q;
+const box=document.createElement("div");box.className="opts";
+item.opts.forEach((o,idx)=>{const b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<span class="letter">'+LETTERS[idx]+'</span>'+o[0];b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+stage.append(era,q,box);}
+function answer(picked){const item=Q[i];const good=picked===item.a;
+if(good)hits++;else wrongOnes.push({q:item.q,right:item.opts[item.a][0],why:item.opts[item.a][1]});
+marks[i].classList.remove("now");marks[i].classList.add(good?"hit":"miss");runningEl.textContent="ACIERTOS "+pad(hits);
+[...stage.querySelectorAll(".opt")].forEach((b,idx)=>{b.disabled=true;const isRight=idx===item.a;
+if(isRight)b.classList.add("correct");else if(idx===picked)b.classList.add("wrong");else b.classList.add("faded");
+const note=document.createElement("span");note.className="note";
+const tag=document.createElement("span");tag.className="verdict";
+if(isRight)tag.textContent="Correcta";else if(idx===picked)tag.textContent="Tu respuesta";
+if(tag.textContent)note.appendChild(tag);note.append(item.opts[idx][1]);b.appendChild(note);});
+const next=document.createElement("button");next.className="next";next.type="button";
+next.textContent=i===Q.length-1?"Ver mi calificación":"Siguiente pregunta";
+next.addEventListener("click",()=>{i++;if(i<Q.length){render();window.scrollTo({top:0,behavior:"smooth"});}else finish();});
+stage.appendChild(next);next.focus();}
+function rankFor(n){
+if(n>=18)return["Extraordinario","Maestro de la muerte. Te sabés hasta las iniciales de la nota."];
+if(n>=15)return["Supera las expectativas","Muy sólido, con algún hueco en la parte de las reliquias."];
+if(n>=11)return["Aceptable","Tenés la batalla; falta el camino hasta ella."];
+if(n>=7)return["Insatisfactorio","Las dos películas cambian bastante, y se nota en las respuestas."];
+return["Trol","Volvé al cuento de los tres hermanos y empezá de nuevo."];}
+function finish(){paintHeader(true);const [rank,note]=rankFor(hits);
+const card=document.createElement("div");card.className="card";
+card.innerHTML='<div class="score">'+pad(hits)+'<span>/20</span></div><h2 class="rank">'+rank+'</h2><p class="rank-note">'+note+'</p>';
+const title=document.createElement("p");title.className="review-title";title.textContent=wrongOnes.length?"Para repasar":"Sin errores";
+stage.innerHTML="";stage.append(card,title);
+if(!wrongOnes.length){const p=document.createElement("p");p.className="all-good";p.textContent="Veinte de veinte. Todo estaba bien.";stage.appendChild(p);}
+else{const ul=document.createElement("ul");ul.className="review";
+wrongOnes.forEach(w=>{const li=document.createElement("li");li.innerHTML="<b>"+w.q+"</b><i>"+w.right+"</i> — "+w.why;ul.appendChild(li);});
+stage.appendChild(ul);}
+const again=document.createElement("button");again.className="next";again.type="button";again.textContent="Rendir de nuevo";
+again.addEventListener("click",()=>{i=0;hits=0;wrongOnes.length=0;marks.forEach(m=>m.className="mark");render();window.scrollTo({top:0,behavior:"smooth"});});
+stage.appendChild(again);window.scrollTo({top:0,behavior:"smooth"});}
+render();
+</script>

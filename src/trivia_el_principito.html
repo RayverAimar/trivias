@@ -1,0 +1,406 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El Principito · Diez preguntas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400;1,600&family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --sky:#dae5ec;
+    --paper:#eef4f7;
+    --ink:#1d3141;
+    --ink-dim:#5f7789;
+    --gold:#b8842c;
+    --rose:#b8495e;
+    --line:rgba(29,49,65,.16);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--sky);
+    background-image:
+      radial-gradient(95% 55% at 82% -8%, rgba(184,132,44,.20), transparent 60%),
+      radial-gradient(110% 60% at 5% 105%, rgba(184,73,94,.13), transparent 62%);
+    background-attachment:fixed;
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:600px;margin:0 auto;padding:22px 18px 56px}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.2em;
+    text-transform:uppercase;color:var(--gold);margin:0 0 10px
+  }
+  h1{
+    font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-style:italic;
+    font-size:clamp(32px,9vw,46px);line-height:1.02;margin:0;letter-spacing:-.01em;
+  }
+  h1 span{display:block;font-style:normal;font-weight:600;font-size:.52em;color:var(--ink-dim);letter-spacing:0;margin-top:6px}
+  .sub{color:var(--ink-dim);font-size:14px;margin:12px 0 0}
+
+  /* Estrellas: una por pregunta */
+  .stars{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 0}
+  .star{
+    width:15px;height:15px;background:rgba(29,49,65,.2);
+    clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);
+    transition:background .3s ease;
+  }
+  .star.hit{background:var(--gold)}
+  .star.miss{background:rgba(184,73,94,.4)}
+  .star.now{background:rgba(29,49,65,.5);animation:twinkle 1.5s ease-in-out infinite}
+  @keyframes twinkle{50%{opacity:.35}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.08em;
+    color:var(--ink-dim);margin:14px 0 0;display:flex;justify-content:space-between
+  }
+
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--ink-dim);margin:28px 0 10px
+  }
+  .q-text{
+    font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;
+    font-size:clamp(23px,6vw,30px);line-height:1.2;margin:0 0 20px;
+  }
+
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--paper);color:var(--ink);
+    border:1px solid var(--line);border-radius:2px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(184,132,44,.75)}
+  .opt:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--ink-dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--gold);background:rgba(184,132,44,.13)}
+  .opt.correct .letter{color:var(--gold)}
+  .opt.wrong{border-color:var(--rose);background:rgba(184,73,94,.10)}
+  .opt.wrong .letter{color:var(--rose)}
+  .opt.faded{opacity:.55}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--ink-dim)}
+  .opt.correct .note{color:#6b4d16}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--gold)}
+  .opt.wrong .verdict{color:var(--rose)}
+
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--ink);color:var(--paper);
+    border:0;border-radius:2px;padding:14px;
+    font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:19px;
+  }
+  .next:hover{background:#2a4459}
+  .next:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+  .card{border:1px solid var(--line);background:var(--paper);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:62px;line-height:.95;color:var(--gold)}
+  .score span{font-size:23px;color:var(--ink-dim)}
+  .rank{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(22px,6vw,30px);line-height:1.1;margin:12px 0 6px}
+  .rank-note{color:var(--ink-dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--ink-dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--rose);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--gold);font-weight:600}
+  .all-good{color:var(--gold);font-size:14px;font-weight:600}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Diez preguntas · Saint-Exupéry, 1943</p>
+    <h1>El Principito<span>Lo esencial es invisible a los ojos</span></h1>
+    <p class="sub">Diez preguntas sobre el libro. Una sola oportunidad en cada una.</p>
+    <div class="stars" id="stars" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "El dibujo número uno",
+    q: "¿Qué mostraba el primer dibujo que hizo el narrador de niño?",
+    a: 2,
+    opts: [
+      ["Un sombrero", "Eso es lo que veían todos los adultos, y por eso él abandonó la pintura."],
+      ["Un avión", "Su oficio vino después, no su primer dibujo."],
+      ["Una boa que se había tragado un elefante", "La dibujó por fuera y nadie la entendió. Tuvo que hacer un segundo dibujo con el elefante adentro."],
+      ["Una montaña al atardecer", "No aparece en la historia."]
+    ]
+  },
+  {
+    era: "El encuentro",
+    q: "¿Qué le pide el principito al aviador apenas lo ve?",
+    a: 1,
+    opts: [
+      ["Agua", "El agua llega mucho después, con el pozo."],
+      ["Que le dibuje un cordero", "Lo repite hasta que el aviador cede. Los tres primeros intentos son rechazados."],
+      ["Que arregle su avión", "Nunca le interesa el avión averiado."],
+      ["Que lo lleve a su planeta", "Jamás se lo pide."]
+    ]
+  },
+  {
+    era: "El encuentro",
+    q: "¿Cuál es el dibujo del cordero que finalmente acepta?",
+    a: 3,
+    opts: [
+      ["Un cordero durmiendo", "No lo dibuja nunca."],
+      ["Un cordero muy joven", "Lo rechaza: dice que está enfermo."],
+      ["Un carnero con cuernos", "Lo rechaza también, porque no es lo que pidió."],
+      ["Una caja con tres agujeros", "El aviador se rinde y dibuja la caja. El principito queda encantado: el cordero que quería está adentro."]
+    ]
+  },
+  {
+    era: "El planeta",
+    q: "¿Cómo se llama el asteroide del que viene el principito?",
+    a: 0,
+    opts: [
+      ["B 612", "Lo descubrió un astrónomo turco, a quien nadie creyó hasta que se vistió a la europea."],
+      ["B 325", "Es el primero de los que visita después, no el suyo."],
+      ["A 774", "No existe en el libro."],
+      ["C 108", "Tampoco aparece."]
+    ]
+  },
+  {
+    era: "El planeta",
+    q: "¿Cuál es el gran peligro de su planeta?",
+    a: 2,
+    opts: [
+      ["Los volcanes", "Tiene tres, y los deshollina cada mañana. Son más bien una tarea que una amenaza."],
+      ["El cordero suelto", "Le preocupa por la flor, no por el planeta."],
+      ["Los baobabs", "Si no se arrancan a tiempo cuando son brotes, las raíces terminan reventando el planeta entero."],
+      ["Las tormentas de arena", "No hay tormentas: la arena es cosa del desierto terrestre."]
+    ]
+  },
+  {
+    era: "El viaje",
+    q: "¿Cuántos planetas visita antes de llegar a la Tierra?",
+    a: 1,
+    opts: [
+      ["Cuatro", "Faltan dos."],
+      ["Seis", "El rey, el vanidoso, el bebedor, el hombre de negocios, el farolero y el geógrafo. La Tierra es el séptimo."],
+      ["Siete", "Ese sería el número contando la Tierra."],
+      ["Nueve", "No llega a tantos."]
+    ]
+  },
+  {
+    era: "El viaje",
+    q: "¿Cuál de los habitantes le parece el único que no es ridículo?",
+    a: 3,
+    opts: [
+      ["El rey", "Manda sobre todo, pero solo da órdenes que ya se iban a cumplir."],
+      ["El geógrafo", "Escribe sobre lugares que nunca vio, porque considera que viajar es cosa de exploradores."],
+      ["El hombre de negocios", "Se pasa la vida contando estrellas para decir que son suyas."],
+      ["El farolero", "Es el único que se ocupa de algo que no es él mismo. El principito piensa que podría haber sido su amigo."]
+    ]
+  },
+  {
+    era: "La Tierra",
+    q: "¿A quién encuentra primero al llegar al desierto?",
+    a: 0,
+    opts: [
+      ["A una serpiente", "Le dice que puede devolver a cualquiera a la tierra de la que vino. Esa frase vuelve al final."],
+      ["Al zorro", "Aparece más tarde, cerca del jardín de rosas."],
+      ["Al aviador", "Al aviador lo conoce recién un año después."],
+      ["A una flor de tres pétalos", "La encuentra, pero no es el primer encuentro."]
+    ]
+  },
+  {
+    era: "El zorro",
+    q: "¿Cuál es el secreto que le regala el zorro?",
+    a: 2,
+    opts: [
+      ["Que hay que amansar a todo el mundo", "Domesticar es crear lazos, pero no es el secreto que le confía."],
+      ["Que el tiempo perdido no vuelve", "Le dice algo casi opuesto: el tiempo perdido con su rosa es lo que la hace importante."],
+      ["Que lo esencial es invisible a los ojos", "Solo se ve bien con el corazón. Es la frase que el principito repite para no olvidarla."],
+      ["Que las despedidas siempre duelen", "Llora al despedirse, pero no lo formula como secreto."]
+    ]
+  },
+  {
+    era: "El jardín",
+    q: "¿Cuántas rosas encuentra en el jardín que lo hace llorar?",
+    a: 1,
+    opts: [
+      ["Cien", "Son muchas más."],
+      ["Cinco mil", "Todas idénticas a la suya. Ahí entiende que su flor no era única en el universo, y recién después comprende por qué sí lo es para él."],
+      ["Mil", "Se queda corto."],
+      ["Cincuenta mil", "Se pasa por bastante."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const starsEl = document.getElementById("stars");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const s = document.createElement("span");
+  s.className = "star";
+  starsEl.appendChild(s);
+});
+const stars = [...starsEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done){
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 10";
+    return;
+  }
+  stars.forEach((s,idx) => s.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 10";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  stars[i].classList.remove("now");
+  stars[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi resultado" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length){ render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n === 10) return ["Ves con el corazón", "Diez de diez. Este libro lo leíste más de una vez, y no de chico."];
+  if (n >= 8)  return ["Domesticado", "Te acordás hasta de los planetas menores. Muy sólido."];
+  if (n >= 5)  return ["Explorador", "Tenés el mapa grande; faltan los detalles del camino."];
+  if (n >= 3)  return ["Geógrafo", "Sabés que el libro existe y poco más. Habría que ir a ver."];
+  return ["Persona mayor", "Solo viste el sombrero. Hay una boa adentro."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/10</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Diez de diez. Nada que repasar.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    stars.forEach(s => s.className = "star");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>

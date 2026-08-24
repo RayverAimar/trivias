@@ -1,0 +1,345 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>El cáliz de fuego · Examen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;600;700&family=Space+Mono:wght@400;700&family=Spectral:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --deep:#12161a;
+    --deep-2:#0d1114;
+    --ink:#e2e8ec;
+    --dim:#7f8f9b;
+    --flame:#5cc2e0;
+    --flame-ink:#062029;
+    --blood:#cf5b6b;
+    --line:rgba(226,232,236,.14);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--deep);
+    background-image:
+      radial-gradient(90% 55% at 50% -8%, rgba(92,194,224,.15), transparent 62%),
+      radial-gradient(110% 65% at 5% 105%, rgba(207,91,107,.10), transparent 62%);
+    color:var(--ink);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--flame);margin:0 0 10px}
+  h1{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(29px,7.8vw,42px);line-height:1.02;margin:0}
+  h1 em{font-style:italic;font-weight:400;color:var(--flame)}
+  .sub{color:var(--dim);font-size:14px;margin:12px 0 0}
+  .marks{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+  .mark{width:11px;height:17px;background:rgba(226,232,236,.16);border-radius:50% 50% 50% 50% / 68% 68% 32% 32%;transition:background .3s ease,box-shadow .3s ease}
+  .mark.hit{background:var(--flame);box-shadow:0 0 10px rgba(92,194,224,.5)}
+  .mark.miss{background:rgba(207,91,107,.45)}
+  .mark.now{background:rgba(226,232,236,.42);animation:pulse 1.4s ease-in-out infinite}
+  @keyframes pulse{50%{opacity:.4}}
+  .counter{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;color:var(--dim);margin:14px 0 0;display:flex;justify-content:space-between}
+  .q-era{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .q-text{font-family:'Spectral',Georgia,serif;font-weight:600;font-size:clamp(20px,5.2vw,26px);line-height:1.25;margin:0 0 20px}
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{display:block;width:100%;text-align:left;cursor:pointer;background:var(--deep-2);color:var(--ink);border:1px solid var(--line);border-radius:2px;padding:13px 14px;font:inherit;font-size:15px;transition:border-color .15s ease,background .15s ease}
+  .opt:hover:not(:disabled){border-color:rgba(92,194,224,.55)}
+  .opt:focus-visible{outline:2px solid var(--flame);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;color:var(--dim);margin-right:9px}
+  .opt.correct{border-color:var(--flame);background:rgba(92,194,224,.12)}
+  .opt.correct .letter{color:var(--flame)}
+  .opt.wrong{border-color:var(--blood);background:rgba(207,91,107,.10)}
+  .opt.wrong .letter{color:var(--blood)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--dim)}
+  .opt.correct .note{color:#bfe6f2}
+  .verdict{font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;display:block;margin-bottom:5px}
+  .opt.correct .verdict{color:var(--flame)}
+  .opt.wrong .verdict{color:var(--blood)}
+  .next{margin-top:20px;width:100%;cursor:pointer;background:var(--flame);color:var(--flame-ink);border:0;border-radius:2px;padding:14px;font-family:'Spectral',Georgia,serif;font-weight:700;font-size:17px}
+  .next:hover{background:#78d0ea}
+  .next:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+  .card{border:1px solid var(--line);border-radius:2px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:62px;line-height:.9;color:var(--flame)}
+  .score span{font-size:23px;color:var(--dim)}
+  .rank{font-family:'Spectral',Georgia,serif;font-weight:700;font-size:clamp(21px,5.6vw,28px);line-height:1.1;margin:14px 0 6px}
+  .rank-note{color:var(--dim);font-size:14px;margin:0}
+  .review-title{font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin:28px 0 10px}
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--blood);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--flame)}
+  .all-good{color:var(--flame);font-size:14px}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Cuarto curso · basado en el libro</p>
+    <h1>Harry Potter y el<br><em>cáliz de fuego</em></h1>
+    <p class="sub">20 preguntas. Donde el libro y la película no coinciden, manda el libro.</p>
+    <div class="marks" id="marks" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "El Mundial",
+    q: "¿Qué dos selecciones juegan la final de la Copa del Mundo?",
+    a: 2,
+    opts: [
+      ["Inglaterra y Bulgaria", "Inglaterra quedó eliminada mucho antes, para vergüenza de todos."],
+      ["Irlanda y Perú", "Perú no llega a la final."],
+      ["Irlanda y Bulgaria", "Gana Irlanda, aunque Krum atrapa la snitch para terminar el partido en sus términos."],
+      ["Bulgaria y Egipto", "No se enfrentan en la final."]
+    ]
+  },
+  {
+    era: "El Mundial",
+    q: "¿Con qué varita se conjura la Marca Tenebrosa después del partido?",
+    a: 1,
+    opts: [
+      ["Con la de Barty Crouch padre", "Su varita no interviene."],
+      ["Con la de Harry", "Se la habían robado en las gradas. Por eso el Ministerio interroga primero a la elfina Winky, que fue quien la sostenía."],
+      ["Con la de Winky", "Los elfos no usan varita."],
+      ["Con la de Ludo Bagman", "No tiene participación en eso."]
+    ]
+  },
+  {
+    era: "El nuevo profesor",
+    q: "¿Quién era en realidad Ojoloco Moody durante todo el curso?",
+    a: 3,
+    opts: [
+      ["Peter Pettigrew", "Está con Voldemort todo el año, no en el castillo."],
+      ["Igor Karkarov", "Es director de Durmstrang y huye antes del final."],
+      ["Snape con multijugos", "Sería demasiado sencillo."],
+      ["Barty Crouch hijo", "El verdadero Moody pasó el año encerrado en un baúl de siete cerraduras, dentro de su propio despacho."]
+    ]
+  },
+  {
+    era: "Defensa",
+    q: "¿Cómo demuestra las maldiciones imperdonables en clase?",
+    a: 0,
+    opts: [
+      ["Con arañas", "Las usa una por una delante de los alumnos, y con Neville el efecto es devastador por lo que le pasó a sus padres."],
+      ["Con un boggart", "Los boggarts son del tercer libro."],
+      ["Con maniquíes", "No usa maniquíes."],
+      ["Solo las describe", "Va mucho más lejos que eso, y ahí está el escándalo."]
+    ]
+  },
+  {
+    era: "El torneo",
+    q: "¿Qué escuelas participan además de Hogwarts?",
+    a: 1,
+    opts: [
+      ["Ilvermorny y Mahoutokoro", "Existen en el universo ampliado, pero no en este torneo."],
+      ["Beauxbatons y Durmstrang", "Madame Maxime llega con carruaje tirado por caballos alados; Karkarov, en un barco que emerge del lago."],
+      ["Uagadou y Castelobruxo", "Tampoco intervienen."],
+      ["Solo Durmstrang", "Son tres escuelas en total."]
+    ]
+  },
+  {
+    era: "El torneo",
+    q: "¿Quién es el campeón de Hogwarts elegido por el cáliz?",
+    a: 2,
+    opts: [
+      ["Harry Potter", "Harry sale después, como cuarto nombre imposible, y de otra escuela inexistente."],
+      ["Angelina Johnson", "Se presenta, pero no la eligen."],
+      ["Cedric Diggory", "De Hufflepuff, prefecto y buscador. Harry queda como un intruso frente a él."],
+      ["Roger Davies", "Es capitán de Ravenclaw, sin más papel."]
+    ]
+  },
+  {
+    era: "Primera prueba",
+    q: "¿Qué dragón le toca a Harry?",
+    a: 3,
+    opts: [
+      ["Un ridgeback noruego", "Es la especie de Norberto, del primer libro."],
+      ["Un hocicorto sueco", "Le toca a otro campeón."],
+      ["Un galés verde", "Tampoco es el suyo."],
+      ["Un colacuerno húngaro", "El peor del lote, y le sale por sorteo. Lo resuelve invocando su escoba con un Accio."]
+    ]
+  },
+  {
+    era: "El huevo dorado",
+    q: "¿Cómo se descifra la pista del huevo?",
+    a: 0,
+    opts: [
+      ["Abriéndolo bajo el agua", "Fuera del agua solo chilla. Cedric se lo sugiere para devolverle el favor del dato de los dragones."],
+      ["Con un hechizo traductor", "No existe tal cosa acá."],
+      ["Rompiéndolo", "Lo destruiría."],
+      ["Leyéndolo con el mapa del merodeador", "El mapa sirve para otra cosa esa noche."]
+    ]
+  },
+  {
+    era: "Segunda prueba",
+    q: "¿Quién le consigue a Harry las branquialgas?",
+    a: 1,
+    opts: [
+      ["Neville", "Ese es el cambio que introduce la película. En el libro, Neville sabe del tema pero no es quien se las da."],
+      ["Dobby", "Las roba del despacho de Snape y lo despierta de madrugada, desesperado."],
+      ["Moody", "Empuja los hechos desde las sombras, pero no aparece con el alga."],
+      ["Hermione", "Estaba en el fondo del lago, como rehén de otro campeón."]
+    ]
+  },
+  {
+    era: "Segunda prueba",
+    q: "¿A quién baja a rescatar Harry del lago?",
+    a: 2,
+    opts: [
+      ["A Hermione", "Ella era la rehén de Krum."],
+      ["A Ginny", "No participa como rehén."],
+      ["A Ron", "Y además se queda de más para sacar a Gabrielle, la hermanita de Fleur, cosa que le cuesta el primer puesto y le gana puntos por honor."],
+      ["A Cho Chang", "Era la rehén de Cedric."]
+    ]
+  },
+  {
+    era: "El baile de Navidad",
+    q: "¿Con quién va Harry al baile?",
+    a: 3,
+    opts: [
+      ["Con Cho Chang", "La invita, pero ya había dicho que sí a Cedric."],
+      ["Con Hermione", "Va con Krum, para asombro de todo el colegio."],
+      ["Con Ginny", "Termina yendo con Neville."],
+      ["Con Parvati Patil", "Y Ron con su hermana Padma, a la que ignora toda la noche."]
+    ]
+  },
+  {
+    era: "La prensa",
+    q: "¿Cuál es el secreto de Rita Skeeter?",
+    a: 0,
+    opts: [
+      ["Es animaga no registrada y se transforma en escarabajo", "Así espiaba conversaciones privadas. Hermione la descubre y la encierra en un frasco."],
+      ["Usa una pluma que lee mentes", "Su pluma vuelapluma exagera, pero no lee mentes."],
+      ["Trabaja para Voldemort", "No tiene ese vínculo."],
+      ["Es hermana de Bagman", "No hay parentesco."]
+    ]
+  },
+  {
+    era: "Los elfos",
+    q: "¿Qué organización funda Hermione ese año?",
+    a: 1,
+    opts: [
+      ["La Orden del Fénix", "Existe desde mucho antes y no es suya."],
+      ["La P.E.D.D.O.", "Plataforma Élfica de Defensa de los Derechos Obreros. Vende insignias a dos sickles y no la toma en serio casi nadie."],
+      ["El Ejército de Dumbledore", "Ese llega en el libro siguiente."],
+      ["El Club de las Eminencias", "Es de Slughorn, dos libros después."]
+    ]
+  },
+  {
+    era: "Tercera prueba",
+    q: "¿Qué resulta ser la copa en el centro del laberinto?",
+    a: 2,
+    opts: [
+      ["Un horrocrux", "Esa es la copa de Hufflepuff, otro objeto por completo."],
+      ["Una réplica", "Es la copa real del torneo."],
+      ["Un traslador", "Los lleva al cementerio de Little Hangleton. Harry y Cedric la tocan a la vez porque deciden ganar juntos."],
+      ["Un espejo", "No hay ningún espejo."]
+    ]
+  },
+  {
+    era: "El cementerio",
+    q: "¿Qué tres ingredientes lleva el ritual de Voldemort?",
+    a: 3,
+    opts: [
+      ["Sangre de unicornio, veneno y ceniza", "Nada de eso interviene."],
+      ["Tres cabellos de sus enemigos", "No es una multijugos."],
+      ["Lágrimas de fénix, oro y hueso", "Las lágrimas de fénix curan, no resucitan así."],
+      ["Hueso del padre, carne del sirviente, sangre del enemigo", "El hueso lo saca de la tumba de su propio padre, la carne la aporta Colagusano cortándose la mano, y la sangre es de Harry."]
+    ]
+  },
+  {
+    era: "El cementerio",
+    q: "¿Quién mata a Cedric Diggory?",
+    a: 1,
+    opts: [
+      ["Voldemort", "Da la orden, pero no ejecuta el hechizo."],
+      ["Colagusano", "Voldemort le dice que mate al que sobra y él lo hace sin dudar."],
+      ["Barty Crouch hijo", "Está en Hogwarts, haciéndose pasar por Moody."],
+      ["Bellatrix", "Sigue en Azkaban en ese momento."]
+    ]
+  },
+  {
+    era: "El duelo",
+    q: "¿Qué ocurre cuando las varitas de Harry y Voldemort se enfrentan?",
+    a: 0,
+    opts: [
+      ["Se conectan por ser varitas hermanas", "El priori incantatem obliga a la de Voldemort a devolver sombras de sus últimas víctimas, que le dan tiempo a Harry para huir."],
+      ["Las dos se rompen", "Ninguna se rompe ahí."],
+      ["La de Harry absorbe la otra", "No hay absorción."],
+      ["No pasa nada raro", "Pasa lo más raro de todo el libro."]
+    ]
+  },
+  {
+    era: "El regreso",
+    q: "¿Qué le pasa a Barty Crouch hijo al final?",
+    a: 2,
+    opts: [
+      ["Vuelve a Azkaban", "No llega a volver."],
+      ["Escapa con Voldemort", "Nunca se reencuentran."],
+      ["Recibe el beso de un dementor", "Fudge lleva uno al castillo y le arrebata el alma antes de que pueda declarar. Por eso el Ministerio puede seguir negando el regreso."],
+      ["Lo mata Moody", "El verdadero Moody está deshidratado dentro del baúl."]
+    ]
+  },
+  {
+    era: "El premio",
+    q: "¿Qué hace Harry con los mil galeones del torneo?",
+    a: 1,
+    opts: [
+      ["Se los da a los Diggory", "Intenta dárselos al padre de Cedric, que los rechaza."],
+      ["Se los da a Fred y George", "Para que abran su tienda de artículos de broma. Les pide que le compren a Ron ropa de gala decente."],
+      ["Los dona a la P.E.D.D.O.", "No, aunque Hermione lo habría celebrado."],
+      ["Los guarda en Gringotts", "No se los queda."]
+    ]
+  }
+];
+const LETTERS=["A","B","C","D"];let i=0,hits=0;const wrongOnes=[];
+const marksEl=document.getElementById("marks"),counterEl=document.getElementById("counter"),runningEl=document.getElementById("running"),stage=document.getElementById("stage");
+Q.forEach(()=>{const m=document.createElement("span");m.className="mark";marksEl.appendChild(m);});
+const marks=[...marksEl.children];
+function pad(n){return String(n).padStart(2,"0");}
+function paintHeader(done){if(done){counterEl.textContent="EXAMEN COMPLETO";runningEl.textContent=pad(hits)+" / 20";return;}marks.forEach((m,idx)=>m.classList.toggle("now",idx===i));counterEl.textContent="PREGUNTA "+pad(i+1)+" / 20";runningEl.textContent="ACIERTOS "+pad(hits);}
+function render(){const item=Q[i];paintHeader(false);stage.innerHTML="";
+const era=document.createElement("p");era.className="q-era";era.textContent=item.era;
+const q=document.createElement("h2");q.className="q-text";q.textContent=item.q;
+const box=document.createElement("div");box.className="opts";
+item.opts.forEach((o,idx)=>{const b=document.createElement("button");b.className="opt";b.type="button";b.innerHTML='<span class="letter">'+LETTERS[idx]+'</span>'+o[0];b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+stage.append(era,q,box);}
+function answer(picked){const item=Q[i];const good=picked===item.a;
+if(good)hits++;else wrongOnes.push({q:item.q,right:item.opts[item.a][0],why:item.opts[item.a][1]});
+marks[i].classList.remove("now");marks[i].classList.add(good?"hit":"miss");runningEl.textContent="ACIERTOS "+pad(hits);
+[...stage.querySelectorAll(".opt")].forEach((b,idx)=>{b.disabled=true;const isRight=idx===item.a;
+if(isRight)b.classList.add("correct");else if(idx===picked)b.classList.add("wrong");else b.classList.add("faded");
+const note=document.createElement("span");note.className="note";
+const tag=document.createElement("span");tag.className="verdict";
+if(isRight)tag.textContent="Correcta";else if(idx===picked)tag.textContent="Tu respuesta";
+if(tag.textContent)note.appendChild(tag);note.append(item.opts[idx][1]);b.appendChild(note);});
+const next=document.createElement("button");next.className="next";next.type="button";
+next.textContent=i===Q.length-1?"Ver mi calificación":"Siguiente pregunta";
+next.addEventListener("click",()=>{i++;if(i<Q.length){render();window.scrollTo({top:0,behavior:"smooth"});}else finish();});
+stage.appendChild(next);next.focus();}
+function rankFor(n){
+if(n>=18)return["Extraordinario","Nivel campeón del torneo. Te sabés hasta el sorteo de los dragones."];
+if(n>=15)return["Supera las expectativas","Muy buen curso. Se te escapa algún detalle del cementerio."];
+if(n>=11)return["Aceptable","Tenés las tres pruebas, no el resto del año."];
+if(n>=7)return["Insatisfactorio","Recordás la película, que recorta media novela."];
+return["Trol","Cuarto nombre en el cáliz y sin estudiar. A releer."];}
+function finish(){paintHeader(true);const [rank,note]=rankFor(hits);
+const card=document.createElement("div");card.className="card";
+card.innerHTML='<div class="score">'+pad(hits)+'<span>/20</span></div><h2 class="rank">'+rank+'</h2><p class="rank-note">'+note+'</p>';
+const title=document.createElement("p");title.className="review-title";title.textContent=wrongOnes.length?"Para repasar":"Sin errores";
+stage.innerHTML="";stage.append(card,title);
+if(!wrongOnes.length){const p=document.createElement("p");p.className="all-good";p.textContent="Veinte de veinte. Copa del torneo.";stage.appendChild(p);}
+else{const ul=document.createElement("ul");ul.className="review";
+wrongOnes.forEach(w=>{const li=document.createElement("li");li.innerHTML="<b>"+w.q+"</b><i>"+w.right+"</i> — "+w.why;ul.appendChild(li);});
+stage.appendChild(ul);}
+const again=document.createElement("button");again.className="next";again.type="button";again.textContent="Rendir de nuevo";
+again.addEventListener("click",()=>{i=0;hits=0;wrongOnes.length=0;marks.forEach(m=>m.className="mark");render();window.scrollTo({top:0,behavior:"smooth"});});
+stage.appendChild(again);window.scrollTo({top:0,behavior:"smooth"});}
+render();
+</script>

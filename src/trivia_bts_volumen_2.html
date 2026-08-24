@@ -1,0 +1,508 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Examen ARMY · Segunda ronda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Karla:ital,wght@0,400;0,600;0,700;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --board:#1b2a24;
+    --board-2:#16221d;
+    --chalk:#e9e5d8;
+    --chalk-dim:#9aa79f;
+    --purple:#a289f0;
+    --purple-ink:#2a1f4a;
+    --coral:#dd6274;
+    --line:rgba(233,229,216,.16);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--board);
+    background-image:
+      radial-gradient(120% 80% at 15% 0%, rgba(162,137,240,.10), transparent 60%),
+      radial-gradient(100% 60% at 90% 100%, rgba(233,229,216,.05), transparent 60%);
+    color:var(--chalk);
+    font-family:'Karla',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:20px 18px 56px}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+  .eyebrow{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.22em;
+    text-transform:uppercase;color:var(--purple);margin:0 0 8px
+  }
+  h1{
+    font-family:'Anton',Impact,sans-serif;font-weight:400;
+    font-size:clamp(30px,9vw,46px);line-height:.95;letter-spacing:.01em;
+    margin:0;text-transform:uppercase;
+  }
+  h1 em{font-style:normal;color:var(--purple)}
+  .sub{color:var(--chalk-dim);font-size:14px;margin:10px 0 0}
+
+  .tallies{display:flex;flex-wrap:wrap;gap:5px;margin:16px 0 0}
+  .tally{
+    width:7px;height:22px;border-radius:1px;background:rgba(233,229,216,.13);
+    transform:skewX(-12deg);transition:background .25s ease;
+  }
+  .tally.hit{background:var(--purple)}
+  .tally.miss{background:var(--coral)}
+  .tally.now{background:rgba(233,229,216,.4);animation:blink 1.4s ease-in-out infinite}
+  @keyframes blink{50%{opacity:.35}}
+
+  .counter{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.1em;
+    color:var(--chalk-dim);margin:12px 0 0;display:flex;justify-content:space-between
+  }
+
+  .q-era{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--chalk-dim);margin:26px 0 10px
+  }
+  .q-text{
+    font-family:'Anton',Impact,sans-serif;font-weight:400;
+    font-size:clamp(21px,5.6vw,27px);line-height:1.15;margin:0 0 20px;
+  }
+
+  .opts{display:flex;flex-direction:column;gap:9px}
+  .opt{
+    display:block;width:100%;text-align:left;cursor:pointer;
+    background:var(--board-2);color:var(--chalk);
+    border:1px solid var(--line);border-radius:3px;
+    padding:13px 14px;font:inherit;font-size:15px;
+    transition:border-color .15s ease,background .15s ease;
+  }
+  .opt:hover:not(:disabled){border-color:rgba(162,137,240,.55)}
+  .opt:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+  .opt:disabled{cursor:default}
+  .opt .letter{
+    font-family:'Space Mono',monospace;font-size:12px;font-weight:700;
+    color:var(--chalk-dim);margin-right:9px;
+  }
+  .opt.correct{border-color:var(--purple);background:rgba(162,137,240,.14)}
+  .opt.correct .letter{color:var(--purple)}
+  .opt.wrong{border-color:var(--coral);background:rgba(221,98,116,.10)}
+  .opt.wrong .letter{color:var(--coral)}
+  .opt.faded{opacity:.5}
+  .note{display:block;margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--chalk-dim)}
+  .opt.correct .note{color:#d9cdfb}
+  .verdict{
+    font-family:'Space Mono',monospace;font-size:10.5px;letter-spacing:.16em;
+    text-transform:uppercase;display:block;margin-bottom:5px;
+  }
+  .opt.correct .verdict{color:var(--purple)}
+  .opt.wrong .verdict{color:var(--coral)}
+
+  .next{
+    margin-top:20px;width:100%;cursor:pointer;
+    background:var(--purple);color:var(--purple-ink);
+    border:0;border-radius:3px;padding:14px;
+    font-family:'Anton',Impact,sans-serif;font-size:17px;
+    letter-spacing:.05em;text-transform:uppercase;
+  }
+  .next:hover{background:#b6a1f5}
+  .next:focus-visible{outline:2px solid var(--chalk);outline-offset:2px}
+
+  .card{border:1px solid var(--line);border-radius:3px;padding:22px 18px;margin-top:8px}
+  .score{font-family:'Anton',Impact,sans-serif;font-size:64px;line-height:.9;color:var(--purple)}
+  .score span{font-size:24px;color:var(--chalk-dim)}
+  .rank{
+    font-family:'Anton',Impact,sans-serif;font-size:clamp(22px,6vw,30px);
+    text-transform:uppercase;line-height:1.05;margin:14px 0 6px
+  }
+  .rank-note{color:var(--chalk-dim);font-size:14px;margin:0}
+  .review-title{
+    font-family:'Space Mono',monospace;font-size:11px;letter-spacing:.18em;
+    text-transform:uppercase;color:var(--chalk-dim);margin:28px 0 10px
+  }
+  .review{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+  .review li{border-left:2px solid var(--coral);padding-left:12px;font-size:14px}
+  .review li b{display:block;font-weight:600;margin-bottom:3px}
+  .review li i{font-style:normal;color:var(--purple)}
+  .all-good{color:var(--purple);font-size:14px}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Segunda ronda · nivel archivo</p>
+    <h1>Examen<em> ARMY</em><br>vol. 2</h1>
+    <p class="sub">Otras 20. Créditos, letras, apodos y detalles que solo quedan si estuviste mirando.</p>
+    <div class="tallies" id="tallies" aria-hidden="true"></div>
+    <p class="counter"><span id="counter"></span><span id="running"></span></p>
+  </header>
+  <main id="stage" aria-live="polite"></main>
+</div>
+
+<script>
+const Q = [
+  {
+    era: "Nombres reales",
+    q: "¿Cuál es el nombre real de V?",
+    a: 2,
+    opts: [
+      ["Kim Seokjin", "Ese es Jin, el mayor del grupo."],
+      ["Min Yoongi", "Ese es Suga."],
+      ["Kim Taehyung", "Nacido el 30 de diciembre de 1995 en Daegu. El nombre artístico se lo puso la agencia poco antes del debut."],
+      ["Jung Hoseok", "Ese es J-Hope."]
+    ]
+  },
+  {
+    era: "Geografía Bangtan",
+    q: "¿Qué dos miembros son de Daegu?",
+    a: 1,
+    opts: [
+      ["Jimin y Jungkook", "Los dos son de Busan, no de Daegu."],
+      ["Suga y V", "Ambos crecieron en Daegu, y el satoori aparece varias veces en sus canciones."],
+      ["Suga y J-Hope", "J-Hope es de Gwangju, en la otra punta del país."],
+      ["V y RM", "RM es de Ilsan, en la zona de Seúl."]
+    ]
+  },
+  {
+    era: "Noviembre de 2017",
+    q: "¿Qué cambió RM ese mes?",
+    a: 0,
+    opts: [
+      ["Dejó de llamarse Rap Monster y pasó a ser RM", "Quiso soltar la etiqueta de «monstruo del rap» y quedarse con las iniciales, que asoció a «Real Me»."],
+      ["Se volvió líder del grupo", "Es líder desde antes del debut."],
+      ["Publicó su primer mixtape", "Ese fue en 2015."],
+      ["Empezó a producir para el grupo", "Ya venía escribiendo y produciendo desde la etapa escolar."]
+    ]
+  },
+  {
+    era: "Conciertos",
+    q: "¿Cuál fue el primer concierto en solitario de BTS?",
+    a: 3,
+    opts: [
+      ["Episode I: BTS Begins", "Trampa: pese al «Episodio I», se hizo en marzo de 2015, después del otro."],
+      ["The Wings Tour", "Es de 2017, ya con estadios en varios países."],
+      ["Love Yourself World Tour", "Muy posterior, de 2018."],
+      ["Episode II: The Red Bullet", "Octubre de 2014. La trilogía se numeró al revés del orden en que ocurrió."]
+    ]
+  },
+  {
+    era: "Wings, 2016",
+    q: "¿Cuál es el solo de V en el álbum Wings?",
+    a: 1,
+    opts: [
+      ["«Begin»", "Es el de Jungkook, sobre llegar a Seúl a los quince y encontrar hermanos."],
+      ["«Stigma»", "Su solo, con esa voz grave y una culpa que arrastra desde los cortos de Wings."],
+      ["«Lie»", "Ese es el de Jimin."],
+      ["«Awake»", "Ese es el de Jin, el que cierra la tanda de solos."]
+    ]
+  },
+  {
+    era: "HYYH Pt.2",
+    q: "¿A qué hace referencia «Whalien 52»?",
+    a: 2,
+    opts: [
+      ["A un barco pesquero de Busan", "No hay ninguna referencia náutica de ese tipo."],
+      ["A 52 días de gira", "Nada que ver con el calendario del grupo."],
+      ["A la ballena de 52 hercios", "Canta en una frecuencia que ninguna otra ballena escucha. Es la metáfora de la soledad del disco."],
+      ["Al año 1952", "La canción no tiene marco histórico."]
+    ]
+  },
+  {
+    era: "Letras con doble fondo",
+    q: "En «Ma City», J-Hope canta «062-518». ¿Qué significa?",
+    a: 0,
+    opts: [
+      ["El código telefónico de Gwangju y el 18 de mayo", "Su ciudad natal y la fecha del Levantamiento de Gwangju de 1980. Un verso político escondido en un tema de fiesta."],
+      ["Su fecha de nacimiento", "Nació el 18 de febrero de 1994."],
+      ["Las coordenadas del edificio de Big Hit", "No es una referencia a la agencia."],
+      ["El número de su antiguo colegio", "No corresponde a nada escolar."]
+    ]
+  },
+  {
+    era: "Cyphers",
+    q: "¿En qué álbum aparece «Cypher Pt.4»?",
+    a: 3,
+    opts: [
+      ["Dark & Wild", "Ahí está «Cypher Pt.3: KILLER»."],
+      ["Skool Luv Affair", "Ahí va «Cypher Pt.2: Triptych»."],
+      ["O!RUL8,2?", "Ahí debutó la serie con «Cypher Pt.1»."],
+      ["Wings", "Cierra la saga en 2016, con el estribillo de «I love, I love, I love myself»."]
+    ]
+  },
+  {
+    era: "Febrero de 2017",
+    q: "¿En qué álbum salió «Spring Day»?",
+    a: 1,
+    opts: [
+      ["Wings", "Está cerca, pero no: «Spring Day» llegó en la reedición."],
+      ["You Never Walk Alone", "Repackage de Wings. Salió junto con «Not Today»."],
+      ["Love Yourself: Her", "Es de septiembre de 2017, posterior."],
+      ["The Most Beautiful Moment in Life: Young Forever", "Ese es de 2016."]
+    ]
+  },
+  {
+    era: "Japón",
+    q: "¿Cuál fue su primer álbum en japonés?",
+    a: 2,
+    opts: [
+      ["Youth", "Es el segundo, de 2016."],
+      ["Face Yourself", "De 2018, bastante después."],
+      ["Wake Up", "Diciembre de 2014, con versiones japonesas y temas originales como «The Stars»."],
+      ["Map of the Soul: 7 ~The Journey~", "Es de 2020."]
+    ]
+  },
+  {
+    era: "Mayo de 2016",
+    q: "¿Cómo se llama la reedición que cerró la era HYYH?",
+    a: 0,
+    opts: [
+      ["Young Forever", "Doble disco con «Fire» y «Save Me» como promocionales, y el corto del final de la trilogía."],
+      ["Now 3", "Es un documental, no un álbum."],
+      ["Butterfly Dream", "Nombre de una exposición, no del disco."],
+      ["Epilogue", "Aparece en el subtítulo del concierto, no como título del álbum."]
+    ]
+  },
+  {
+    era: "Detrás de las canciones",
+    q: "¿Quién fue el productor principal de casi todos los títulos de esa etapa?",
+    a: 3,
+    opts: [
+      ["Bang Si-hyuk", "Participa mucho como compositor y letrista, pero no es el productor de cabecera."],
+      ["Supreme Boi", "Trabajó en varias, especialmente con la línea de rap, sin ser el principal."],
+      ["Slow Rabbit", "Firma varias baladas del grupo, pero tampoco lidera."],
+      ["Pdogg", "Está detrás de «No More Dream», «I Need U», «Fire», «Blood Sweat & Tears» y buena parte del catálogo."]
+    ]
+  },
+  {
+    era: "Wings, 2016",
+    q: "¿Qué canción del álbum está dedicada explícitamente a ARMY?",
+    a: 2,
+    opts: [
+      ["«A Supplementary Story: You Never Walk Alone»", "También va para el fandom, pero salió en el repackage de 2017."],
+      ["«Magic Shop»", "Es de Love Yourself: Tear, de 2018."],
+      ["«2!3!»", "Su subtítulo pide que haya más días buenos que malos. Se volvió el tema que se canta a coro en los conciertos."],
+      ["«Mikrokosmos»", "Es de Map of the Soul: Persona, de 2019."]
+    ]
+  },
+  {
+    era: "Pre-debut",
+    q: "¿A qué crew de hip hop underground perteneció RM antes de entrar a Big Hit?",
+    a: 1,
+    opts: [
+      ["Rhythm Power", "Es un grupo de rap coreano real, sin vínculo con él."],
+      ["Daenamhyup", "Rapeaba ahí bajo el nombre Runch Randa. Big Hit lo fichó desde esa escena."],
+      ["Illionaire Records", "Sello de rap conocido, pero él nunca formó parte."],
+      ["Amoeba Culture", "Otro sello real, tampoco es el suyo."]
+    ]
+  },
+  {
+    era: "Mayo de 2018",
+    q: "¿Cuál fue el primer álbum de BTS en llegar al número uno del Billboard 200?",
+    a: 0,
+    opts: [
+      ["Love Yourself: Tear", "Primer álbum mayoritariamente en coreano en encabezar la lista en la historia del ranking."],
+      ["Love Yourself: Her", "Llegó al puesto siete, muy alto, pero no al primero."],
+      ["Wings", "Entró en el veintiséis, récord para un grupo coreano en su momento."],
+      ["Love Yourself: Answer", "También fue número uno, pero recién en agosto de ese año."]
+    ]
+  },
+  {
+    era: "Billboard Music Awards",
+    q: "¿Cuál fue el primer premio que ganaron ahí, en 2017?",
+    a: 2,
+    opts: [
+      ["Top Duo/Group", "Ese llegó años más tarde."],
+      ["Top Song Sales Artist", "Tampoco fue el primero."],
+      ["Top Social Artist", "Cortaron una racha de seis años de Justin Bieber en esa categoría."],
+      ["Top Selling Song", "No corresponde a ese año."]
+    ]
+  },
+  {
+    era: "Cumpleaños",
+    q: "Jimin y V nacieron los dos en 1995. ¿Quién es mayor?",
+    a: 1,
+    opts: [
+      ["V", "Nació el 30 de diciembre, casi cerrando el año."],
+      ["Jimin", "Nació el 13 de octubre, unos meses antes. Son la «línea 95»."],
+      ["Nacieron el mismo día", "No, hay más de dos meses de diferencia."],
+      ["Jungkook es mayor que los dos", "Jungkook es del 1 de septiembre de 1997, el menor del grupo."]
+    ]
+  },
+  {
+    era: "2017",
+    q: "¿Qué clásico de Seo Taiji and Boys versionó BTS por el aniversario del grupo?",
+    a: 3,
+    opts: [
+      ["«Nan Arayo»", "Es el debut de Seo Taiji, pero no el que rehicieron."],
+      ["«Classroom Idea»", "Encajaría con la etapa escolar de BTS, pero no fue esa."],
+      ["«Regret of the Times»", "Otro tema emblemático, tampoco."],
+      ["«Come Back Home»", "La rehicieron en 2017 por los veinticinco años de Seo Taiji, con video propio."]
+    ]
+  },
+  {
+    era: "Septiembre de 2018",
+    q: "¿Quién dio el discurso de BTS en la sede de la ONU?",
+    a: 0,
+    opts: [
+      ["RM", "Habló en inglés en el lanzamiento de Generation Unlimited y cerró con la idea de decir tu nombre y tu historia."],
+      ["Jin", "Estuvo presente, pero no tomó la palabra."],
+      ["Suga", "Tampoco dio el discurso."],
+      ["Los siete por turnos", "Se turnaron en la aparición de 2020, no en la de 2018."]
+    ]
+  }
+];
+
+const LETTERS = ["A","B","C","D"];
+let i = 0, hits = 0;
+const wrongOnes = [];
+
+const talliesEl = document.getElementById("tallies");
+const counterEl = document.getElementById("counter");
+const runningEl = document.getElementById("running");
+const stage = document.getElementById("stage");
+
+Q.forEach(() => {
+  const t = document.createElement("span");
+  t.className = "tally";
+  talliesEl.appendChild(t);
+});
+const tallies = [...talliesEl.children];
+
+function pad(n){ return String(n).padStart(2,"0"); }
+
+function paintHeader(done){
+  if (done){
+    counterEl.textContent = "EXAMEN COMPLETO";
+    runningEl.textContent = pad(hits) + " / 20";
+    return;
+  }
+  tallies.forEach((t,idx) => t.classList.toggle("now", idx === i));
+  counterEl.textContent = "PREGUNTA " + pad(i+1) + " / 20";
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+}
+
+function render(){
+  const item = Q[i];
+  paintHeader(false);
+  stage.innerHTML = "";
+
+  const era = document.createElement("p");
+  era.className = "q-era";
+  era.textContent = item.era;
+
+  const q = document.createElement("h2");
+  q.className = "q-text";
+  q.textContent = item.q;
+
+  const box = document.createElement("div");
+  box.className = "opts";
+
+  item.opts.forEach((o, idx) => {
+    const b = document.createElement("button");
+    b.className = "opt";
+    b.type = "button";
+    b.innerHTML = '<span class="letter">' + LETTERS[idx] + '</span>' + o[0];
+    b.addEventListener("click", () => answer(idx));
+    box.appendChild(b);
+  });
+
+  stage.append(era, q, box);
+}
+
+function answer(picked){
+  const item = Q[i];
+  const good = picked === item.a;
+  if (good) hits++;
+  else wrongOnes.push({ q: item.q, right: item.opts[item.a][0], why: item.opts[item.a][1] });
+
+  tallies[i].classList.remove("now");
+  tallies[i].classList.add(good ? "hit" : "miss");
+  runningEl.textContent = "ACIERTOS " + pad(hits);
+
+  [...stage.querySelectorAll(".opt")].forEach((b, idx) => {
+    b.disabled = true;
+    const isRight = idx === item.a;
+    if (isRight) b.classList.add("correct");
+    else if (idx === picked) b.classList.add("wrong");
+    else b.classList.add("faded");
+
+    const note = document.createElement("span");
+    note.className = "note";
+    const tag = document.createElement("span");
+    tag.className = "verdict";
+    if (isRight) tag.textContent = "Correcta";
+    else if (idx === picked) tag.textContent = "Tu respuesta";
+    if (tag.textContent) note.appendChild(tag);
+    note.append(item.opts[idx][1]);
+    b.appendChild(note);
+  });
+
+  const next = document.createElement("button");
+  next.className = "next";
+  next.type = "button";
+  next.textContent = i === Q.length - 1 ? "Ver mi boletín" : "Siguiente pregunta";
+  next.addEventListener("click", () => {
+    i++;
+    if (i < Q.length){ render(); window.scrollTo({top:0,behavior:"smooth"}); }
+    else finish();
+  });
+  stage.appendChild(next);
+  next.focus();
+}
+
+function rankFor(n){
+  if (n >= 18) return ["Archivo viviente", "Sabés cosas que ni salen en los recopilatorios. Esto es nivel cuenta de fansite."];
+  if (n >= 15) return ["Lectora de créditos", "Te leíste los booklets. Se te escapan un par de fechas, nada grave."];
+  if (n >= 11) return ["Oyente atenta", "Conocés las canciones por dentro, pero la parte de premios y fechas flojea."];
+  if (n >= 7)  return ["Fan de repertorio", "Te sabés los temas; falta lo que pasó alrededor de ellos."];
+  return ["A repasar", "Buena noticia: te queda todo el archivo por descubrir."];
+}
+
+function finish(){
+  paintHeader(true);
+  const [rank, note] = rankFor(hits);
+
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML =
+    '<div class="score">' + pad(hits) + '<span>/20</span></div>' +
+    '<h2 class="rank">' + rank + '</h2>' +
+    '<p class="rank-note">' + note + '</p>';
+
+  const title = document.createElement("p");
+  title.className = "review-title";
+  title.textContent = wrongOnes.length ? "Para repasar" : "Sin errores";
+
+  stage.innerHTML = "";
+  stage.append(card, title);
+
+  if (!wrongOnes.length){
+    const p = document.createElement("p");
+    p.className = "all-good";
+    p.textContent = "Veinte de veinte. Nada que repasar.";
+    stage.appendChild(p);
+  } else {
+    const ul = document.createElement("ul");
+    ul.className = "review";
+    wrongOnes.forEach(w => {
+      const li = document.createElement("li");
+      li.innerHTML = "<b>" + w.q + "</b><i>" + w.right + "</i> — " + w.why;
+      ul.appendChild(li);
+    });
+    stage.appendChild(ul);
+  }
+
+  const again = document.createElement("button");
+  again.className = "next";
+  again.type = "button";
+  again.textContent = "Rendir de nuevo";
+  again.addEventListener("click", () => {
+    i = 0; hits = 0; wrongOnes.length = 0;
+    tallies.forEach(t => t.className = "tally");
+    render();
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+  stage.appendChild(again);
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+
+render();
+</script>
