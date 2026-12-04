@@ -78,6 +78,24 @@
       "coverInk": "#E7D3A7"
     },
     {
+      "slug": "prisionero-de-azkaban-volumen-2",
+      "collection": "harry-potter",
+      "name": {
+        "es": "El prisionero de Azkaban vol. 2",
+        "en": "The Prisoner of Azkaban vol. 2"
+      },
+      "blurb": {
+        "es": "Otras 30, de la letra chica del libro.",
+        "en": "Another 30, from the book's fine print."
+      },
+      "count": 30,
+      "minutes": 13,
+      "cover": "assets/img/covers/prisionero-de-azkaban-volumen-2.jpg",
+      "accent": "#33749E",
+      "coverBg": "#0C1C27",
+      "coverInk": "#AACDE4"
+    },
+    {
       "slug": "caliz-de-fuego",
       "collection": "harry-potter",
       "name": {
@@ -253,6 +271,7 @@
       "orden-del-fenix",
       "piedra-filosofal",
       "prisionero-de-azkaban",
+      "prisionero-de-azkaban-volumen-2",
       "reliquias-de-la-muerte"
     ],
     "es": [
@@ -267,6 +286,7 @@
       "orden-del-fenix",
       "piedra-filosofal",
       "prisionero-de-azkaban",
+      "prisionero-de-azkaban-volumen-2",
       "reliquias-de-la-muerte"
     ]
   }

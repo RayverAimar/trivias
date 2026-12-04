@@ -1,0 +1,21 @@
+:root{
+  --accent:#33749E;
+  --accent-strong:#265877;
+  --accent-soft:#E4EFF6;
+  --cover-bg:#0C1C27;
+  --cover-ink:#AACDE4;
+}
+
+:root[data-theme="dark"]{
+  --accent:#7FB4D6;
+  --accent-strong:#ADCFE5;
+  --accent-soft:#101C23;
+}
+
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --accent:#7FB4D6;
+    --accent-strong:#ADCFE5;
+    --accent-soft:#101C23;
+  }
+}

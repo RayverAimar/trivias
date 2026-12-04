@@ -1,0 +1,376 @@
+{
+  "slug": "prisionero-de-azkaban-volumen-2",
+  "name": "El prisionero de Azkaban vol. 2",
+  "title": "El prisionero de Azkaban · Letra chica",
+  "intro": "Otras 30 sobre El prisionero de Azkaban, todas del libro: lo que la película cortó, o pasa tan rápido que no queda.",
+  "perfectNote": "Treinta de treinta. Travesura realizada.",
+  "ranks": [
+    { "min": 0, "label": "Trol", "note": "Este examen está hecho para quien releyó: nada de qué avergonzarse." },
+    { "min": 11, "label": "Insatisfactorio", "note": "Conoces la trama, no el subsuelo." },
+    { "min": 17, "label": "Aceptable", "note": "Buen dominio del libro; se te escapan los doce años anteriores." },
+    { "min": 23, "label": "Supera las expectativas", "note": "Muy pocos llegan aquí con treinta preguntas de letra chica." },
+    { "min": 27, "label": "Merodeador", "note": "Travesura realizada. A este nivel el libro lo tienes subrayado." }
+  ],
+  "questions": [
+    {
+      "era": "Verano",
+      "q": "¿Cómo se llama el bulldog de tía Marge?",
+      "a": 2,
+      "why": "Ripper es el favorito de Marge y el que persiguió a Harry hasta dejarlo trepado a un árbol del jardín. Colmillo tienta porque es el otro perro memorable de la saga, pero ese vive en la cabaña de Hagrid y es un cobarde enorme, no un bulldog. El detalle importa porque Marge trae a Ripper a Privet Drive y el perro es parte de la semana que termina con ella flotando.",
+      "opts": [
+        ["Fang", "El jabalinero de Hagrid en la edición original: enorme, negro y tan cobarde que se esconde detrás de los niños."],
+        ["Colmillo", "El mismo perro de Hagrid con su nombre traducido, así que sigue viviendo en los terrenos del castillo y no en casa de Marge."],
+        ["Ripper", "El favorito de Marge, que ya había perseguido a Harry por el jardín hasta obligarlo a treparse a un árbol y esperar ahí."],
+        ["Nagini", "La serpiente de Voldemort, que aparece recién en el cuarto libro y no es ni perro ni mascota de la familia Dursley."]
+      ]
+    },
+    {
+      "era": "El Autobús Noctámbulo",
+      "q": "¿Quién conduce el autobús?",
+      "a": 1,
+      "why": "Ernie Prang es un mago muy mayor de anteojos gruesos que conduce sin mirar demasiado la calle, mientras el autobús aparta buzones y farolas a su paso. Stan Shunpike se confunde con él porque es la voz del viaje, pero su trabajo es cobrar el pasaje y anunciar las paradas desde el estribo. La distinción vale: es Stan quien conversa con Harry, y Ernie quien lo lleva hasta el Caldero Chorreante.",
+      "opts": [
+        ["Stan Shunpike", "El cobrador del autobús: recibe el dinero, anuncia las paradas y es quien le habla a Harry durante todo el viaje."],
+        ["Ernie Prang", "Un mago muy mayor de anteojos gruesos, al volante de un autobús que se abre paso a los saltos entre el tráfico muggle."],
+        ["Tom", "El tabernero encorvado del Caldero Chorreante, que recibe a Harry al bajar y le da la habitación once."],
+        ["Dedalus Diggle", "Un mago entusiasta de sombrero violeta que saluda a Harry en varios libros, pero nunca al mando de un vehículo."]
+      ]
+    },
+    {
+      "era": "Antes del curso",
+      "q": "¿Dónde pasa Harry las últimas semanas antes de volver al colegio?",
+      "a": 3,
+      "why": "Fudge lo instala en el Caldero Chorreante, le perdona lo de tía Marge y solo le pone una condición: no salir del callejón Diagon. Son las mejores vacaciones de Harry hasta entonces, con helados de Florean Fortescue y las tareas hechas al sol. La Madriguera tienta porque es su refugio habitual, pero los Weasley están en Egipto con el premio de la lotería y llegan recién sobre el final.",
+      "opts": [
+        ["En La Madriguera", "La casa de los Weasley, que ese verano está vacía: la familia entera se fue a Egipto con el premio del Profeta."],
+        ["En Grimmauld Place", "La casa de la familia Black, que recién se abre en el quinto libro y que en esta historia nadie menciona todavía."],
+        ["De vuelta con los Dursley", "Imposible después de inflar a Marge: Harry huye de esa casa de noche y con el baúl a cuestas."],
+        ["En el Caldero Chorreante", "Fudge le da la habitación once y le prohíbe salir del callejón Diagon, y ahí se queda hasta el 1 de septiembre."]
+      ]
+    },
+    {
+      "era": "El Ministerio",
+      "q": "¿En qué departamento trabaja el señor Weasley?",
+      "a": 0,
+      "why": "Trabaja en Mal Uso de los Objetos Muggles, y por eso encanta coches, colecciona enchufes y sabe de qué habla cuando arrastra a Harry aparte para advertirle que no salga a buscar a Black. Deportes y Juegos Mágicos tienta porque el Ministerio y el quidditch aparecen juntos en la saga, pero ese es el departamento de Ludo Bagman, que recién importa en el cuarto libro.",
+      "opts": [
+        ["Mal Uso de los Objetos Muggles", "Su oficina persigue artefactos muggles encantados, afición que él mismo practica en el cobertizo de su casa."],
+        ["Cooperación Mágica Internacional", "El departamento donde Percy entra a trabajar después de salir del colegio, no el de su padre."],
+        ["Deportes y Juegos Mágicos", "El departamento de Ludo Bagman, que organiza el Mundial y el Torneo en el libro siguiente."],
+        ["Aurores", "El cuerpo que caza magos tenebrosos, donde sirvieron Moody y los Longbottom, pero nunca el señor Weasley."]
+      ]
+    },
+    {
+      "era": "Hogsmeade",
+      "q": "¿Qué conversación escucha Harry escondido en Las Tres Escobas?",
+      "a": 2,
+      "why": "Fudge, McGonagall, Flitwick y Hagrid le cuentan a madame Rosmerta que Black era el padrino de Harry y el supuesto guardián del secreto de sus padres, sin saber que él está debajo de la mesa bajo la capa invisible. Es la escena que convierte a Black de amenaza abstracta en asunto personal, y la que empuja a Harry a querer matarlo. Lo del hombre lobo tienta porque también es un secreto de ese año, pero eso lo revela Snape mucho después.",
+      "opts": [
+        ["Que Lupin es hombre lobo", "El otro gran secreto del curso, que sale a la luz recién cuando Snape lo anuncia al día siguiente de la noche en la casa de los gritos."],
+        ["Que Pettigrew sigue vivo", "La verdad que nadie en esa mesa sospecha: para todos ellos Peter murió como héroe hace doce años."],
+        ["Que Sirius era su padrino y el guardián del secreto de sus padres", "Lo cuentan delante de Rosmerta creyendo que están solos, con Harry escuchando todo bajo la mesa."],
+        ["Que Buckbeak será ejecutado", "La sentencia del hipogrifo, que llega por carta oficial a Hagrid y que los chicos leen en su cabaña."]
+      ]
+    },
+    {
+      "era": "Los Potter",
+      "q": "¿Por qué cambiaron de guardián del secreto a último momento?",
+      "a": 1,
+      "why": "Sirius propuso a Peter precisamente porque nadie sospecharía de alguien tan poca cosa: él sería el señuelo evidente y Peter el escondite perfecto. Salió al revés, y es la decisión que se pasó doce años reprochándose en Azkaban. Que lo ordenara Dumbledore tienta porque él conocía el plan, pero de hecho se había ofrecido como guardián y Sirius rechazó la oferta.",
+      "opts": [
+        ["Porque Dumbledore lo ordenó", "Dumbledore se había ofrecido él mismo para el papel, y fue Sirius quien insistió en cambiarlo por Peter."],
+        ["Porque Sirius propuso a Peter, para que nadie sospechara del más débil", "Sirius sería el señuelo obvio y Peter el escondite impensado; el plan tenía sentido hasta que Peter ya era espía."],
+        ["Porque James desconfiaba de Sirius", "James confiaba en él por completo, tanto que lo eligió padrino de su hijo antes que a nadie."],
+        ["Porque Lupin era sospechoso", "Sí desconfiaban de Lupin en esos meses, y él lo admite con amargura, pero no fue lo que definió el cambio."]
+      ]
+    },
+    {
+      "era": "Cuidado de Criaturas",
+      "q": "¿Cómo se abre el Monstruoso libro de los monstruos?",
+      "a": 3,
+      "why": "Se le acaricia el lomo y el libro se relaja, cosa que Hagrid explica como si fuera evidente después de que media escuela llegara a clase con el ejemplar atado con cinturones. Golpearlo tienta porque es lo que uno intenta cuando el libro muerde, pero solo lo enfurece más. El detalle también dice algo del profesor: para Hagrid, un libro que muerde no es un problema de diseño.",
+      "opts": [
+        ["Con un hechizo", "El libro es una criatura, no un objeto encantado: ninguna fórmula de las que los alumnos conocen lo calma."],
+        ["Golpeándolo", "Lo que hacen casi todos al recibirlo, y lo único que consigue es que muerda con más ganas."],
+        ["Diciendo su nombre", "No responde a nada hablado, y ningún personaje intenta convencerlo con palabras en toda la clase."],
+        ["Acariciándole el lomo", "Hagrid lo demuestra como si fuera obvio, después de que media escuela llegara con el libro atado con cinturones."]
+      ]
+    },
+    {
+      "era": "Defensa",
+      "q": "¿Qué forma toma el boggart de Neville y cómo lo vuelve ridículo?",
+      "a": 0,
+      "why": "El boggart de Neville es Snape, y Lupin lo hace aparecer con la ropa de la abuela: sombrero con buitre disecado, bolso rojo y vestido verde. La clase entera se ríe y Snape no lo perdona nunca, cosa que se paga durante el resto del curso. La abuela sola tienta porque es la figura que aterra a Neville en otras escenas, pero acá está del lado del disfraz, no del miedo.",
+      "opts": [
+        ["Snape, vestido con la ropa de su abuela", "Sombrero con buitre disecado, bolso rojo y vestido verde: la clase se ríe y Snape se entera enseguida."],
+        ["Una araña, que queda sin patas", "El boggart de Ron, que lo obliga a enfrentarse a una araña gigante en la misma clase."],
+        ["Su abuela, que se achica", "La abuela entra en la escena como disfraz del boggart, no como la forma que el boggart adopta."],
+        ["Un dementor, que se convierte en globo", "La forma que el boggart toma frente a Harry, y la razón por la que Lupin no lo deja acercarse ese día."]
+      ]
+    },
+    {
+      "era": "El tren",
+      "q": "¿Qué hace Lupin apenas se va el dementor del vagón?",
+      "a": 1,
+      "why": "Reparte chocolate y no deja que nadie se levante hasta comerlo, porque contrarresta el efecto del dementor; recién después sale a hablar con el maquinista. Es la primera prueba de que este profesor sabe lo que hace, y el chocolate se vuelve la marca de la casa durante todo el año. Avisar al conductor tienta porque suena a lo primero que haría un adulto, pero eso ocurre después, y sin apuro.",
+      "opts": [
+        ["Avisa al conductor", "Va a hablar con el maquinista, sí, pero recién cuando ya se ocupó de los chicos del compartimento."],
+        ["Reparte chocolate", "Insiste en que coman antes de moverse, porque el chocolate contrarresta lo que deja el dementor al pasar."],
+        ["Lanza un hechizo desmemorizante", "Nadie olvida nada de ese viaje: Harry recuerda los gritos con demasiada claridad el resto del curso."],
+        ["Llama a Dumbledore por patronus", "Los patronus como mensajeros aparecen recién más adelante en la saga, y en este libro solo sirven de escudo."]
+      ]
+    },
+    {
+      "era": "La rata de Ron",
+      "q": "¿Cuánto tiempo llevaba Scabbers en la familia Weasley?",
+      "a": 2,
+      "why": "Doce años: primero fue la rata de Percy y después la heredó Ron. Ninguna rata común llega ni cerca de esa edad, y es la pista que estuvo a la vista desde el primer libro sin que nadie la mirara. Tres años tienta justamente porque es la vida real de una rata de jardín, y por eso el dato verdadero suena imposible.",
+      "opts": [
+        ["Tres años", "Lo que vive una rata común, y la razón por la que el número real debería haber llamado la atención de alguien."],
+        ["Siete años", "Se queda corto incluso para la escolaridad de Percy, que ya la tenía antes de que Ron entrara al colegio."],
+        ["Doce años", "Primero de Percy y después de Ron, una longevidad que ninguna rata de jardín alcanza."],
+        ["Veinte años", "Más de lo que llevan escondidos: la desaparición de Peter ocurrió doce años antes de este curso."]
+      ]
+    },
+    {
+      "era": "La rata de Ron",
+      "q": "¿Qué detalle físico delata a la rata?",
+      "a": 3,
+      "why": "Le falta un dedo de la pata delantera, y eso encaja con lo único que quedó de Pettigrew en aquella calle: un dedo, suficiente para darlo por muerto y condecorarlo. Lo del ojo o la cola tienta porque Scabbers está visiblemente maltrecha ese año, pero lo que pierde entonces es pelo y peso, por el miedo a Crookshanks. La pista está impresa incluso en la foto del diario que ve Sirius.",
+      "opts": [
+        ["Le falta un ojo", "La rata conserva los dos ojos; lo que sí pierde ese año es pelo y peso, de puro miedo a Crookshanks."],
+        ["Tiene una marca en el lomo", "No hay ninguna marca: lo que la vuelve reconocible es lo que le falta, no lo que tiene."],
+        ["Le falta la cola", "La cola está entera, y es de lo que Crookshanks la agarra cuando la persigue por la torre de Gryffindor."],
+        ["Le falta un dedo de la pata delantera", "Lo único que quedó de Pettigrew en la calle fue un dedo, y con eso alcanzó para enterrarlo como héroe."]
+      ]
+    },
+    {
+      "era": "La versión oficial",
+      "q": "¿Qué recibió Pettigrew después de su supuesta muerte?",
+      "a": 0,
+      "why": "Recibió la Orden de Merlín de Primera Clase a título póstumo, que Fudge recuerda con satisfacción porque fue un consuelo para su madre. El propio Peter la menciona con orgullo cuando ya está acorralado en la casa de los gritos, lo que dice bastante de él. Que nadie supiera quién era tienta porque se pasó doce años escondido, pero justamente lo contrario es lo que hace amarga la escena: fue tratado como héroe nacional.",
+      "opts": [
+        ["La Orden de Merlín de Primera Clase, a título póstumo", "Se la entregaron a su madre, y él mismo la menciona con orgullo cuando ya no le queda nada más que alegar."],
+        ["Una estatua en el Ministerio", "El Ministerio levanta monumentos en otros libros, pero a Peter lo honró con una condecoración, no con piedra."],
+        ["Nada: nadie supo quién era", "Al contrario, su nombre salió en los diarios: durante doce años fue el mago que murió enfrentando a Black."],
+        ["Un funeral de Estado en Hogwarts", "No hubo funeral posible porque no había cuerpo: de él solo se recuperó un dedo en plena calle."]
+      ]
+    },
+    {
+      "era": "La versión oficial",
+      "q": "¿Cuántos muggles murieron en la explosión de la calle?",
+      "a": 1,
+      "why": "Murieron doce muggles cuando Peter hizo estallar la calle a su espalda, se cortó el dedo y escapó por las cloacas convertido en rata. Ese número es la condena de Sirius: doce asesinatos más el de Peter, sin juicio. Pensar que fue un montaje sin víctimas tienta porque el culpable resultó ser otro, pero las muertes fueron reales y son lo que Peter carga.",
+      "opts": [
+        ["Cinco", "Se queda corto para una explosión que abrió un cráter en plena calle a plena luz del día."],
+        ["Doce", "Peter voló la calle a su espalda, se cortó un dedo y escapó por las cloacas hecho rata, dejando a Sirius con la culpa."],
+        ["Veinte", "Más de los que registró el Ministerio: la cifra que se le imputó a Black fue menor, y ya bastó para Azkaban."],
+        ["Ninguno: fue un montaje", "Las muertes fueron reales aunque el culpable no fuera el que encerraron, y es lo que ni Sirius discute."]
+      ]
+    },
+    {
+      "era": "Aquella noche",
+      "q": "¿Qué le prestó Sirius a Hagrid la noche que murieron los Potter?",
+      "a": 2,
+      "why": "Le prestó la motocicleta voladora, y con ella Hagrid llevó al bebé hasta Privet Drive. Sirius se la dejó porque ya había decidido ir tras Peter y no pensaba necesitarla nunca más. La varita tienta porque uno la asocia a la despedida de un mago, pero la conservó hasta que se la partieron al encerrarlo en Azkaban.",
+      "opts": [
+        ["Su varita", "La conservó esa noche y la perdió recién en Azkaban, donde parten la varita de todo condenado."],
+        ["Su capa", "La capa invisible de la historia es la de James, que terminó en manos de Dumbledore y después de Harry."],
+        ["Su motocicleta voladora", "Con ella Hagrid llevó al bebé hasta Privet Drive; Sirius se la dejó porque ya iba tras Peter."],
+        ["Su casa", "Sirius tenía dinero y casa propia, pero esa noche entregó lo único que a Hagrid le servía para volar."]
+      ]
+    },
+    {
+      "era": "Azkaban",
+      "q": "Según Fudge, ¿qué murmuraba Sirius en su celda?",
+      "a": 3,
+      "why": "Murmuraba «está en Hogwarts», y Fudge lo tomó por el delirio de un preso más. En realidad se refería a Peter, al que acababa de reconocer en la foto del diario, y es la frase que explica toda la fuga. Que dijera «soy inocente» tienta porque es lo esperable, pero nunca se molestó en alegarlo, y ese silencio fue lo que terminó de convencer a todos de su culpa.",
+      "opts": [
+        ["«Soy inocente»", "Lo que cualquiera esperaría de un condenado, y justamente lo que Sirius nunca se molestó en decir."],
+        ["«Lo siento, James»", "La culpa que sí lo persigue, pero lo que Fudge le escuchó no era una disculpa sino una ubicación."],
+        ["«Colagusano»", "El apodo que solo los merodeadores entendían, y por eso mismo no habría alertado a nadie del Ministerio."],
+        ["«Está en Hogwarts»", "Fudge lo tomó por delirio; Sirius hablaba de Peter, al que acababa de ver en la foto del diario."]
+      ]
+    },
+    {
+      "era": "La fuga",
+      "q": "¿Qué le permitió a Sirius descubrir dónde estaba Peter?",
+      "a": 0,
+      "why": "Fudge le dejó su ejemplar de El Profeta en la celda y ahí estaba la foto de los Weasley en Egipto, con la rata en el hombro de Ron y un dedo de menos. El pie de foto decía que el chico volvía a Hogwarts, y eso le dio el lugar exacto. El mapa del merodeador tienta porque es el objeto que revela a Peter más adelante, pero ese año estaba confiscado en el despacho de Filch.",
+      "opts": [
+        ["Una foto de los Weasley en El Profeta", "Fudge le dejó el diario en la celda: ahí estaba la rata en el hombro de Ron, sin un dedo y camino a Hogwarts."],
+        ["Un sueño", "Los sueños de esta historia son los de Harry con dementores, y ninguno funciona como aviso profético."],
+        ["Se lo dijo un dementor", "Los dementores no hablan ni informan: se limitan a vaciar de alegría a quien custodian."],
+        ["Lo vio en el mapa del merodeador", "El mapa delata a Peter, pero recién cuando Lupin lo mira: ese año estaba confiscado en el despacho de Filch."]
+      ]
+    },
+    {
+      "era": "Leyendas locales",
+      "q": "¿Por qué la casa de los gritos tenía fama de embrujada?",
+      "a": 1,
+      "why": "Los gritos eran de Lupin transformándose: lo encerraban ahí cada luna llena y, sin otras presas, se mordía a sí mismo. Los del pueblo oían eso y creyeron que eran espíritus, una explicación que a Dumbledore le vino perfecta. Que la construyera un mago oscuro tienta porque es el origen habitual de una casa maldita, pero acá el edificio es una enfermería disfrazada.",
+      "opts": [
+        ["Vivían fantasmas ahí", "Es el edificio más embrujado de Gran Bretaña según el pueblo, y el único sin un solo fantasma dentro."],
+        ["Los gritos eran de Lupin transformándose", "Lo encerraban ahí cada luna llena y se mordía a sí mismo por falta de otras presas; el pueblo oyó espíritus."],
+        ["La construyó un mago oscuro", "El origen que uno esperaría de una casa maldita, cuando en realidad la levantaron para esconder a un alumno."],
+        ["Era un montaje de los merodeadores", "Ellos aprovecharon la fama y la alimentaron con sus salidas, pero la leyenda ya existía antes de que llegaran."]
+      ]
+    },
+    {
+      "era": "Los terrenos",
+      "q": "¿Por qué se plantó el sauce boxeador?",
+      "a": 2,
+      "why": "Lo plantaron el año en que Lupin entró al colegio, justamente para tapar la entrada del túnel que lleva a la casa de los gritos y que nadie pudiera acercarse. Proteger el castillo tienta porque el árbol pega a todo lo que se le arrima, pero su violencia es un efecto del encargo, no el encargo. Ese detalle explica también por qué el árbol es exactamente igual de viejo que la enfermedad de Lupin en Hogwarts.",
+      "opts": [
+        ["Para proteger el castillo", "Golpea todo lo que se acerca, pero eso es consecuencia de su tarea y no un sistema de defensa del colegio."],
+        ["Fue un regalo de otra escuela", "Los intercambios entre escuelas aparecen en el cuarto libro, y ninguno incluyó árboles violentos."],
+        ["Para tapar la entrada del túnel a la casa de los gritos", "Lo plantaron el año en que Lupin ingresó, para que nadie pudiera acercarse al pasadizo."],
+        ["Creció solo", "Fue plantado con fecha y propósito: el mismo curso en que el colegio aceptó a un alumno hombre lobo."]
+      ]
+    },
+    {
+      "era": "Los merodeadores",
+      "q": "¿Cuál fue la «broma» de Sirius que casi mata a Snape?",
+      "a": 3,
+      "why": "Le dijo a Snape cómo entrar al túnel en noche de luna llena, y Snape fue; James lo sacó de ahí a último momento. De esa noche salen dos cosas que pesan todo el libro: el odio de Snape por los dos, y una deuda que James nunca quiso cobrar. Colgarlo cabeza abajo tienta porque es la humillación más famosa entre ellos, pero eso es un recuerdo del quinto libro y no puso a nadie al borde de la muerte.",
+      "opts": [
+        ["Lo colgó cabeza abajo", "La humillación más recordada entre ellos, que Harry ve recién en el pensadero del quinto libro."],
+        ["Le hechizó la varita", "Los duelos entre Snape y los merodeadores existen, pero lo que casi lo mata no fue un hechizo sino una indicación."],
+        ["Lo encerró en las mazmorras", "Las mazmorras son territorio de Snape, y ningún encierro ahí habría puesto su vida en riesgo."],
+        ["Le dijo cómo entrar al túnel en noche de luna llena", "Snape fue, y James lo sacó a último momento; de ahí salen el odio y la deuda que arrastran los tres."]
+      ]
+    },
+    {
+      "era": "El pergamino",
+      "q": "¿Qué pasa cuando Snape intenta abrir el mapa del merodeador?",
+      "a": 0,
+      "why": "El mapa lo insulta con una frase por cada apodo, firmadas por los cuatro, y ahí Snape entiende de dónde salió el pergamino y va derecho a buscar a Lupin. Que se borre tienta porque es lo que el mapa hace con cualquiera que no sepa la fórmula, pero con Snape hace algo peor: contesta. Es el momento en que el objeto deja de ser un juguete y empieza a mover la trama.",
+      "opts": [
+        ["El mapa lo insulta, firmado por los cuatro", "Cada apodo le dedica una frase, y con eso Snape reconoce de quiénes es el pergamino y va a buscar a Lupin."],
+        ["Se borra", "Es lo que hace ante cualquiera que no diga la fórmula, pero con Snape suma una respuesta que no estaba obligado a dar."],
+        ["Muestra la ubicación de Harry", "Justo lo que Snape esperaba conseguir, y exactamente lo que el mapa se niega a darle."],
+        ["Estalla", "El pergamino no se defiende con violencia: su defensa es el insulto, y le alcanza para no revelar nada."]
+      ]
+    },
+    {
+      "era": "Lupin",
+      "q": "¿Cómo supo Lupin que Pettigrew seguía vivo?",
+      "a": 1,
+      "why": "Lo vio en el mapa del merodeador: el nombre de Peter Pettigrew moviéndose por los terrenos del castillo. En ese instante entendió que se había equivocado durante doce años sobre cuál de sus dos amigos lo había traicionado. Que se lo dijera Dumbledore tienta porque Dumbledore suele saberlo todo, pero acá tampoco lo sabía, y es lo que vuelve tan incómoda la confesión de Lupin al final.",
+      "opts": [
+        ["Se lo contó Dumbledore", "Dumbledore ignoraba tanto como el resto que Peter vivía, y por eso confió en la versión oficial durante doce años."],
+        ["Lo vio en el mapa del merodeador", "El nombre de Peter Pettigrew moviéndose por los terrenos, en un mapa que él mismo había ayudado a hacer."],
+        ["Lo dedujo por la rata de Ron", "Vio esa rata varias veces sin sospechar nada: fue el mapa, y no el animal, lo que le abrió los ojos."],
+        ["Se lo dijo Sirius por carta", "No hubo correspondencia entre ellos; hasta esa noche en la casa de los gritos, Lupin lo creía culpable."]
+      ]
+    },
+    {
+      "era": "Clases privadas",
+      "q": "¿Con qué practica Harry el encantamiento patronus?",
+      "a": 2,
+      "why": "Con un boggart encerrado en un baúl, que al abrirse toma la forma de un dementor porque ese es el mayor miedo de Harry. Es la solución elegante del curso: un enemigo real sería impensable, y el boggart hace de sustituto exacto. El pensadero tienta porque también sirve para entrenar con recuerdos, pero es un objeto que aparece recién en el libro siguiente.",
+      "opts": [
+        ["Con un dementor real", "Ningún profesor podría conseguirlo ni permitirlo: los dementores están fuera de los terrenos y bajo control del Ministerio."],
+        ["Con un recuerdo en el pensadero", "El pensadero entra en la saga en el cuarto libro, y sirve para ver recuerdos, no para entrenar hechizos."],
+        ["Con un boggart encerrado en un baúl", "Como el peor miedo de Harry es un dementor, el boggart se transforma en uno y funciona de sustituto perfecto."],
+        ["Con un espejo", "El espejo que importa en la saga muestra deseos, no miedos, y quedó atrás en el primer libro."]
+      ]
+    },
+    {
+      "era": "Reemplazo",
+      "q": "¿Qué trabajo manda Snape cuando reemplaza a Lupin en clase?",
+      "a": 3,
+      "why": "Una redacción sobre los hombres lobo, y para eso salta el programa entero hasta ese capítulo. Hermione es la única que ata el tema con el calendario lunar y las ausencias de Lupin, y por eso llega a la respuesta antes que nadie. Los dementores tientan porque serían el tema lógico ese año, y precisamente por eso Snape elige otro: no está enseñando, está señalando.",
+      "opts": [
+        ["Una redacción sobre los boggarts", "El tema con el que Lupin abrió el curso, ya visto en clase y sin nada que Snape quisiera dejar en evidencia."],
+        ["Un ensayo sobre los inferi", "Los cadáveres reanimados llegan mucho más adelante en la saga, y nadie los menciona en este curso."],
+        ["Un trabajo sobre los dementores", "El tema más lógico con el castillo rodeado por ellos, y por eso mismo no es el que Snape elige."],
+        ["Una redacción sobre los hombres lobo", "Salta el programa entero para llegar a ese capítulo, y Hermione es la única que ata cabos con las ausencias de Lupin."]
+      ]
+    },
+    {
+      "era": "La escoba nueva",
+      "q": "¿Quién avisa a McGonagall de que la Saeta de Fuego puede estar maldita?",
+      "a": 0,
+      "why": "Hermione, convencida de que un regalo anónimo en ese año solo puede venir de Black, y por eso Ron y Harry dejan de hablarle durante semanas. La escoba termina desarmada entera en busca de maleficios y aparece limpia, lo que no le quita razón a la sospecha. Malfoy tienta porque es el candidato natural a arruinarle algo a Harry, pero acá se limita a tener envidia desde las gradas.",
+      "opts": [
+        ["Hermione", "Sospecha de un regalo anónimo enviado el año en que Black anda suelto, y paga el aviso con semanas de silencio de sus amigos."],
+        ["Ron", "Estaba tan fascinado con la escoba que defendió quedársela sin revisarla, y es quien peor toma la denuncia."],
+        ["Oliver Wood", "El capitán solo quería verla volar cuanto antes: una Saeta de Fuego era la ventaja que Gryffindor necesitaba."],
+        ["Draco Malfoy", "Se limita a envidiar la escoba desde las gradas; el aviso salió de la casa de Harry, no de la de enfrente."]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "¿En qué partido se disfrazan Draco y sus amigos de dementores?",
+      "a": 1,
+      "why": "En el partido contra Ravenclaw, donde Harry ya dominaba el patronus y los barrió del campo con él antes de darse cuenta de que eran alumnos con capas. McGonagall los castiga a los cuatro. Hufflepuff tienta porque es el partido de dementores del curso, pero ahí eran reales y Harry cayó de la escoba.",
+      "opts": [
+        ["Contra Hufflepuff", "El partido de la caída, con dementores de verdad en el campo y la escoba de Harry destrozada por el sauce."],
+        ["Contra Ravenclaw", "Harry ya dominaba el patronus y los barrió del campo antes de notar que eran alumnos disfrazados con capas."],
+        ["Contra Slytherin", "La final del curso, donde Slytherin juega sucio de otras maneras y sin necesidad de disfraces."],
+        ["En un entrenamiento", "Fue en un partido oficial y con el estadio lleno, que es lo que hacía graciosa la broma para quien la planeó."]
+      ]
+    },
+    {
+      "era": "Navidad",
+      "q": "¿Por qué Trelawney se niega a sentarse a la mesa en la cena de Navidad?",
+      "a": 2,
+      "why": "Porque al sentarse serían trece, y según ella el primero en levantarse será el primero en morir. Se sienta igual después de mucho drama, y al final Harry y Ron se paran a la vez, lo que la deja gritando sin saber a cuál señalar. El Grim tienta porque es su gran augurio del año, pero ese apareció semanas antes en el fondo de una taza de té.",
+      "opts": [
+        ["Porque odia a Dumbledore", "Le tiene devoción, y de hecho es él quien insiste en que se siente y le sirve la cena."],
+        ["Porque no come frente a otros", "Come perfectamente bien en esa mesa una vez que la convencen: su objeción era numérica, no social."],
+        ["Porque serían trece, y el primero en levantarse sería el primero en morir", "Se sienta igual tras mucho drama, y luego Harry y Ron se paran a la vez y la dejan sin candidato."],
+        ["Porque vio un Grim en la sopa", "El Grim es su augurio del curso, pero apareció semanas antes en el fondo de la taza de té de Harry."]
+      ]
+    },
+    {
+      "era": "Tres horas antes",
+      "q": "¿Cuántas vueltas le da Hermione al giratiempo esa noche?",
+      "a": 1,
+      "why": "Tres vueltas, una por hora, que es lo que Dumbledore les sugiere sin decírselo del todo cuando habla de necesitar más tiempo. Con eso vuelven a un punto anterior a la ejecución de Buckbeak, que es lo mínimo para salvar dos vidas. Una vuelta tienta porque parece suficiente para llegar a tiempo a algo, pero una sola hora no alcanza para nada de lo que tienen por delante.",
+      "opts": [
+        ["Una", "Retrocedería una sola hora, que es lo que Hermione usa a diario para sus clases pero no alcanza esta noche."],
+        ["Tres", "Tres horas exactas, hasta antes de la ejecución de Buckbeak, siguiendo la indicación cifrada de Dumbledore."],
+        ["Cinco", "Los dejaría demasiado atrás, cruzándose con ellos mismos en el castillo durante horas de más."],
+        ["Doce", "Ni el objeto está pensado para saltos así ni haría falta: todo lo que deben cambiar ocurrió esa misma tarde."]
+      ]
+    },
+    {
+      "era": "El rescate",
+      "q": "¿Dónde tenían encerrado a Sirius antes de la fuga?",
+      "a": 3,
+      "why": "En el despacho de Flitwick, en la torre oeste, que es el dato exacto que Dumbledore les da para que sepan a qué ventana volar en Buckbeak. Las mazmorras tientan porque suenan al lugar donde se guarda a un preso, pero el castillo no tiene celdas y Sirius estaba encerrado en una oficina cualquiera. Ese detalle es también la prueba de que Dumbledore sabía perfectamente lo que estaba pidiéndoles.",
+      "opts": [
+        ["En las mazmorras", "Suenan al lugar obvio para un preso, pero el castillo no tiene celdas: son aulas y almacenes de pociones."],
+        ["En la enfermería", "Ahí están Ron con la pierna rota y Hermione, encerrados por Dumbledore justo antes de que empiece todo."],
+        ["En el despacho de Dumbledore", "Dumbledore estaba abajo discutiendo con Fudge, y su despacho es adonde los chicos no van esa noche."],
+        ["En el despacho de Flitwick, en la torre oeste", "Por eso Dumbledore nombra la ventana exacta: la única manera de llegar es volando en Buckbeak."]
+      ]
+    },
+    {
+      "era": "El examen",
+      "q": "¿Cuál es la segunda profecía verdadera de Trelawney?",
+      "a": 0,
+      "why": "Que el sirviente del señor tenebroso volvería con él esa misma noche, antes de medianoche. La dice en trance al final del examen, con una voz que no es la suya, y después no recuerda nada, igual que la primera vez. Sus anuncios de muerte para Harry tientan porque los repite todo el año, pero justamente esos los hace despierta y para el público.",
+      "opts": [
+        ["Que el sirviente del señor tenebroso volvería con él esa misma noche", "Entra en trance con una voz que no es la suya al terminar el examen, y después no recuerda haber hablado."],
+        ["Que Harry moriría antes de fin de curso", "Lo anuncia una y otra vez durante el año, despierta y para toda la clase, que es lo contrario de una profecía real."],
+        ["Que Buckbeak sería ejecutado", "La sentencia del hipogrifo llega por vía administrativa, con comisión y verdugo, sin que nadie la prediga."],
+        ["Que Lupin renunciaría", "La renuncia ocurre al día siguiente y por causas muy terrenales: Snape contó lo que Snape sabía."]
+      ]
+    },
+    {
+      "era": "El final",
+      "q": "¿Qué le devuelve Lupin a Harry antes de irse del castillo?",
+      "a": 2,
+      "why": "El mapa del merodeador, que Snape le había entregado confiscado. Se lo devuelve diciendo que ya no es profesor y que por lo tanto no le corresponde retenerlo, que es su última travesura como merodeador. La capa tienta porque es el otro objeto secreto de Harry, pero esa nunca salió de sus manos ese año.",
+      "opts": [
+        ["La capa invisible", "La herencia de James, que Harry conserva todo el curso y usa incluso para colarse en Hogsmeade."],
+        ["Una foto de sus padres", "El álbum lo armó Hagrid y se lo dio al final del primer libro, no Lupin al despedirse."],
+        ["El mapa del merodeador", "Snape se lo había entregado confiscado, y Lupin lo devuelve alegando que ya no es profesor y no le toca retenerlo."],
+        ["La Saeta de Fuego", "La escoba volvió a Harry tras el examen de maleficios, y para entonces ya la usaba en los partidos."]
+      ]
+    }
+  ]
+}

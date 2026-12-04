@@ -1,0 +1,376 @@
+{
+  "slug": "prisionero-de-azkaban-volumen-2",
+  "name": "The Prisoner of Azkaban vol. 2",
+  "title": "The Prisoner of Azkaban · Fine Print",
+  "intro": "Another 30 on The Prisoner of Azkaban, all of them from the book: what the film cut, or what goes by too fast to stick.",
+  "perfectNote": "Thirty out of thirty. Mischief managed.",
+  "ranks": [
+    { "min": 0, "label": "Troll", "note": "This paper was set for people who reread the book: nothing to be ashamed of." },
+    { "min": 11, "label": "Dreadful", "note": "You know the plot, not what runs underneath it." },
+    { "min": 17, "label": "Acceptable", "note": "A solid grip on the book; the twelve years before it get away from you." },
+    { "min": 23, "label": "Exceeds Expectations", "note": "Very few get this far with thirty questions of fine print." },
+    { "min": 27, "label": "Marauder", "note": "Mischief managed. At this level your copy is underlined throughout." }
+  ],
+  "questions": [
+    {
+      "era": "Summer",
+      "q": "What is the name of Aunt Marge's bulldog?",
+      "a": 2,
+      "why": "Ripper is Marge's favourite and the one who chased Harry up a tree in the garden. Fang tempts because he is the other memorable dog in the series, but he lives in Hagrid's hut and is an enormous coward rather than a bulldog. The detail matters because Marge brings Ripper to Privet Drive, and the dog is part of the week that ends with her floating away.",
+      "opts": [
+        ["Fang", "Hagrid's boarhound: huge, black and such a coward that he hides behind the children at the first sign of trouble."],
+        ["Fluffy", "The three-headed dog Hagrid raised to guard the Philosopher's Stone, kept in a corridor at Hogwarts, not in a suburban house."],
+        ["Ripper", "Marge's favourite, who had already chased Harry round the garden until he had to climb a tree and wait it out up there."],
+        ["Nagini", "Voldemort's snake, who only turns up in the fourth book and is neither a dog nor anything the Dursleys would ever keep."]
+      ]
+    },
+    {
+      "era": "The Knight Bus",
+      "q": "Who drives the bus?",
+      "a": 1,
+      "why": "Ernie Prang is a very old wizard in thick glasses who drives without paying much attention to the road, while the bus shoves postboxes and lampposts out of its way. Stan Shunpike gets confused with him because he is the voice of the journey, but his job is to take the fare and call out the stops from the platform. The distinction is worth keeping: Stan is the one who talks to Harry, and Ernie the one who gets him to the Leaky Cauldron.",
+      "opts": [
+        ["Stan Shunpike", "The bus conductor: he takes the money, announces the stops and is the one talking to Harry the whole way."],
+        ["Ernie Prang", "A very old wizard in thick glasses, at the wheel of a bus that lurches its way through the muggle traffic."],
+        ["Tom", "The stooped barman of the Leaky Cauldron, who takes Harry in when he climbs down and gives him room eleven."],
+        ["Dedalus Diggle", "An excitable wizard in a violet top hat who greets Harry across several books, but never at the controls of a vehicle."]
+      ]
+    },
+    {
+      "era": "Before term",
+      "q": "Where does Harry spend the last weeks before going back to school?",
+      "a": 3,
+      "why": "Fudge installs him at the Leaky Cauldron, lets the Aunt Marge business go and sets a single condition: he is not to leave Diagon Alley. They are the best holidays Harry has had so far, with Florean Fortescue's ice creams and his homework done in the sun. The Burrow tempts because it is his usual refuge, but the Weasleys are in Egypt on their prize money and only get back at the very end.",
+      "opts": [
+        ["At the Burrow", "The Weasleys' house, which stands empty that summer: the whole family is in Egypt on the Daily Prophet prize money."],
+        ["At Grimmauld Place", "The Black family house, which is only opened up in the fifth book and which nobody has so much as mentioned yet."],
+        ["Back with the Dursleys", "Impossible after inflating Marge: Harry walks out of that house at night, dragging his trunk behind him."],
+        ["At the Leaky Cauldron", "Fudge gives him room eleven and forbids him to leave Diagon Alley, and there he stays until the first of September."]
+      ]
+    },
+    {
+      "era": "The Ministry",
+      "q": "Which department does Mr Weasley work in?",
+      "a": 0,
+      "why": "He works in Misuse of Muggle Artefacts, which is why he bewitches cars, collects plugs and knows exactly what he is talking about when he pulls Harry aside to warn him not to go looking for Black. Magical Games and Sports tempts because the Ministry and quidditch keep turning up together, but that is Ludo Bagman's department and it only matters from the fourth book on.",
+      "opts": [
+        ["Misuse of Muggle Artefacts", "His office chases down bewitched muggle objects, a hobby he indulges himself in the shed behind his house."],
+        ["International Magical Cooperation", "The department Percy joins straight out of school, which makes it his posting rather than his father's."],
+        ["Magical Games and Sports", "Ludo Bagman's department, the one that runs the World Cup and the Tournament in the following book."],
+        ["Aurors", "The office that hunts dark wizards, where Moody and the Longbottoms served, but never Mr Weasley."]
+      ]
+    },
+    {
+      "era": "Hogsmeade",
+      "q": "What conversation does Harry overhear hidden in the Three Broomsticks?",
+      "a": 2,
+      "why": "Fudge, McGonagall, Flitwick and Hagrid tell Madam Rosmerta that Black was Harry's godfather and the supposed Secret Keeper of his parents, with no idea that he is under the table in the invisibility cloak. It is the scene that turns Black from an abstract threat into a personal matter, and the one that makes Harry want to kill him. The werewolf business tempts because it is also a secret of that year, but Snape lets that one out much later.",
+      "opts": [
+        ["That Lupin is a werewolf", "The other great secret of the year, which only comes out when Snape announces it the morning after the night in the Shrieking Shack."],
+        ["That Pettigrew is still alive", "The truth nobody at that table suspects: as far as all of them know, Peter died a hero twelve years ago."],
+        ["That Sirius was his godfather and his parents' Secret Keeper", "They say it in front of Rosmerta believing they are alone, with Harry taking it all in from under the table."],
+        ["That Buckbeak will be executed", "The hippogriff's sentence, which arrives by official letter and which the children read in Hagrid's hut."]
+      ]
+    },
+    {
+      "era": "The Potters",
+      "q": "Why did they change Secret Keeper at the last moment?",
+      "a": 1,
+      "why": "Sirius suggested Peter precisely because nobody would suspect someone so slight: he himself would be the obvious decoy and Peter the perfect hiding place. It came out the other way round, and it is the decision he spent twelve years in Azkaban reproaching himself for. Dumbledore ordering it tempts because he knew the plan, but he had in fact offered to be the Keeper himself and Sirius turned him down.",
+      "opts": [
+        ["Because Dumbledore ordered it", "Dumbledore had offered to take the role on himself, and it was Sirius who insisted on switching to Peter."],
+        ["Because Sirius proposed Peter, so nobody would suspect the weakest of them", "Sirius would be the obvious decoy and Peter the unthinkable hiding place; a sound plan, except Peter was already a spy."],
+        ["Because James distrusted Sirius", "James trusted him completely, enough to choose him as his son's godfather ahead of anyone else."],
+        ["Because Lupin was under suspicion", "They did suspect Lupin in those months, and he admits it bitterly, but that is not what decided the switch."]
+      ]
+    },
+    {
+      "era": "Care of Magical Creatures",
+      "q": "How do you open The Monster Book of Monsters?",
+      "a": 3,
+      "why": "You stroke its spine and the book relaxes, which Hagrid demonstrates as though it were obvious after half the school turned up to the lesson with their copy strapped shut with belts. Hitting it tempts because that is what anyone tries when a book bites, but it only makes it angrier. The detail says something about the teacher too: for Hagrid, a book that bites is not a design fault.",
+      "opts": [
+        ["With a spell", "The book is a creature rather than an enchanted object, and none of the incantations the students know will settle it."],
+        ["By hitting it", "What almost everyone does on receiving it, and all it achieves is that the book bites with more enthusiasm."],
+        ["By saying its name", "It is an animal, not a password-locked box: nobody in the lesson gets anywhere by addressing it out loud."],
+        ["By stroking its spine", "Hagrid demonstrates it as though it were obvious, after half the school arrived with the book strapped shut with belts."]
+      ]
+    },
+    {
+      "era": "Defence",
+      "q": "What shape does Neville's boggart take, and how does he make it ridiculous?",
+      "a": 0,
+      "why": "Neville's boggart is Snape, and Lupin has him appear in his grandmother's clothes: hat with a stuffed vulture, red handbag and green dress. The whole class laughs and Snape never forgives it, which Neville pays for through the rest of the year. The grandmother on her own tempts because she is the figure who terrifies Neville elsewhere, but here she is on the side of the costume, not the fear.",
+      "opts": [
+        ["Snape, dressed in his grandmother's clothes", "Hat with a stuffed vulture, red handbag and green dress: the class laughs and Snape hears about it at once."],
+        ["A spider, left without its legs", "Ron's boggart, which makes him face a giant spider in that very same lesson with Lupin."],
+        ["His grandmother, who shrinks", "The grandmother turns up in the scene as the boggart's costume rather than as the shape the boggart chooses."],
+        ["A dementor, turned into a balloon", "The shape the boggart takes in front of Harry, and the reason Lupin keeps him away from it that day."]
+      ]
+    },
+    {
+      "era": "The train",
+      "q": "What does Lupin do as soon as the dementor leaves the compartment?",
+      "a": 1,
+      "why": "He hands out chocolate and will not let anyone move until they have eaten it, because it counters what a dementor leaves behind; only afterwards does he go and speak to the driver. It is the first proof that this teacher knows what he is doing, and chocolate becomes his signature for the rest of the year. Warning the driver tempts because it sounds like the first thing an adult would do, but that comes later, and unhurried.",
+      "opts": [
+        ["He warns the driver", "He does go and speak to the driver, but only once he has dealt with the children in the compartment."],
+        ["He hands out chocolate", "He insists they eat before anyone moves, because chocolate counters what the dementor leaves behind."],
+        ["He casts a Memory Charm", "Nobody forgets a thing about that journey: Harry remembers the screaming far too clearly all year long."],
+        ["He calls Dumbledore with a Patronus", "Patronuses as messengers arrive later in the series; in this book the charm works only as a shield."]
+      ]
+    },
+    {
+      "era": "Ron's rat",
+      "q": "How long had Scabbers been in the Weasley family?",
+      "a": 2,
+      "why": "Twelve years: he was Percy's rat first and Ron inherited him. No ordinary rat comes anywhere near that age, and it is the clue that sat in plain sight from the first book without anyone looking at it. Three years tempts precisely because that is the real lifespan of a garden rat, which is what makes the true figure sound impossible.",
+      "opts": [
+        ["Three years", "About as long as an ordinary rat lives, and the reason the real number should have caught somebody's attention."],
+        ["Seven years", "Too short even for Percy's schooling: he already had the rat before Ron ever started at Hogwarts."],
+        ["Twelve years", "Percy's first and then Ron's, a lifespan that no garden rat comes anywhere close to reaching."],
+        ["Twenty years", "Longer than the hiding has lasted: Peter disappeared exactly twelve years before this school year."]
+      ]
+    },
+    {
+      "era": "Ron's rat",
+      "q": "What physical detail gives the rat away?",
+      "a": 3,
+      "why": "A toe is missing from a front paw, and that matches the only thing left of Pettigrew in the street that night: a finger, enough to declare him dead and decorate him. The eye or the tail tempt because Scabbers is visibly the worse for wear that year, but what he loses then is fur and weight, out of fear of Crookshanks. The clue is even printed in the newspaper photograph Sirius sees.",
+      "opts": [
+        ["He is missing an eye", "The rat keeps both eyes; what he does lose that year is fur and weight, out of sheer fear of Crookshanks."],
+        ["He has a mark on his back", "There is no marking at all: what makes him recognisable is what is missing from him, not anything added."],
+        ["He is missing his tail", "The tail is whole, and it is what Crookshanks grabs him by while chasing him round Gryffindor tower."],
+        ["He is missing a toe on a front paw", "All that was left of Pettigrew in the street was one finger, and that was enough to bury him as a hero."]
+      ]
+    },
+    {
+      "era": "The official story",
+      "q": "What did Pettigrew receive after his supposed death?",
+      "a": 0,
+      "why": "He received the Order of Merlin First Class, posthumously, which Fudge recalls with satisfaction because it was a comfort to Peter's mother. Peter himself brings it up proudly when he is already cornered in the Shrieking Shack, which says plenty about him. Nobody knowing who he was tempts because he spent twelve years in hiding, but the opposite is exactly what makes the scene bitter: he was treated as a national hero.",
+      "opts": [
+        ["The Order of Merlin First Class, posthumously", "It was handed to his mother, and he brings it up proudly himself when he has nothing else left to plead."],
+        ["A statue at the Ministry", "The Ministry does put up monuments in other books, but Peter was honoured with a medal rather than in stone."],
+        ["Nothing: nobody knew who he was", "Quite the opposite: his name was in the papers, and for twelve years he was the wizard who died facing Black."],
+        ["A state funeral at Hogwarts", "No funeral was possible because there was no body: all that was recovered of him was a finger in the street."]
+      ]
+    },
+    {
+      "era": "The official story",
+      "q": "How many muggles died in the explosion in the street?",
+      "a": 1,
+      "why": "Twelve muggles died when Peter blew up the street behind him, cut off his finger and escaped through the sewers as a rat. That number is Sirius's sentence: twelve murders plus Peter's, with no trial. Thinking it was staged with no victims tempts because the guilty man turned out to be someone else, but the deaths were real and they are what Peter carries.",
+      "opts": [
+        ["Five", "Too few for an explosion that opened a crater in the middle of a street in broad daylight."],
+        ["Twelve", "Peter blew up the street behind him, cut off a finger and fled through the sewers as a rat, leaving Sirius the blame."],
+        ["Twenty", "More than the Ministry ever recorded: the count charged to Black was lower, and it was already enough for Azkaban."],
+        ["None: it was staged", "The deaths were real even though the man they locked up was not the culprit, and not even Sirius disputes them."]
+      ]
+    },
+    {
+      "era": "That night",
+      "q": "What did Sirius lend Hagrid the night the Potters died?",
+      "a": 2,
+      "why": "He lent him the flying motorbike, and on it Hagrid carried the baby to Privet Drive. Sirius left it with him because he had already decided to go after Peter and did not expect to need it again. The wand tempts because that is what one associates with a wizard's farewell, but he kept his until they snapped it when he was locked up in Azkaban.",
+      "opts": [
+        ["His wand", "He kept it that night and only lost it in Azkaban, where every convict's wand is snapped in two."],
+        ["His cloak", "The invisibility cloak of this story is James's, which passed through Dumbledore's hands and then to Harry."],
+        ["His flying motorbike", "On it Hagrid carried the baby to Privet Drive; Sirius left it behind because he was already going after Peter."],
+        ["His house", "Sirius had money and a place of his own, but what he handed over that night was the only thing that could fly."]
+      ]
+    },
+    {
+      "era": "Azkaban",
+      "q": "According to Fudge, what did Sirius mutter in his cell?",
+      "a": 3,
+      "why": "He muttered “he's at Hogwarts”, and Fudge took it for the raving of one more prisoner. He was in fact talking about Peter, whom he had just recognised in the newspaper photograph, and it is the sentence that explains the whole escape. “I'm innocent” tempts because it is the obvious thing to say, but he never bothered to plead it, and that silence is what finished off convincing everyone of his guilt.",
+      "opts": [
+        ["“I'm innocent”", "What anyone would expect from a convicted man, and precisely what Sirius never once bothered to say."],
+        ["“I'm sorry, James”", "The guilt that does haunt him, but what Fudge heard from him was not an apology, it was a location."],
+        ["“Wormtail”", "The nickname only the Marauders understood, which is exactly why it would have alerted nobody at the Ministry."],
+        ["“He's at Hogwarts”", "Fudge took it for raving; Sirius meant Peter, whom he had just seen in the newspaper photograph."]
+      ]
+    },
+    {
+      "era": "The escape",
+      "q": "What let Sirius work out where Peter was?",
+      "a": 0,
+      "why": "Fudge left his copy of the Daily Prophet in the cell, and there was the photograph of the Weasleys in Egypt, with the rat on Ron's shoulder and a toe missing. The caption said the boy was going back to Hogwarts, and that gave him the exact place. The Marauder's Map tempts because it is the object that exposes Peter later on, but that year it sat confiscated in Filch's office.",
+      "opts": [
+        ["A photo of the Weasleys in the Daily Prophet", "Fudge left the paper in his cell: there was the rat on Ron's shoulder, a toe short and bound for Hogwarts."],
+        ["A dream", "The dreams in this story are Harry's, about dementors, and none of them works as a prophetic warning."],
+        ["A dementor told him", "Dementors neither speak nor report: all they do is drain the joy out of whoever they are guarding."],
+        ["He saw it on the Marauder's Map", "The map does give Peter away, but only when Lupin looks at it: that year it sat confiscated in Filch's office."]
+      ]
+    },
+    {
+      "era": "Local legends",
+      "q": "Why did the Shrieking Shack have a reputation for being haunted?",
+      "a": 1,
+      "why": "The screams were Lupin transforming: they shut him in there every full moon and, with no other prey, he bit himself. The villagers heard that and decided it was spirits, an explanation that suited Dumbledore perfectly. A dark wizard building it tempts because that is the usual origin of a cursed house, but here the building is a hospital wing in disguise.",
+      "opts": [
+        ["Ghosts lived there", "The most haunted building in Britain according to the village, and the only one without a single ghost inside it."],
+        ["The screams were Lupin transforming", "They shut him in every full moon and he bit himself for lack of other prey; the village heard spirits."],
+        ["A dark wizard built it", "The origin you would expect of a cursed house, when in fact it was put up to hide a schoolboy."],
+        ["It was a Marauder hoax", "They did feed the legend with their outings once they knew of it, but the reputation was there before them."]
+      ]
+    },
+    {
+      "era": "The grounds",
+      "q": "Why was the Whomping Willow planted?",
+      "a": 2,
+      "why": "It was planted the year Lupin started school, precisely to cover the entrance to the tunnel that leads to the Shrieking Shack so that nobody could get near it. Protecting the castle tempts because the tree hits everything that comes close, but its violence is a side effect of the job rather than the job itself. That detail also explains why the tree is exactly as old as Lupin's time at Hogwarts.",
+      "opts": [
+        ["To protect the castle", "It does hit everything that comes near, but that follows from its real task and is no school defence system."],
+        ["It was a gift from another school", "Exchanges between schools turn up in the fourth book, and not one of them involved violent trees."],
+        ["To cover the entrance to the tunnel to the Shrieking Shack", "It was planted the year Lupin arrived, so that nobody could get anywhere near the passage."],
+        ["It grew there on its own", "It was planted on a known date and for a purpose: the year the school admitted a werewolf student."]
+      ]
+    },
+    {
+      "era": "The Marauders",
+      "q": "What was Sirius's “joke” that nearly killed Snape?",
+      "a": 3,
+      "why": "He told Snape how to get into the tunnel on the night of a full moon, and Snape went; James pulled him out at the last second. Two things that weigh on the whole book come out of that night: Snape's hatred of both of them, and a debt James never wanted to collect. Hanging him upside down tempts because it is the most famous humiliation between them, but that is a memory from the fifth book and it put nobody near death.",
+      "opts": [
+        ["He hung him upside down", "The best remembered humiliation between them, which Harry only sees in the Pensieve in the fifth book."],
+        ["He jinxed his wand", "Duels between Snape and the Marauders did happen, but what nearly killed him was a piece of information."],
+        ["He shut him in the dungeons", "The dungeons are Snape's own territory, and no amount of being locked in there would have risked his life."],
+        ["He told him how to get into the tunnel on a full-moon night", "Snape went, and James pulled him out at the last second; the hatred and the debt both date from there."]
+      ]
+    },
+    {
+      "era": "The parchment",
+      "q": "What happens when Snape tries to open the Marauder's Map?",
+      "a": 0,
+      "why": "The map insults him, one line per nickname, signed by all four, and that is how Snape works out where the parchment came from and goes straight off to find Lupin. Going blank tempts because it is what the map does to anyone who does not know the formula, but with Snape it does something worse: it answers back. It is the moment the object stops being a toy and starts moving the plot.",
+      "opts": [
+        ["The map insults him, signed by all four", "Each nickname devotes a line to him, and from that Snape works out whose parchment it is and goes to find Lupin."],
+        ["It goes blank", "What it does for anyone who does not say the formula, except that with Snape it adds a reply it owed nobody."],
+        ["It shows Harry's location", "Exactly what Snape was hoping to get out of it, and exactly what the map refuses to hand over to him."],
+        ["It explodes", "The parchment does not defend itself with violence: insult is its whole defence, and it is enough to give nothing away."]
+      ]
+    },
+    {
+      "era": "Lupin",
+      "q": "How did Lupin know Pettigrew was still alive?",
+      "a": 1,
+      "why": "He saw it on the Marauder's Map: Peter Pettigrew's name moving about the castle grounds. In that instant he understood he had been wrong for twelve years about which of his two friends had betrayed them. Dumbledore telling him tempts because Dumbledore usually knows everything, but here he did not know either, and that is what makes Lupin's confession at the end so uncomfortable.",
+      "opts": [
+        ["Dumbledore told him", "Dumbledore was as ignorant as everyone else that Peter lived, which is why he trusted the official version for twelve years."],
+        ["He saw it on the Marauder's Map", "Peter Pettigrew's name moving about the grounds, on a map he had helped to make himself."],
+        ["He worked it out from Ron's rat", "He saw that rat several times without suspecting a thing: it was the map, not the animal, that opened his eyes."],
+        ["Sirius told him by letter", "There was no correspondence between them; until that night in the Shrieking Shack, Lupin believed he was guilty."]
+      ]
+    },
+    {
+      "era": "Private lessons",
+      "q": "What does Harry practise the Patronus Charm on?",
+      "a": 2,
+      "why": "On a boggart shut in a trunk, which takes the shape of a dementor when it opens because that is Harry's greatest fear. It is the elegant solution of the year: a real enemy would be unthinkable, and the boggart stands in exactly. The Pensieve tempts because it is also used to work through memories, but it is an object that only appears in the next book.",
+      "opts": [
+        ["On a real dementor", "No teacher could obtain one or allow it: dementors stay outside the grounds and under Ministry control."],
+        ["On a memory in the Pensieve", "The Pensieve enters the series in the fourth book, and it is for viewing memories, not for practising spells."],
+        ["On a boggart shut in a trunk", "Since Harry's worst fear is a dementor, the boggart turns into one and stands in perfectly for the real thing."],
+        ["On a mirror", "The mirror that matters in the series shows desires rather than fears, and it was left behind in the first book."]
+      ]
+    },
+    {
+      "era": "The substitute",
+      "q": "What work does Snape set when he stands in for Lupin?",
+      "a": 3,
+      "why": "An essay on werewolves, for which he skips the entire syllabus ahead to that chapter. Hermione is the only one who ties the subject to the lunar calendar and Lupin's absences, which is how she reaches the answer before anyone else. Dementors tempt because they would be the logical topic that year, and that is exactly why Snape picks another: he is not teaching, he is pointing.",
+      "opts": [
+        ["An essay on boggarts", "The topic Lupin opened the year with, already covered in class and with nothing in it Snape wanted to expose."],
+        ["An essay on Inferi", "Reanimated corpses come much later in the series, and nobody so much as mentions them during this year."],
+        ["A piece of work on dementors", "The most logical topic with the castle ringed by them, which is precisely why it is not the one Snape chooses."],
+        ["An essay on werewolves", "He skips the whole syllabus to reach that chapter, and Hermione alone connects it with Lupin's absences."]
+      ]
+    },
+    {
+      "era": "The new broom",
+      "q": "Who warns McGonagall that the Firebolt might be cursed?",
+      "a": 0,
+      "why": "Hermione, convinced that an anonymous present in that particular year can only come from Black, which is why Ron and Harry stop speaking to her for weeks. The broom is taken apart piece by piece looking for jinxes and comes back clean, which does not make the suspicion wrong. Malfoy tempts because he is the natural candidate to ruin something for Harry, but here he does no more than envy it from the stands.",
+      "opts": [
+        ["Hermione", "She suspects an anonymous gift sent in the year Black is at large, and pays for it with weeks of silence from her friends."],
+        ["Ron", "He was so taken with the broom that he argued for keeping it unchecked, and he takes the report worst of all."],
+        ["Oliver Wood", "The captain only wanted to see it flown as soon as possible: a Firebolt was the edge Gryffindor needed."],
+        ["Draco Malfoy", "He does nothing but envy the broom from the stands; the warning came from Harry's own house, not the rival one."]
+      ]
+    },
+    {
+      "era": "Quidditch",
+      "q": "In which match do Draco and his friends dress up as dementors?",
+      "a": 1,
+      "why": "In the match against Ravenclaw, where Harry had already mastered the Patronus and swept them off the pitch with it before realising they were students in cloaks. McGonagall punishes all four of them. Hufflepuff tempts because it is the dementor match of the year, but those were real and Harry fell off his broom.",
+      "opts": [
+        ["Against Hufflepuff", "The match of the fall, with real dementors on the pitch and Harry's broom destroyed by the Whomping Willow."],
+        ["Against Ravenclaw", "Harry had already mastered the Patronus and swept them off the pitch before noticing they were students in cloaks."],
+        ["Against Slytherin", "The final of the year, where Slytherin play dirty in other ways and with no need of any disguise."],
+        ["In a training session", "It happened in an official match with a full stadium, which is what made the prank funny to whoever planned it."]
+      ]
+    },
+    {
+      "era": "Christmas",
+      "q": "Why does Trelawney refuse to sit down at the Christmas dinner?",
+      "a": 2,
+      "why": "Because sitting down would make thirteen, and by her lights the first to rise will be the first to die. She sits anyway after a good deal of drama, and in the end Harry and Ron get up at the same moment, which leaves her shrieking with no idea which of them to point at. The Grim tempts because it is her great omen of the year, but that turned up weeks earlier at the bottom of a teacup.",
+      "opts": [
+        ["Because she hates Dumbledore", "She adores him, and in fact it is Dumbledore who insists she sit down and serves her the dinner himself."],
+        ["Because she will not eat in front of others", "She eats perfectly happily at that table once persuaded: her objection was arithmetic, not social."],
+        ["Because they would be thirteen, and the first to rise would be the first to die", "She sits anyway after much drama, and then Harry and Ron stand together and leave her without a candidate."],
+        ["Because she saw a Grim in the soup", "The Grim is her omen of the year, but it turned up weeks earlier at the bottom of Harry's teacup."]
+      ]
+    },
+    {
+      "era": "Turning back",
+      "q": "How many turns does Hermione give the Time-Turner that night?",
+      "a": 1,
+      "why": "Three turns, one per hour, which is what Dumbledore suggests without quite saying it when he talks about needing more time. That takes them back to a point before Buckbeak's execution, which is the minimum needed to save two lives. One turn tempts because it sounds like enough to get somewhere on time, but a single hour covers none of what lies ahead of them.",
+      "opts": [
+        ["One", "It would go back a single hour, which is what Hermione uses daily for her classes but is nowhere near enough tonight."],
+        ["Three", "Three hours exactly, to just before Buckbeak's execution, following Dumbledore's coded instruction."],
+        ["Five", "It would leave them too far back, crossing paths with themselves around the castle for hours more than needed."],
+        ["Twelve", "The object is not built for jumps like that, nor is one needed: everything they must change happened that afternoon."]
+      ]
+    },
+    {
+      "era": "The rescue",
+      "q": "Where was Sirius being held before the escape?",
+      "a": 3,
+      "why": "In Professor Flitwick's office in the West Tower, which is the exact detail Dumbledore gives them so they know which window to fly to on Buckbeak. The dungeons tempt because they sound like where a prisoner would be kept, but the castle has no cells and Sirius was shut in an ordinary office. That detail is also the proof that Dumbledore knew perfectly well what he was asking them to do.",
+      "opts": [
+        ["In the dungeons", "They sound like the obvious place for a prisoner, but the castle has no cells: they are classrooms and potion stores."],
+        ["In the hospital wing", "That is where Ron, with his broken leg, and Hermione are shut in by Dumbledore just before it all begins."],
+        ["In Dumbledore's office", "Dumbledore was downstairs arguing with Fudge, and his office is the one place the children do not go that night."],
+        ["In Professor Flitwick's office in the West Tower", "Which is why Dumbledore names the exact window: the only way to reach it is flying on Buckbeak."]
+      ]
+    },
+    {
+      "era": "The exam",
+      "q": "What is Trelawney's second true prophecy?",
+      "a": 0,
+      "why": "That the Dark Lord's servant would return to him that very night, before midnight. She says it in a trance at the end of the exam, in a voice that is not her own, and afterwards remembers nothing, exactly as the first time. Her death notices for Harry tempt because she repeats them all year, but she makes those wide awake and for an audience.",
+      "opts": [
+        ["That the Dark Lord's servant would return to him that very night", "She goes into a trance in a voice that is not her own as the exam ends, and afterwards does not remember speaking."],
+        ["That Harry would die before the end of term", "She announces it over and over all year, awake and to the whole class, which is the opposite of a real prophecy."],
+        ["That Buckbeak would be executed", "The hippogriff's sentence arrives through administrative channels, with a committee and an executioner, predicted by nobody."],
+        ["That Lupin would resign", "The resignation happens the next day and for very earthly reasons: Snape told what Snape knew."]
+      ]
+    },
+    {
+      "era": "The last chapter",
+      "q": "What does Lupin give back to Harry before leaving the castle?",
+      "a": 2,
+      "why": "The Marauder's Map, which Snape had handed over confiscated. He returns it saying that he is no longer a teacher and so has no business keeping it, which is his last piece of mischief as a Marauder. The cloak tempts because it is Harry's other secret object, but that one never left his hands all year.",
+      "opts": [
+        ["The invisibility cloak", "James's legacy, which Harry keeps all year and uses to sneak into Hogsmeade behind the staff's back."],
+        ["A photograph of his parents", "The album was put together by Hagrid and given to him at the end of the first book, not by Lupin on leaving."],
+        ["The Marauder's Map", "Snape had handed it over confiscated, and Lupin returns it saying he is no longer a teacher and cannot keep it."],
+        ["The Firebolt", "The broom came back to Harry after the jinx tests, and by then he was already using it in matches."]
+      ]
+    }
+  ]
+}
